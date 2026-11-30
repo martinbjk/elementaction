@@ -21,7 +21,7 @@ Rain, snow, or dark winter months shouldn't mean a traveling skater has to sit s
 
 | Region | Parks in this guide |
 |---|---|
-| Europe | 48 |
+| Europe | 49 |
 | North America & Mexico | 15 |
 | Asia | 6 |
 | Oceania | 8 |
@@ -103,6 +103,11 @@ Street park + bowl (~600 m² street area) plus pumptrack, resi ramp, trampolines
 Indoor skate hall.
 📍 Rydsvägen 5B, Linköping
 🌐 hangaren.org · ✉️ info@hangaren.org
+
+**Götaverket Skatepark – Göteborg (Gothenburg), Sweden**
+2,650 m² skate and BMX hall in a former shipyard workshop (the M1:an building) on Lindholmen, opened 28 November 2026. Inside: a 3.2 m high vert ramp, several bowls and a street area. Described by the city's property company, Älvstranden Utveckling, as the largest indoor skateboard hall in the Nordics. Run by Göteborgs Skateboardförening; skateboards, helmets and pads can be borrowed free during opening hours (see gbgskate.se/gotaverket/oppettider), which include separate BMX/MTB, family and 30+/40+ sessions.
+📍 Götaverksgatan 10, Göteborg
+🌐 gbgskate.se
 
 **Dalbanan – Borlänge, Sweden**
 Described by its own association as Sweden's largest bowl, street, and vert ramp indoors. Membership required.

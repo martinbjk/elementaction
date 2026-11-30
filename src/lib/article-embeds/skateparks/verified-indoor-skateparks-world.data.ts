@@ -1,6 +1,6 @@
 // AUTO-GENERERAD av scripts/extract-skateparks.ts (körs som `prebuild`) — redigera inte för hand.
 // Källa: content/articles/skateboard/en/verified-indoor-skateparks-world.md
-// Senast genererad: 2026-11-17
+// Senast genererad: 2026-11-30
 
 import type { Skatepark } from './types';
 
@@ -243,6 +243,21 @@ export const verifiedIndoorSkateparks: Skatepark[] = [
     ],
     "website": "hangaren.org",
     "email": "info@hangaren.org",
+    "warning": null
+  },
+  {
+    "id": "gotaverket-skatepark",
+    "name": "Götaverket Skatepark",
+    "location": "Göteborg (Gothenburg), Sweden",
+    "city": "Göteborg (Gothenburg)",
+    "country": "Sweden",
+    "region": "Europe",
+    "description": "2,650 m² skate and BMX hall in a former shipyard workshop (the M1:an building) on Lindholmen, opened 28 November 2026. Inside: a 3.2 m high vert ramp, several bowls and a street area. Described by the city's property company, Älvstranden Utveckling, as the largest indoor skateboard hall in the Nordics. Run by Göteborgs Skateboardförening; skateboards, helmets and pads can be borrowed free during opening hours (see gbgskate.se/gotaverket/oppettider), which include separate BMX/MTB, family and 30+/40+ sessions.",
+    "addresses": [
+      "Götaverksgatan 10, Göteborg"
+    ],
+    "website": "gbgskate.se",
+    "email": null,
     "warning": null
   },
   {
