@@ -7,13 +7,12 @@ import { SITE_URL } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
-/** Alla sidor × alla språk, med hreflang-alternativ per sida. Artiklar bara på sina riktiga språk. */
+/** Alla sidor × alla språk, med hreflang-alternativ per sida. Artiklar och event bara på sina riktiga språk. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths: string[] = ['', 'about/', 'privacy/', 'tools/', 'tools/surfboard-volume/', 'tools/season-guide/', 'tools/resort-finder/', 'tools/snowboard-size/', 'tools/wetsuit-guide/', 'tools/skate-shop-finder/', 'submit-event/'];
   for (const s of SECTIONS) {
     paths.push(`${s}/`);
     for (const tab of TABS) paths.push(`${s}/${tab}/`);
-    for (const e of getEvents(s)) paths.push(`${s}/calendar/${e.slug}/`);
   }
   const entries = (p: string, langs: readonly string[]) => {
     const main = langs.includes(defaultLocale) ? defaultLocale : langs[0];
@@ -24,5 +23,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const articles = SECTIONS.flatMap((s) =>
     getArticleSlugs(s).flatMap((slug) => entries(`${s}/articles/${slug}/`, getArticleLocales(s, slug)))
   );
-  return [...paths.flatMap((p) => entries(p, locales)), ...articles];
+  // Event: bara språk där beskrivningen finns på riktigt (i dag en + sv). Övriga språkversioner finns kvar
+  // på sajten men listas inte, så att Google inte lägger tid på ~700 nästan identiska sidor.
+  const events = SECTIONS.flatMap((s) =>
+    getEvents(s).flatMap((e) => {
+      const desc = (e as { description?: unknown }).description;
+      const has = desc && typeof desc === 'object' ? Object.keys(desc as Record<string, unknown>) : [defaultLocale];
+      const langs = locales.filter((l) => has.includes(l));
+      return entries(`${s}/calendar/${e.slug}/`, langs.length ? langs : [defaultLocale]);
+    })
+  );
+  return [...paths.flatMap((p) => entries(p, locales)), ...articles, ...events];
 }
