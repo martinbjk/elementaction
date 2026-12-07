@@ -10,7 +10,7 @@ import { useInitFromUrl, useSyncUrl } from '@/lib/tools/url';
 import { TIP_EMAIL } from '@/lib/site';
 
 /**
- * SKATE SHOP FINDER — sök oberoende skateshoppar i Norden och Europa.
+ * SKATE SHOP FINDER — sök oberoende skateshoppar i Norden, Europa och Nordamerika.
  * Data: src/lib/tools/skateshops.ts. Valen sparas i adressen (?q=malmo&k=Sweden),
  * så en delad länk visar samma resultat.
  */
@@ -35,13 +35,14 @@ const ALIAS: Record<string, string> = {
   gothenburg: 'goteborg', copenhagen: 'kobenhavn kopenhamn', prague: 'praha prag', warsaw: 'warszawa warszawa',
   vienna: 'wien', rome: 'roma rom', lisbon: 'lissabon lisboa', antwerp: 'antwerpen', munich: 'munchen', zurich: 'zuerich',
   helsinki: 'helsingfors', amsterdam: 'amsterdam', paris: 'paris', london: 'london', dublin: 'dublin', berlin: 'berlin',
-  hamburg: 'hamburg', frankfurt: 'frankfurt', madrid: 'madrid', barcelona: 'barcelona', oslo: 'oslo', stavanger: 'stavanger'
+  hamburg: 'hamburg', frankfurt: 'frankfurt', madrid: 'madrid', barcelona: 'barcelona', oslo: 'oslo', stavanger: 'stavanger',
+  'new york': 'nyc brooklyn manhattan', 'los angeles': 'la', 'san francisco': 'sf', montreal: 'montreal', 'santa monica': 'la los angeles'
 };
 const COUNTRY_SV: Record<string, string> = {
   Sweden: 'Sverige', Norway: 'Norge', Denmark: 'Danmark', Finland: 'Finland', 'United Kingdom': 'Storbritannien',
   Ireland: 'Irland', France: 'Frankrike', Spain: 'Spanien', Germany: 'Tyskland', Netherlands: 'Nederländerna',
   Belgium: 'Belgien', Switzerland: 'Schweiz', Austria: 'Österrike', 'Czech Republic': 'Tjeckien', Poland: 'Polen',
-  Portugal: 'Portugal', Italy: 'Italien'
+  Portugal: 'Portugal', Italy: 'Italien', 'United States': 'USA', Canada: 'Kanada'
 };
 
 const T = {
@@ -68,7 +69,7 @@ const T = {
     updated: 'Senast uppdaterad: 16 november 2026',
     article: 'Läs artikeln om oberoende skateshoppar i Europa',
     share: 'Skate Shop Finder – Elementaction',
-    shareText: (n: number, q: string) => (q ? `${n} skateshoppar för "${q}"` : `${n} oberoende skateshoppar i Norden och Europa`),
+    shareText: (n: number, q: string) => (q ? `${n} skateshoppar för "${q}"` : `${n} oberoende skateshoppar i Europa och Nordamerika`),
     descEn: 'Beskrivningen finns på engelska.'
   },
   en: {
@@ -94,7 +95,7 @@ const T = {
     updated: 'Last updated: 16 November 2026',
     article: 'Read the article on independent skate shops in Europe',
     share: 'Skate Shop Finder – Elementaction',
-    shareText: (n: number, q: string) => (q ? `${n} skate shops for "${q}"` : `${n} independent skate shops in the Nordics and Europe`),
+    shareText: (n: number, q: string) => (q ? `${n} skate shops for "${q}"` : `${n} independent skate shops in Europe and North America`),
     descEn: ''
   }
 };

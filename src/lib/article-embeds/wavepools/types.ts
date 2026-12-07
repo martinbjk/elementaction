@@ -30,8 +30,10 @@ export interface WavePool {
   description: string;
   /** Ren domän (utan https://), t.ex. "wavegarden.com" */
   website: string;
-  /** Full URL till bokning/prissida — vi listar aldrig priser i klartext, bara länken dit */
+  /** Full URL till bokning/prissida */
   bookingUrl: string;
+  /** Ungefärligt "från"-pris per publik session i lokal valuta, kontrollerat december 2026. null = inget publikt pris (privat klubb, bara bokning) */
+  price: string | null;
   /** Åtkomstbegränsning eller annan viktig brasklapp, t.ex. "Invite/event access only" */
   note: string | null;
 }

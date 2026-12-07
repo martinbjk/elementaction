@@ -12,7 +12,8 @@
  *
  * Verifierad betyder: adressen kommer från butikens egen webbplats, en officiell
  * stads- eller turistlista, eller två oberoende källor som stämmer överens.
- * Stora kedjor (Blue Tomato, Junkyard, Zumiez, doodah, Decathlon) tas inte med.
+ * Stora kedjor (Blue Tomato, Junkyard, Zumiez, doodah, Decathlon, CCS, Tactics, Pacific Sunwear) tas inte med.
+ * USA och Kanada tillagda 7 dec 2026.
  */
 export interface Shop {
   n: string;
@@ -26,7 +27,7 @@ export interface Shop {
   d?: string;
 }
 
-export const SHOPS_UPDATED = '2026-11-16';
+export const SHOPS_UPDATED = '2026-12-07';
 
 export const SHOPS: Shop[] = [
   // ---------- SWEDEN ----------
@@ -116,5 +117,33 @@ export const SHOPS: Shop[] = [
 
   // ---------- SOUTH ----------
   {n:"Cybercafé", c:"Lisbon", k:"Portugal", a:"Rua do Ferragial 1, 1200 Lisboa", w:"cybercafeskateshop.com", y:"2021", s:"v", t:"indie", d:"Skater-owned shop and cultural hub."},
-  {n:"7Hills", c:"Rome", k:"Italy", a:"Via Flaminia 47, 00196 Roma", w:"7hillsroma.com", y:"2012", s:"v", t:"indie", d:"Rome's core shop with a pro team. Closed Sundays."}
+  {n:"7Hills", c:"Rome", k:"Italy", a:"Via Flaminia 47, 00196 Roma", w:"7hillsroma.com", y:"2012", s:"v", t:"indie", d:"Rome's core shop with a pro team. Closed Sundays."},
+
+  // ---------- USA ----------
+  {n:"Labor Skateboard Shop", c:"New York", k:"United States", a:"46 Canal St, New York, NY 10002", w:"laborskateshop.com", y:"2012", s:"v", t:"indie", d:"Core shop on the Lower East Side, a few blocks from the Coleman/LES skatepark. Its Brooklyn branch has closed."},
+  {n:"Uncle Funkys Boards", c:"New York", k:"United States", a:"128 Charles St, New York, NY 10014", y:"2005", s:"v", t:"indie", d:"West Village shop with boards, parts and repairs."},
+  {n:"Tenant", c:"New York", k:"United States", a:"1096 DeKalb Ave, Brooklyn, NY 11221", s:"v", t:"indie", d:"Bushwick skate shop, open every day."},
+  {n:"Skate Brooklyn", c:"New York", k:"United States", a:"78 St Marks Pl, Brooklyn, NY", s:"u", t:"indie", d:"Park Slope shop that also runs skate lessons for kids. Address from one source."},
+  {n:"Orchard Skateshop", c:"Boston", k:"United States", a:"8 Franklin St, Boston, MA", w:"orchardshop.com", y:"2006", s:"u", t:"indie", d:"Skater-owned Boston institution known for its shop videos. It has moved several times; check the current address."},
+  {n:"Nocturnal Skateshop", c:"Philadelphia", k:"United States", a:"S 5th St near South St, Philadelphia, PA", w:"nocturnalskateshop.com", y:"2000", s:"u", t:"indie", d:"Founded by pro skater Kerry Getz. Exact street number not confirmed after its latest move."},
+  {n:"Stratosphere Skateboards", c:"Atlanta", k:"United States", a:"466 Moreland Ave NE, Atlanta, GA 30307", y:"1986", s:"v", t:"indie", d:"One of the oldest skater-owned shops in the US, in Little Five Points since 2009."},
+  {n:"Uprise Skateshop", c:"Chicago", k:"United States", a:"1820 N Milwaukee Ave, Chicago, IL 60647", s:"v", t:"indie", d:"Bucktown shop that has anchored Chicago skating for more than 25 years."},
+  {n:"Citizen Skate Shop", c:"Chicago", k:"United States", a:"920 W Wilson Ave, Chicago, IL", s:"u", t:"indie", d:"Small skater-run shop near Wilson skatepark. Address from one source."},
+  {n:"No-Comply Skateshop", c:"Austin", k:"United States", a:"812 W 12th St, Austin, TX", y:"2007", s:"u", t:"indie", d:"Around the corner from House Park skatepark. Has raised large sums for the Central Texas Food Bank."},
+  {n:"Cowtown Skateboards", c:"Phoenix", k:"United States", a:"5024 N Central Ave, Phoenix, AZ 85012", y:"1997", s:"u", t:"group", d:"Skater-owned, home of the Phoenix Am contest. Further stores in Tempe (215 W University Dr) and Glendale."},
+  {n:"FTC Skateboarding", c:"San Francisco", k:"United States", a:"1632 Haight St, San Francisco, CA 94117", w:"ftcsf.com", s:"v", t:"indie", d:"San Francisco's longest-running skate shop, in the Haight since 1994. A city-listed Legacy Business."},
+  {n:"DLX Skateshop", c:"San Francisco", k:"United States", a:"2330 Mission St, San Francisco, CA", s:"v", t:"indie", d:"Shop of Deluxe, the distributor behind Real, Anti Hero and Thrasher-era SF skating."},
+  {n:"Low Key Skate Shop", c:"San Francisco", k:"United States", a:"679 Geary St, San Francisco, CA", s:"v", t:"indie", d:"Tenderloin shop run by a skater-architect who helped build city skateparks."},
+  {n:"Rip City Skates", c:"Santa Monica", k:"United States", a:"2709 Santa Monica Blvd, Santa Monica, CA 90404", y:"1978", s:"v", t:"indie", d:"LA's oldest continuously running skate shop, a Dogtown-era institution."},
+  {n:"L.A. Skate Co.", c:"Los Angeles", k:"United States", a:"5401 Santa Monica Blvd, Los Angeles, CA 90029", y:"1979", s:"u", t:"indie", d:"One of the oldest shops in Los Angeles. Address from one source."},
+  {n:"Cal Skate Skateboards", c:"Portland", k:"United States", a:"210 NW 6th Ave, Portland, OR 97209", w:"calsk8.com", y:"1976", s:"v", t:"indie", d:"Calls itself the world's oldest skate shop. Helped make skateboarding legal transport in Portland."},
+  {n:"35th North", c:"Seattle", k:"United States", a:"Capitol Hill", s:"u", t:"indie", d:"Central Seattle's longest-standing core shop, on Capitol Hill since 2003. Street address not confirmed."},
+
+  // ---------- CANADA ----------
+  {n:"So Hip It Hurts", c:"Toronto", k:"Canada", a:"323 Queen St W, Toronto, ON M5V 2A4", w:"sohipithurts.ca", y:"1991", s:"v", t:"indie", d:"Toronto's oldest core shop, skater-owned since day one."},
+  {n:"Blue Tile Lounge", c:"Toronto", k:"Canada", a:"822 Dundas St W, Toronto, ON M6J 1V3", s:"v", t:"indie", d:"Started as a skatepark in 1997, now a full-service shop in Little Portugal."},
+  {n:"Dime", c:"Montreal", k:"Canada", a:"3632 Boul. Saint-Laurent, Montréal, QC H2X 2V4", w:"dimemtl.com", y:"2017", s:"u", t:"indie", d:"Store of the Dime crew and brand, a few blocks from Peace Park."},
+  {n:"Palm Isle Skateshop", c:"Montreal", k:"Canada", a:"Rue Hochelaga, Montréal", w:"palmisleskateshop.com", y:"2000", s:"u", t:"indie", d:"Independent shop from Saint-Lambert with a Hochelaga branch near Préfontaine skatepark. Street number not confirmed."},
+  {n:"The Drive Skate Shop", c:"Vancouver", k:"Canada", a:"997 Commercial Dr, Vancouver, BC", y:"2016", s:"u", t:"indie", d:"East Vancouver shop. Address from one source."},
+  {n:"Menu Skate Shop", c:"Vancouver", k:"Canada", a:"332 Water St, unit 170, Vancouver, BC", s:"u", t:"indie", d:"Gastown shop, downstairs. Address from one source."},
 ];

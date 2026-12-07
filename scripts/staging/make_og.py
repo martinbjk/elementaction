@@ -179,6 +179,21 @@ ART['ladder'] = '''
         <circle cx="-38" cy="19" r="10" fill="ACC"/><circle cx="38" cy="19" r="10" fill="ACC"/>
       </g>
       <path d="M70 270 q60 -90 150 -150" fill="none" stroke="ACC" stroke-width="4" stroke-dasharray="8 8"/>'''
+ART['podium'] = '''
+      <path d="M20 370 H430" stroke="#8a8f94" stroke-width="3" stroke-linecap="round"/>
+      <g stroke="#f5f8fb" stroke-width="4" fill="#2a2d33">
+        <rect x="55" y="260" width="110" height="110"/>
+        <rect x="165" y="200" width="120" height="170"/>
+        <rect x="285" y="290" width="110" height="80"/>
+      </g>
+      <g font-family="DejaVu Sans" font-weight="700" text-anchor="middle" fill="#f5f8fb">
+        <text x="110" y="330" font-size="46">2</text><text x="225" y="300" font-size="58" fill="ACC">1</text><text x="340" y="345" font-size="40">3</text>
+      </g>
+      <text x="225" y="150" font-family="DejaVu Sans" font-weight="700" font-size="92" text-anchor="middle" fill="ACC">LA28</text>
+      <g transform="translate(225 175)">
+        <rect x="-70" y="-9" width="140" height="18" rx="9" fill="#1b1d22" stroke="#f5f8fb" stroke-width="4"/>
+        <circle cx="-44" cy="16" r="9" fill="ACC"/><circle cx="44" cy="16" r="9" fill="ACC"/>
+      </g>'''
 ART['books'] = '''
       <g transform="translate(225 200)">
         <rect x="-150" y="95" width="300" height="34" rx="4" fill="#1b1d22" stroke="#f5f8fb" stroke-width="5"/>
@@ -259,6 +274,10 @@ DATA = [
          kicker='SKATEBOARD — COACHING', t1='The Coaching', t2='Ladder',
          lead="World Skate's four-level path from grassroots to Olympic coach.",
          tags='LEVEL 1 · LEVEL 2 · CEAS · OLYMPIC SOLIDARITY'),
+    dict(slug='la28-skateboarding-skaters-to-watch', acc='#FFC23A', art='podium',
+         kicker='SKATEBOARD — LA28', t1='20 Skaters', t2='to Watch',
+         lead='The men and women in form after the first Olympic qualifying season.',
+         tags='STREET · PARK · MEN · WOMEN'),
     dict(slug='japan-skateboarding-olympic-powerhouse', acc='#e0242f', art='sundeck',
          kicker='SKATEBOARD — JAPAN', t1="Japan's Skate", t2='Machine',
          lead='How the Olympic powerhouse organises, trains and selects its skaters.',

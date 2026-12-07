@@ -18,6 +18,7 @@ export const verifiedWavePools: WavePool[] = [
       "The original: an inland freshwater lagoon in California's Central Valley that produces the longest, most consistently perfect man-made wave in the sport, host to the WSL's Freshwater Pro. Public access is far more limited than the other parks on this list — sessions run through the KS Wave Co. Access Pass program and events rather than casual walk-in booking.",
     website: 'kswaveco.com',
     bookingUrl: 'https://www.kswaveco.com/',
+    price: null,
     note: 'Invite/access-pass and event-based — not a walk-in surf park'
   },
   {
@@ -33,6 +34,7 @@ export const verifiedWavePools: WavePool[] = [
       "A cable-park-turned-surf-resort in central Texas, one of the longest-running PerfectSwell installations and a regular stop for pro-level training camps.",
     website: 'wacosurf.com',
     bookingUrl: 'https://wacosurf.com/',
+    price: 'From $129 per hour (beginner); intermediate from $139, advanced up to ~$189',
     note: null
   },
   {
@@ -48,7 +50,8 @@ export const verifiedWavePools: WavePool[] = [
       'A surf school-run pool inside the American Dream mega-mall, aimed squarely at first-timers and East Coast surfers with no ocean access nearby.',
     website: 'skudinsurfamericandream.com',
     bookingUrl: 'https://www.skudinsurfamericandream.com/',
-    note: null
+    price: null,
+    note: 'Reported closed for renovation from August 2026 — check the operator before you plan a trip.'
   },
   {
     id: 'dsrt-surf',
@@ -62,6 +65,7 @@ export const verifiedWavePools: WavePool[] = [
     description: 'A desert resort build around a 52-module Wavegarden Cove lagoon, part of a larger residential/hospitality development east of Palm Springs.',
     website: 'dsrtsurf.com',
     bookingUrl: 'https://www.dsrtsurf.com/',
+    price: 'From $80 (Bay sessions); Reef sessions about $100–320',
     note: 'Newly opened — public sessions began September 26, 2026'
   },
   {
@@ -77,6 +81,7 @@ export const verifiedWavePools: WavePool[] = [
       'A long-running desert wave pool site (formerly Wet’n’Wild Palm Springs) rebuilt around Surf Loch wave technology, leaning toward lessons and family sessions.',
     website: 'palmspringssurfclub.com',
     bookingUrl: 'https://palmspringssurfclub.com/',
+    price: 'About $200–210 per session',
     note: null
   },
   {
@@ -92,6 +97,7 @@ export const verifiedWavePools: WavePool[] = [
       "North America's first Wavegarden Cove, anchoring a beachfront entertainment district built by Venture Realty and Pharrell Williams's foundation.",
     website: 'atlanticparksurf.com',
     bookingUrl: 'https://atlanticparksurf.com/surf',
+    price: '$90–161 per 55-minute session, by level and season',
     note: null
   },
   {
@@ -106,6 +112,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "Europe's largest inland wave pool, built into a former quarry on the western edge of Edinburgh — surfing, saunas and a full resort around one lagoon.",
     website: 'lostshore.com',
     bookingUrl: 'https://www.lostshore.com/',
+    price: 'From £60 per hour (intermediate); advanced £70, Air £80',
     note: null
   },
   {
@@ -120,6 +127,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "One of the first Wavegarden Cove sites in the world and the UK's best-known inland surf destination, built with sustainability and community access as explicit goals.",
     website: 'thewave.com',
     bookingUrl: 'https://www.thewave.com/',
+    price: 'From £34 per hour (beginner); improver to expert from £42',
     note: null
   },
   {
@@ -134,6 +142,7 @@ export const verifiedWavePools: WavePool[] = [
     description: 'A Wavegarden Cove lagoon in the Swiss Alps, landlocked further from any coast than almost anywhere else on this list.',
     website: 'alaia.ch',
     bookingUrl: 'https://booking.alaiabay.ch/',
+    price: 'CHF 149 coached, CHF 129 guided, CHF 89 free surf (validated regulars)',
     note: null
   },
   {
@@ -148,6 +157,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "Europe's largest wave pool by surface area, running Endless Surf's newest-generation wave technology just north of Munich.",
     website: 'surftown.de',
     bookingUrl: 'https://surftown.de/en/surf/level',
+    price: 'From €95 per 55-minute session; Point Break about €159',
     note: null
   },
   {
@@ -162,6 +172,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "The first Wavegarden Cove in the southern hemisphere, built next to Melbourne's airport and widely credited with proving the commercial model for the whole industry.",
     website: 'urbnsurf.com',
     bookingUrl: 'https://urbnsurf.com/melbourne/',
+    price: 'From AUD 39 (whitewater bays); point sessions from AUD 114',
     note: null
   },
   {
@@ -176,6 +187,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "URBNSURF's second Australian site, at Sydney Olympic Park — same Wavegarden Cove technology as Melbourne.",
     website: 'urbnsurf.com',
     bookingUrl: 'https://urbnsurf.com/sydney/',
+    price: 'From AUD 39 (whitewater bays); point sessions from AUD 119',
     note: null
   },
   {
@@ -190,6 +202,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "One of the largest Wavegarden Cove installations built, west of Seoul — reportedly built the wave-pool industry's biggest single lagoon at the time it opened.",
     website: 'wavepark.co.kr',
     bookingUrl: 'https://www.wavepark.co.kr/',
+    price: 'Free surf about ₩80,000–110,000 per session',
     note: null
   },
   {
@@ -204,6 +217,7 @@ export const verifiedWavePools: WavePool[] = [
     description: 'A PerfectSwell pool built for Olympic-level training near an existing ocean surf beach, giving Japanese surfers consistent conditions year-round.',
     website: 'surfstadium-japan.com',
     bookingUrl: 'https://surfstadium-japan.com/',
+    price: 'From ¥3,800 per session',
     note: null
   },
   {
@@ -219,6 +233,7 @@ export const verifiedWavePools: WavePool[] = [
       "The second Kelly Slater Wave Co. lagoon, on Hudayriyat Island off Abu Dhabi — open to the public since October 2024 with a handful of waves per booked session, shared with only a few other surfers at a time. Hosted the WSL's Surf Abu Dhabi Pro before it was cancelled amid regional conflict.",
     website: 'surfabudhabi.com',
     bookingUrl: 'https://surfabudhabi.com/booking',
+    price: 'Learn to Surf from AED 600; Open Surf AED 1,800 (beginner) to AED 3,500',
     note: 'Premium/limited-capacity sessions — booked well in advance, not casual walk-in'
   },
   {
@@ -234,6 +249,7 @@ export const verifiedWavePools: WavePool[] = [
       "Saudi Arabia's first wave pool and the world's first saltwater pneumatic wave lagoon, opened March 2026 inside the ADRENA adventure district of the Red Sea Global megaproject. A heart-shaped lagoon producing both lefts and rights, tunable per session.",
     website: 'redseaglobal.com',
     bookingUrl: 'https://www.redseaglobal.com/en/our-destinations/the-red-sea/',
+    price: 'From SAR 300 per session, plus park admission',
     note: 'Pricing not publicly listed at launch'
   },
   {
@@ -249,6 +265,7 @@ export const verifiedWavePools: WavePool[] = [
     description: "Israel's first wave pool, marketed as an all-levels surf lagoon with the country's surf community behind it — wave-generation technology isn't publicly specified on their site.",
     website: 'srfparktlv.co.il',
     bookingUrl: 'https://www.srfparktlv.co.il/en/',
+    price: 'Reef sessions from 360 ILS (55 min); top levels up to 425 ILS',
     note: 'Technology not publicly confirmed'
   },
   {
@@ -263,6 +280,7 @@ export const verifiedWavePools: WavePool[] = [
     description: 'One of the earliest Wavegarden installations anywhere, part of a wider adventure park in inland Abu Dhabi emirate that also runs whitewater rafting.',
     website: 'alainadventure.com',
     bookingUrl: 'https://www.alainadventure.com/',
+    price: 'Park entry from AED 65; surf sessions extra',
     note: 'Older-generation Wavegarden, not the newer Cove system'
   },
   {
@@ -278,7 +296,8 @@ export const verifiedWavePools: WavePool[] = [
       "A theme-park water park in Walt Disney World that doubles as a surf pool: dedicated surf lessons and private before/after-hours rental sessions on a wave generated by dumping water from silos at the deep end. One of the longest-running surfable wave pools in the world, dating to the park's 1989 opening.",
     website: 'disneyworld.disney.go.com',
     bookingUrl: 'https://disneyworld.disney.go.com/recreation/surf-lessons/',
-    note: 'Surf sessions are separate bookings from general park admission, before/after regular hours'
+    price: 'Open Surf about $229–289 (before or after park hours)',
+    note: 'Surf sessions are separate bookings from park admission, before/after regular hours. The park closed for annual refurbishment on 9 September 2026 — check the reopening date.'
   },
   {
     id: 'siam-park-wave-palace',
@@ -293,6 +312,7 @@ export const verifiedWavePools: WavePool[] = [
       "A water-park wave pool on Tenerife that runs dedicated surf sessions before and after regular swimming hours, using Murphy's Waves technology to produce consistent 2-4 ft peaks.",
     website: 'siampark.net',
     bookingUrl: 'https://www.siampark.net/index.php/en/siam-park-en/attractions/family/the-wave-palace',
+    price: null,
     note: 'Surf sessions are reservation-only, outside normal park hours'
   },
   {
@@ -307,7 +327,8 @@ export const verifiedWavePools: WavePool[] = [
     description: "Wavegarden's flagship Latin American site, built inside a large sports/lifestyle club in São Paulo rather than as a standalone resort.",
     website: 'beyondtheclub.com.br',
     bookingUrl: 'https://beyondtheclub.com.br/surf-2/',
-    note: null
+    price: null,
+    note: 'Private members’ club — no public session sales'
   },
   {
     id: 'surfland-brasil',
@@ -321,6 +342,7 @@ export const verifiedWavePools: WavePool[] = [
     description: 'A Wavegarden Cove lagoon on the Santa Catarina coast, in one of Brazil’s best-known surf regions rather than an inland city.',
     website: 'surflandbrasil.com.br',
     bookingUrl: 'https://surflandbrasil.com.br/',
-    note: null
+    price: null,
+    note: 'Surf access is mainly for owners and resort guests; check availability before you travel'
   }
 ];

@@ -197,14 +197,18 @@ export function WavePoolFinder({ pools }: { pools: WavePool[] }) {
                       </p>
                       <p className="flex items-start gap-1.5">
                         <Ticket size={14} className="mt-0.5 shrink-0 text-spray" />
-                        <a
-                          href={pool.bookingUrl}
-                          target="_blank"
-                          rel="noreferrer noopener"
-                          className="text-spray underline decoration-spray/40 underline-offset-2 hover:decoration-spray"
-                        >
-                          Pricing &amp; booking
-                        </a>
+                        <span>
+                          <span className="font-semibold">{pool.price ?? 'No public session price'}</span>
+                          {' · '}
+                          <a
+                            href={pool.bookingUrl}
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            className="text-spray underline decoration-spray/40 underline-offset-2 hover:decoration-spray"
+                          >
+                            Book / current price
+                          </a>
+                        </span>
                       </p>
                     </div>
 
