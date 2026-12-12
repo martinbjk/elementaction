@@ -96,7 +96,7 @@ A planned **Guggenheim Helsinki** went further than most before it was stopped. 
 
 ## Abu Dhabi: the newest Guggenheim
 
-The **Guggenheim Abu Dhabi**, also designed by Frank Gehry, has been planned for almost twenty years. It stands in the **Saadiyat Cultural District**, near the Louvre Abu Dhabi. It is scheduled to open on **11 December 2026**. With around **80,000 m²** in total and about **11,600 m²** of galleries, it will be the largest Guggenheim museum.
+The **Guggenheim Abu Dhabi**, also designed by Frank Gehry, has been planned for almost twenty years. It stands in the **Saadiyat Cultural District**, near the Louvre Abu Dhabi. It is scheduled to open on **11 December 2026**. With around **80,000 m²** in total and about **11,600 m²** of galleries, it will be the largest Guggenheim museum. Read our full guide to the building, the collection and the controversy: [Guggenheim Abu Dhabi opens](/en/inspiration/articles/guggenheim-abu-dhabi-gehry-opening/).
 
 ## Why the Guggenheim matters for design
 

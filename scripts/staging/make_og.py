@@ -194,6 +194,27 @@ ART['podium'] = '''
         <rect x="-70" y="-9" width="140" height="18" rx="9" fill="#1b1d22" stroke="#f5f8fb" stroke-width="4"/>
         <circle cx="-44" cy="16" r="9" fill="ACC"/><circle cx="44" cy="16" r="9" fill="ACC"/>
       </g>'''
+ART['cones'] = '''
+      <path d="M10 372 H440" stroke="#8a8f94" stroke-width="3" stroke-linecap="round"/>
+      <path d="M10 385 Q 120 378 230 385 T 440 385" stroke="#3a6f8f" stroke-width="3" fill="none" opacity=".7"/>
+      <g stroke="#f5f8fb" stroke-width="3.5" fill="#23262b">
+        <rect x="40" y="250" width="110" height="122"/>
+        <rect x="140" y="210" width="130" height="162"/>
+        <rect x="260" y="240" width="120" height="132"/>
+        <rect x="95" y="300" width="250" height="72"/>
+      </g>
+      <g stroke="#f5f8fb" stroke-width="3.5" fill="none">
+        <path d="M70 250 L95 120 L120 250"/>
+        <path d="M175 210 L215 40 L255 210"/>
+        <path d="M285 240 L320 110 L355 240"/>
+        <path d="M380 250 L405 160 L430 250 Z" fill="#23262b"/>
+      </g>
+      <g stroke="ACC" stroke-width="2" opacity=".85">
+        <path d="M195 120 L235 120 M188 150 L242 150 M182 180 L248 180"/>
+        <path d="M303 170 L337 170 M297 200 L343 200"/>
+        <path d="M86 170 L104 170 M80 200 L110 200"/>
+      </g>
+      <g fill="ACC" opacity=".9"><rect x="160" y="320" width="20" height="30"/><rect x="200" y="320" width="20" height="30"/><rect x="240" y="320" width="20" height="30"/></g>'''
 ART['books'] = '''
       <g transform="translate(225 200)">
         <rect x="-150" y="95" width="300" height="34" rx="4" fill="#1b1d22" stroke="#f5f8fb" stroke-width="5"/>
@@ -278,6 +299,10 @@ DATA = [
          kicker='SKATEBOARD — LA28', t1='20 Skaters', t2='to Watch',
          lead='The men and women in form after the first Olympic qualifying season.',
          tags='STREET · PARK · MEN · WOMEN'),
+    dict(slug='guggenheim-abu-dhabi-gehry-opening', acc='#44D62C', art='cones',
+         kicker='INSPIRATION — DESIGN', t1='Guggenheim', t2='Abu Dhabi',
+         lead="Frank Gehry's last great museum opens after twenty years.",
+         tags='ARCHITECTURE · GEHRY · SAADIYAT · 2026'),
     dict(slug='japan-skateboarding-olympic-powerhouse', acc='#e0242f', art='sundeck',
          kicker='SKATEBOARD — JAPAN', t1="Japan's Skate", t2='Machine',
          lead='How the Olympic powerhouse organises, trains and selects its skaters.',
