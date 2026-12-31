@@ -64,7 +64,20 @@
     "allIn": "Todo sobre {section}",
     "events": "{count, plural, =0 {aún no hay eventos} one {# evento} other {# eventos}}",
     "articles": "{count, plural, =0 {aún no hay artículos} one {# artículo} other {# artículos}}",
-    "exploreCta": "Explora el mapa →"
+    "exploreCta": "Explora el mapa →",
+    "now": {
+      "nextBig": "Próximo gran evento",
+      "ongoing": "En curso",
+      "today": "Hoy",
+      "tomorrow": "Mañana",
+      "inDays": "En {n, plural, one {# día} other {# días}}",
+      "toEvent": "Ir al evento →",
+      "seasonKicker": "Temporada",
+      "seasonTitle": "Lo que pasa en {month}",
+      "eventsThisMonth": "{n, plural, one {# evento} other {# eventos}} este mes",
+      "noneThisMonth": "Sin eventos este mes",
+      "allOnMap": "Verlo todo en el mapa →"
+    }
   },
   "calendar": {
     "title": "Calendario: {section}",

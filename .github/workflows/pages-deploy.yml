@@ -7,6 +7,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Bygg om varje morgon kl 04:17 UTC (05:17 svensk vintertid), så att
+  # startsidans "Just nu", kalendrarna och kartan aldrig visar gamla event.
+  schedule:
+    - cron: "17 4 * * *"
 
 permissions:
   contents: read

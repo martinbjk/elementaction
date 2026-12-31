@@ -1,11 +1,13 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { SECTIONS, SECTION_COLORS, type SectionId } from '@/lib/sections';
-import { getEvents, getUpcomingEvents } from '@/lib/events';
+import { getEvents, getUpcomingEvents, localizedCountryName } from '@/lib/events';
 import { getArticles, getLatestAcrossSections } from '@/lib/articles';
 import { withBase } from '@/lib/base-path';
 import { ElementPanels } from '@/components/ElementPanels';
 import { EventPreview } from '@/components/EventPreview';
+import { HomeNow } from '@/components/HomeNow';
+import { computeNow, type NowEvent } from '@/lib/home-now';
 import { verifiedIndoorSkateparks } from '@/lib/article-embeds/skateparks/verified-indoor-skateparks-world.data';
 import { verifiedWavePools } from '@/lib/article-embeds/wavepools/verified-wave-pools-world.data';
 
@@ -31,6 +33,21 @@ export default async function HomePage({ params: { locale } }: { params: { local
   const latest = getLatestAcrossSections(locale, 4);
   // Siffrorna i ingressen räknas vid varje bygge, så de stämmer alltid.
   const totalEvents = SECTIONS.reduce((n, s) => n + getUpcomingEvents(s).length, 0); // bara kommande, som på kartan
+  // "Just nu"-panelen: kommande event inom ett år, i kompakt form för webbläsaren.
+  const horizon = new Date(Date.now() + 365 * 86_400_000).toISOString().slice(0, 10);
+  const nowEvents: NowEvent[] = SECTIONS.flatMap((s) =>
+    getUpcomingEvents(s)
+      .filter((e) => e.startDate.slice(0, 10) <= horizon)
+      .map((e) => ({
+        s,
+        slug: e.slug,
+        n: e.name,
+        p: [e.location.city, localizedCountryName(e.location.countryCode, locale, e.location.country ?? '')].filter(Boolean).join(', '),
+        a: e.startDate.slice(0, 10),
+        b: e.endDate.slice(0, 10),
+        pro: e.level === 'pro'
+      }))
+  );
 
   return (
     <div data-section="home" className="surface-home">
@@ -50,6 +67,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
         <Link href="/explore" className="mt-5 inline-flex items-center rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
           {t('home.exploreCta')}
         </Link>
+      </div>
+
+      <div className="px-1.5 pb-1.5">
+        <HomeNow events={nowEvents} initial={computeNow(nowEvents, new Date())} locale={locale} />
       </div>
 
       <ElementPanels locale={locale} counts={counts} />

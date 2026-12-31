@@ -64,7 +64,20 @@
     "allIn": "Allt inom {section}",
     "events": "{count, plural, =0 {inga event än} one {# event} other {# event}}",
     "articles": "{count, plural, =0 {inga artiklar än} one {# artikel} other {# artiklar}}",
-    "exploreCta": "Utforska kartan →"
+    "exploreCta": "Utforska kartan →",
+    "now": {
+      "nextBig": "Nästa stora event",
+      "ongoing": "Pågår nu",
+      "today": "I dag",
+      "tomorrow": "I morgon",
+      "inDays": "Om {n, plural, one {# dag} other {# dagar}}",
+      "toEvent": "Till eventet →",
+      "seasonKicker": "Säsong nu",
+      "seasonTitle": "Det här händer i {month}",
+      "eventsThisMonth": "{n, plural, one {# event} other {# event}} den här månaden",
+      "noneThisMonth": "Inga event den här månaden",
+      "allOnMap": "Se allt på kartan →"
+    }
   },
   "calendar": {
     "title": "Kalender: {section}",
