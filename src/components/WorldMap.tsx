@@ -93,9 +93,11 @@ export function WorldMap({ items, locale, labels }: { items: ExploreItem[]; loca
       const L = (await import('leaflet')).default;
       if (cancelled || !el.current || map.current) return;
       const m = L.map(el.current, { worldCopyJump: true, minZoom: 2, zoomControl: true }).setView([30, 10], 2);
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-        subdomains: 'abcd',
+      // OpenStreetMaps egna kartbilder: gratis, ingen nyckel, kräver att källan anges.
+      // De görs mörka med CSS-filtret .ea-tiles i globals.css.
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+        className: 'ea-tiles',
         maxZoom: 18
       }).addTo(m);
       map.current = m;

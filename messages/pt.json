@@ -386,7 +386,7 @@
     "copy": "Copiar link",
     "copied": "Link copiado",
     "none": "Nada corresponde a esses filtros.",
-    "precision": "Os lugares aparecem ao nível da cidade, não na morada exata; os eventos têm coordenadas próprias. Confirma sempre a morada antes de viajar. Mapa: © contribuidores do OpenStreetMap, © CARTO — as imagens são carregadas dos servidores da CARTO.",
+    "precision": "Os lugares aparecem ao nível da cidade, não na morada exata; os eventos têm coordenadas próprias. Confirma sempre a morada antes de viajar. Mapa: © contribuidores do OpenStreetMap — as imagens são carregadas dos servidores do OpenStreetMap.",
     "types": {
       "event": "Eventos",
       "park": "Skateparks cobertos",

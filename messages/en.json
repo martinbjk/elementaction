@@ -386,7 +386,7 @@
     "copy": "Copy link",
     "copied": "Link copied",
     "none": "Nothing matches those filters.",
-    "precision": "Places are pinned at town level, not the exact address; events use their own coordinates. Always check the address before you travel. Map tiles: © OpenStreetMap contributors, © CARTO — the tiles load from CARTO's servers.",
+    "precision": "Places are pinned at town level, not the exact address; events use their own coordinates. Always check the address before you travel. Map tiles: © OpenStreetMap contributors — the tiles load from OpenStreetMap's servers.",
     "types": {
       "event": "Events",
       "park": "Indoor skateparks",

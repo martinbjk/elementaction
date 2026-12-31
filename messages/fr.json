@@ -386,7 +386,7 @@
     "copy": "Copier le lien",
     "copied": "Lien copié",
     "none": "Rien ne correspond à ces filtres.",
-    "precision": "Les lieux sont placés au niveau de la ville, pas à l'adresse exacte ; les événements ont leurs propres coordonnées. Vérifie toujours l'adresse avant de partir. Fonds de carte : © contributeurs OpenStreetMap, © CARTO — chargés depuis les serveurs de CARTO.",
+    "precision": "Les lieux sont placés au niveau de la ville, pas à l'adresse exacte ; les événements ont leurs propres coordonnées. Vérifie toujours l'adresse avant de partir. Fonds de carte : © contributeurs OpenStreetMap — chargés depuis les serveurs d'OpenStreetMap.",
     "types": {
       "event": "Événements",
       "park": "Skateparks couverts",

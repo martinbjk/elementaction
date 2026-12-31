@@ -386,7 +386,7 @@
     "copy": "Kopiera länk",
     "copied": "Länken kopierad",
     "none": "Inget matchar filtren.",
-    "precision": "Platserna visas på ortnivå, inte exakt adress; event har egna koordinater. Kontrollera alltid adressen innan du åker. Kartbilder: © OpenStreetMap-bidragsgivare, © CARTO — kartbilderna hämtas från CARTO:s servrar.",
+    "precision": "Platserna visas på ortnivå, inte exakt adress; event har egna koordinater. Kontrollera alltid adressen innan du åker. Kartbilder: © OpenStreetMap-bidragsgivare — kartbilderna hämtas från OpenStreetMaps servrar.",
     "types": {
       "event": "Event",
       "park": "Inomhusskateparker",

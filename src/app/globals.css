@@ -261,3 +261,6 @@ div.leaflet-container { background: #191a1d; }
 .leaflet-container { font: inherit; }
 .leaflet-container .leaflet-control-attribution { background: rgba(14,15,17,.75); color: rgba(255,255,255,.6); }
 .leaflet-container .leaflet-control-attribution a { color: rgba(255,255,255,.8); }
+
+/* OSM-kartbilderna i mörkt läge: inverterade, utan blåstick. */
+.ea-tiles { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.35); }

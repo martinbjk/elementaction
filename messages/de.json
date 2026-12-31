@@ -386,7 +386,7 @@
     "copy": "Link kopieren",
     "copied": "Link kopiert",
     "none": "Nichts passt zu diesen Filtern.",
-    "precision": "Orte sind auf Ortsebene markiert, nicht an der genauen Adresse; Events haben eigene Koordinaten. Prüfe die Adresse immer vor der Reise. Kartenkacheln: © OpenStreetMap-Mitwirkende, © CARTO — sie werden von CARTOs Servern geladen.",
+    "precision": "Orte sind auf Ortsebene markiert, nicht an der genauen Adresse; Events haben eigene Koordinaten. Prüfe die Adresse immer vor der Reise. Kartenkacheln: © OpenStreetMap-Mitwirkende — sie werden von den Servern von OpenStreetMap geladen.",
     "types": {
       "event": "Events",
       "park": "Indoor-Skateparks",
