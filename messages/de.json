@@ -14,7 +14,8 @@
     "search": "Suche",
     "tools": "Tools",
     "tip": "Event melden",
-    "openData": "Offene Daten"
+    "openData": "Offene Daten",
+    "explore": "Karte"
   },
   "sections": {
     "surfing": {
@@ -56,13 +57,14 @@
   "home": {
     "kicker": "Vier Elemente. Eine Bewegung.",
     "title": "Wasser. Beton. Schnee. Geist.",
-    "lead": "Wo fährst du als Nächstes? {events} Events, {parks} Indoor-Skateparks und {pools} Wellenbecken, jedes anhand der Quelle geprüft.",
+    "lead": "Wo fährst du als Nächstes? {events} kommende Events, {parks} Indoor-Skateparks und {pools} Wellenbecken, jedes anhand der Quelle geprüft.",
     "enter": "Eintreten",
     "nextUp": "Demnächst",
     "latest": "Neu auf der Seite",
     "allIn": "Alles zu {section}",
     "events": "{count, plural, =0 {noch keine Events} one {# Event} other {# Events}}",
-    "articles": "{count, plural, =0 {noch keine Artikel} one {# Artikel} other {# Artikel}}"
+    "articles": "{count, plural, =0 {noch keine Artikel} one {# Artikel} other {# Artikel}}",
+    "exploreCta": "Zur Karte →"
   },
   "calendar": {
     "title": "Kalender: {section}",
@@ -364,6 +366,33 @@
         "title": "Snowboardgebiete",
         "body": "Ausgewählte Gebiete mit Gipfelhöhe, Pistenkilometern, Liften, Saisondaten sowie Halfpipe, Gletscher und Park."
       }
+    }
+  },
+  "explore": {
+    "kicker": "Alle Events und Orte auf einer Karte",
+    "title": "Die Weltkarte",
+    "metaTitle": "Weltkarte des Boardsports: Events, Skateparks, Wellenbecken, Shops, Gebiete",
+    "metaDescription": "Alle kommenden Surf-, Skate- und Snowboard-Events sowie Indoor-Skateparks, Wellenbecken, Skateshops und Snowboardgebiete auf einer Karte. Nach Sport, Typ und Monat filtern.",
+    "lead": "{events} kommende Events und {places} Orte zum Fahren, Einkaufen und Bleiben. Nach Sport, Typ und Monat filtern und die Ansicht teilen.",
+    "all": "Alle",
+    "sport": "Sport",
+    "type": "Typ",
+    "month": "Monat",
+    "anyMonth": "Alle Monate",
+    "monthNote": "Der Monatsfilter gilt für Events.",
+    "showing": "{shown} von {total}",
+    "readMore": "Mehr lesen",
+    "reset": "Filter zurücksetzen",
+    "copy": "Link kopieren",
+    "copied": "Link kopiert",
+    "none": "Nichts passt zu diesen Filtern.",
+    "precision": "Orte sind auf Ortsebene markiert, nicht an der genauen Adresse; Events haben eigene Koordinaten. Prüfe die Adresse immer vor der Reise. Kartenkacheln: © OpenStreetMap-Mitwirkende, © CARTO — sie werden von CARTOs Servern geladen.",
+    "types": {
+      "event": "Events",
+      "park": "Indoor-Skateparks",
+      "pool": "Wellenbecken",
+      "shop": "Skateshops",
+      "resort": "Snowboardgebiete"
     }
   }
 }

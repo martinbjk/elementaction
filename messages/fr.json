@@ -14,7 +14,8 @@
     "search": "Rechercher",
     "tools": "Outils",
     "tip": "Proposer un événement",
-    "openData": "Données ouvertes"
+    "openData": "Données ouvertes",
+    "explore": "Carte"
   },
   "sections": {
     "surfing": {
@@ -56,13 +57,14 @@
   "home": {
     "kicker": "Quatre éléments. Une action.",
     "title": "Eau. Béton. Neige. Esprit.",
-    "lead": "Où rides-tu la prochaine fois ? {events} événements, {parks} skateparks couverts et {pools} piscines à vagues, tous vérifiés à la source.",
+    "lead": "Où rides-tu la prochaine fois ? {events} événements à venir, {parks} skateparks couverts et {pools} piscines à vagues, tous vérifiés à la source.",
     "enter": "Entrer",
     "nextUp": "Bientôt",
     "latest": "Nouveau sur le site",
     "allIn": "Tout sur {section}",
     "events": "{count, plural, =0 {aucun événement pour l’instant} one {# événement} other {# événements}}",
-    "articles": "{count, plural, =0 {aucun article pour l’instant} one {# article} other {# articles}}"
+    "articles": "{count, plural, =0 {aucun article pour l’instant} one {# article} other {# articles}}",
+    "exploreCta": "Explorer la carte →"
   },
   "calendar": {
     "title": "Calendrier : {section}",
@@ -364,6 +366,33 @@
         "title": "Stations de snowboard",
         "body": "Stations sélectionnées avec altitude maximale, kilomètres de pistes, remontées, dates de saison et équipements comme halfpipe, glacier et snowpark."
       }
+    }
+  },
+  "explore": {
+    "kicker": "Tous les événements et lieux sur une carte",
+    "title": "La carte du monde",
+    "metaTitle": "Carte mondiale de la glisse : événements, skateparks, piscines à vagues, shops, stations",
+    "metaDescription": "Tous les événements de surf, skate et snowboard à venir, plus les skateparks couverts, piscines à vagues, skateshops et stations de snowboard sur une carte. Filtre par sport, type et mois.",
+    "lead": "{events} événements à venir et {places} lieux où rider, acheter et séjourner. Filtre par sport, type et mois, puis partage la vue.",
+    "all": "Tous",
+    "sport": "Sport",
+    "type": "Type",
+    "month": "Mois",
+    "anyMonth": "Tous les mois",
+    "monthNote": "Le filtre par mois s'applique aux événements.",
+    "showing": "{shown} sur {total}",
+    "readMore": "En savoir plus",
+    "reset": "Effacer les filtres",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "none": "Rien ne correspond à ces filtres.",
+    "precision": "Les lieux sont placés au niveau de la ville, pas à l'adresse exacte ; les événements ont leurs propres coordonnées. Vérifie toujours l'adresse avant de partir. Fonds de carte : © contributeurs OpenStreetMap, © CARTO — chargés depuis les serveurs de CARTO.",
+    "types": {
+      "event": "Événements",
+      "park": "Skateparks couverts",
+      "pool": "Piscines à vagues",
+      "shop": "Skateshops",
+      "resort": "Stations de snowboard"
     }
   }
 }

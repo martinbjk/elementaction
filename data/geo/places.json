@@ -1,0 +1,889 @@
+{
+ "_info": "Koordinater på ortnivå (stadens mittpunkt, inte exakt adress) för platser som saknar egna koordinater. Nyckel = typ:id. Skapad 2026-12-31 från GeoNames-data (all-the-cities, geonamescache) och Wikipedia. Ny plats utan rad här visas inte på kartan. Rader som börjar med \"event:\" är reserv för event vars JSON saknar lat/lng (närmaste ort: Baqueira→Vielha, Rogla→Zreče, Snowbird→Sandy).",
+ "places": {
+  "event:snowboard/fis-big-air-kreischberg-2027": [
+   47.1,
+   14.1
+  ],
+  "event:snowboard/fis-parallel-rogla-2027": [
+   46.3822,
+   15.3792
+  ],
+  "event:snowboard/freeride-world-tour-baqueira-2027": [
+   42.702,
+   0.7956
+  ],
+  "event:snowboard/freeride-world-tour-fieberbrunn-2027": [
+   47.4763,
+   12.5435
+  ],
+  "event:snowboard/freeride-world-tour-georgia-2027": [
+   43.0438,
+   42.7237
+  ],
+  "event:snowboard/freeride-world-tour-snowbird-2027": [
+   40.5916,
+   -111.8841
+  ],
+  "event:snowboard/freeride-world-tour-verbier-2027": [
+   46.1002,
+   7.2265
+  ],
+  "park:2nd-nature": [
+   41.2901,
+   -73.9204
+  ],
+  "park:5050-skatepark": [
+   40.5623,
+   -74.1399
+  ],
+  "park:above-board-skatepark-and-skate-shop": [
+   36.0726,
+   -79.792
+  ],
+  "park:adrenaline-alley": [
+   52.4964,
+   -0.6894
+  ],
+  "park:aktivitetshuset-jutan-skatepark": [
+   56.0467,
+   12.6944
+  ],
+  "park:all-in-action-sports": [
+   43.3435,
+   -81.4793
+  ],
+  "park:area-51": [
+   51.4408,
+   5.4778
+  ],
+  "park:boa-sombra": [
+   39.3381,
+   -9.3263
+  ],
+  "park:braggaparkid": [
+   65.6835,
+   -18.0878
+  ],
+  "park:breaking-free-skatepark": [
+   43.1548,
+   -77.6156
+  ],
+  "park:bryggeriet-malmo-skatepark": [
+   55.6059,
+   13.0007
+  ],
+  "park:bunny-hop": [
+   55.7522,
+   37.6156
+  ],
+  "park:copenhagen-skatepark-cph-skatepark": [
+   55.6759,
+   12.5655
+  ],
+  "park:czech-park": [
+   50.088,
+   14.4208
+  ],
+  "park:dalbanan": [
+   60.4858,
+   15.4371
+  ],
+  "park:dialled-indoor-skatepark": [
+   -37.6417,
+   176.1861
+  ],
+  "park:ekl-skate-park": [
+   34.7662,
+   135.6276
+  ],
+  "park:f51": [
+   51.0817,
+   1.1673
+  ],
+  "park:flipside-skatepark": [
+   58.0981,
+   6.6918
+  ],
+  "park:food-court-skatepark": [
+   42.8865,
+   -78.8784
+  ],
+  "park:fryshuset-stockholm-skatepark": [
+   59.3294,
+   18.0687
+  ],
+  "park:game-streetmekka-viborg": [
+   56.4532,
+   9.402
+  ],
+  "park:gnarp-skatehall": [
+   62.0487,
+   17.2586
+  ],
+  "park:gotaverket-skatepark": [
+   57.7072,
+   11.9668
+  ],
+  "park:grip-skatepark": [
+   61.4991,
+   23.7871
+  ],
+  "park:hal12": [
+   55.6415,
+   12.0803
+  ],
+  "park:hal22": [
+   56.4158,
+   10.8782
+  ],
+  "park:hangaren": [
+   58.4109,
+   15.6216
+  ],
+  "park:harboore-skatepark": [
+   56.6175,
+   8.1807
+  ],
+  "park:hasco-skatepark-skateshop": [
+   34.6667,
+   135.5833
+  ],
+  "park:hmi-skate-park": [
+   49.383,
+   -121.4414
+  ],
+  "park:inpark-indoor-skate-madrid": [
+   40.1908,
+   -3.6789
+  ],
+  "park:kontula-luuppi": [
+   60.1695,
+   24.9354
+  ],
+  "park:la-fievre-hs36": [
+   46.516,
+   6.6328
+  ],
+  "park:label-skate-park": [
+   14.4506,
+   120.9828
+  ],
+  "park:ladan-norrkopings-skatehall": [
+   58.5942,
+   16.1826
+  ],
+  "park:lodz-skate-club": [
+   51.7706,
+   19.4739
+  ],
+  "park:ls-ten-skatepark": [
+   53.7965,
+   -1.5478
+  ],
+  "park:madramps": [
+   40.4165,
+   -3.7026
+  ],
+  "park:monster-skatepark": [
+   -33.8498,
+   151.0683
+  ],
+  "park:mount-hawke-skatepark": [
+   50.2332,
+   -5.2243
+  ],
+  "park:murasaki-park-tokyo": [
+   35.6895,
+   139.6917
+  ],
+  "park:oslo-skatehall": [
+   59.9127,
+   10.7461
+  ],
+  "park:override-indoor-skatepark": [
+   54.9804,
+   -1.4842
+  ],
+  "park:porvoo-indoor-skatehall": [
+   60.3923,
+   25.6651
+  ],
+  "park:ramp-1-skatepark": [
+   53.3925,
+   -2.5802
+  ],
+  "park:rampattak": [
+   -27.6234,
+   152.7607
+  ],
+  "park:rampstroy-house": [
+   55.7522,
+   37.6156
+  ],
+  "park:rampworld": [
+   51.48,
+   -3.18
+  ],
+  "park:rampworx-skatepark": [
+   53.4106,
+   -2.9779
+  ],
+  "park:rampyard-skatepark": [
+   54.5968,
+   -5.9254
+  ],
+  "park:shed-of-shred-skatepark-alingsas-skatehall": [
+   57.9303,
+   12.5335
+  ],
+  "park:shred-industries": [
+   42.6526,
+   -73.7562
+  ],
+  "park:shred-skatepark": [
+   55.4627,
+   -4.6339
+  ],
+  "park:skate-loft": [
+   43.7001,
+   -79.4163
+  ],
+  "park:skatehalle-berlin": [
+   52.5244,
+   13.4105
+  ],
+  "park:skatepark-of-tampa-spot": [
+   27.9475,
+   -82.4584
+  ],
+  "park:slam-factory": [
+   -33.4244,
+   151.344
+  ],
+  "park:snobahn-thornton": [
+   39.868,
+   -104.9719
+  ],
+  "park:snowline-board-park": [
+   34.7824,
+   135.4693
+  ],
+  "park:sonderborg-skatepark": [
+   54.909,
+   9.7892
+  ],
+  "park:sonsk8-indoor-skatepark": [
+   -36.8485,
+   174.7635
+  ],
+  "park:streetpark": [
+   50.0614,
+   19.9366
+  ],
+  "park:switch-signal-skatepark": [
+   40.4237,
+   -79.8828
+  ],
+  "park:the-compound": [
+   51.0501,
+   -114.0853
+  ],
+  "park:the-park-geelong": [
+   -38.1471,
+   144.3607
+  ],
+  "park:the-shed-skatepark": [
+   -38.1153,
+   145.2981
+  ],
+  "park:the-village-park-supply": [
+   -27.5646,
+   153.0407
+  ],
+  "park:the-yago-skateboard-park": [
+   35.5613,
+   139.7161
+  ],
+  "park:transition-extreme": [
+   57.1437,
+   -2.0981
+  ],
+  "park:uddevalla-skatehall": [
+   58.3478,
+   11.9424
+  ],
+  "park:unit-23-skatepark": [
+   55.9443,
+   -4.5706
+  ],
+  "park:vans-skate-space-198": [
+   40.6501,
+   -73.9496
+  ],
+  "park:vejgaard-skatepark": [
+   57.048,
+   9.9187
+  ],
+  "park:wallride": [
+   56.8777,
+   14.8091
+  ],
+  "park:woodpark": [
+   52.2298,
+   21.0118
+  ],
+  "park:woodward-riviera-maya": [
+   20.5008,
+   -87.2265
+  ],
+  "park:x-hall-skatepark": [
+   55.6794,
+   12.5346
+  ],
+  "park:zero-gravity-skatepark": [
+   54.2697,
+   -8.4694
+  ],
+  "pool:adrena-red-sea": [
+   25.0213,
+   37.2685
+  ],
+  "pool:al-ain-adventure": [
+   24.1917,
+   55.7606
+  ],
+  "pool:alaia-bay": [
+   46.2274,
+   7.3556
+  ],
+  "pool:atlantic-park-surf": [
+   36.8529,
+   -75.978
+  ],
+  "pool:beyond-the-club": [
+   -23.5475,
+   -46.6361
+  ],
+  "pool:dsrt-surf": [
+   33.7225,
+   -116.377
+  ],
+  "pool:lost-shore-surf-resort": [
+   55.9521,
+   -3.1965
+  ],
+  "pool:o2-surftown-muc": [
+   48.1374,
+   11.5755
+  ],
+  "pool:palm-springs-surf-club": [
+   33.8303,
+   -116.5453
+  ],
+  "pool:shizunami-surf-stadium": [
+   34.9833,
+   138.3833
+  ],
+  "pool:siam-park-wave-palace": [
+   28.1227,
+   -16.726
+  ],
+  "pool:skudin-surf-american-dream": [
+   40.834,
+   -74.0971
+  ],
+  "pool:srf-park-tlv": [
+   32.0809,
+   34.7806
+  ],
+  "pool:surf-abu-dhabi": [
+   24.4512,
+   54.397
+  ],
+  "pool:surf-ranch": [
+   36.3008,
+   -119.7829
+  ],
+  "pool:surfland-brasil": [
+   -28.0233,
+   -48.6133
+  ],
+  "pool:the-wave-bristol": [
+   51.4552,
+   -2.5966
+  ],
+  "pool:typhoon-lagoon": [
+   28.5383,
+   -81.3792
+  ],
+  "pool:urbnsurf-melbourne": [
+   -37.814,
+   144.9633
+  ],
+  "pool:urbnsurf-sydney": [
+   -33.8678,
+   151.2073
+  ],
+  "pool:waco-surf": [
+   31.5493,
+   -97.1467
+  ],
+  "pool:wave-park-siheung": [
+   37.3799,
+   126.8029
+  ],
+  "resort:breckenridge": [
+   32.7557,
+   -98.9023
+  ],
+  "resort:cardrona": [
+   -44.7,
+   169.15
+  ],
+  "resort:chamonix-grands-montets": [
+   45.9237,
+   6.8693
+  ],
+  "resort:courmayeur": [
+   45.7966,
+   6.9689
+  ],
+  "resort:damuls-mellau": [
+   47.2803,
+   9.8916
+  ],
+  "resort:grandvalira": [
+   42.5676,
+   1.5976
+  ],
+  "resort:jasna": [
+   49.0806,
+   19.6222
+  ],
+  "resort:la-plagne-paradiski": [
+   45.5556,
+   6.6504
+  ],
+  "resort:laax": [
+   46.8045,
+   9.2579
+  ],
+  "resort:les-arcs-paradiski": [
+   45.6146,
+   6.7684
+  ],
+  "resort:les-deux-alpes": [
+   45.0116,
+   6.1255
+  ],
+  "resort:mammoth-mountain": [
+   37.6486,
+   -118.9721
+  ],
+  "resort:mayrhofen": [
+   47.1667,
+   11.8667
+  ],
+  "resort:meribel-val-thorens-3-vallees": [
+   45.415,
+   6.565
+  ],
+  "resort:morzine-avoriaz-portes-du-soleil": [
+   46.1815,
+   6.7066
+  ],
+  "resort:niseko-united": [
+   42.7787,
+   140.669
+  ],
+  "resort:saas-fee": [
+   46.108,
+   7.9274
+  ],
+  "resort:st-anton-ski-arlberg": [
+   47.1275,
+   10.2637
+  ],
+  "resort:sun-peaks": [
+   50.8762,
+   -119.9108
+  ],
+  "resort:tignes-val-d-isere": [
+   45.496,
+   6.9246
+  ],
+  "resort:trysil": [
+   61.3148,
+   12.2637
+  ],
+  "resort:verbier-4-vallees": [
+   46.1002,
+   7.2265
+  ],
+  "resort:whistler-blackcomb": [
+   50.1182,
+   -122.954
+  ],
+  "resort:zermatt-cervinia": [
+   46.02,
+   7.7486
+  ],
+  "shop:35th-north-seattle": [
+   47.6062,
+   -122.3321
+  ],
+  "shop:7hills-rome": [
+   41.8919,
+   12.5113
+  ],
+  "shop:alis-copenhagen": [
+   55.6759,
+   12.5655
+  ],
+  "shop:annex-hunting-lodge-oslo": [
+   59.9127,
+   10.7461
+  ],
+  "shop:arrow-beast-paris": [
+   48.8534,
+   2.3488
+  ],
+  "shop:ben-g-amsterdam": [
+   52.374,
+   4.8897
+  ],
+  "shop:beyond-helsinki": [
+   60.1695,
+   24.9354
+  ],
+  "shop:blue-tile-lounge-toronto": [
+   43.7001,
+   -79.4163
+  ],
+  "shop:board-yard-zurich": [
+   47.3667,
+   8.55
+  ],
+  "shop:boardlife-jonkoping": [
+   57.7814,
+   14.1562
+  ],
+  "shop:bonkers-frankfurt": [
+   50.1155,
+   8.6842
+  ],
+  "shop:bryggeriet-skateshop-malmo": [
+   55.6059,
+   13.0007
+  ],
+  "shop:cal-skate-skateboards-portland": [
+   45.5234,
+   -122.6762
+  ],
+  "shop:california-skateshop-warsaw": [
+   52.2298,
+   21.0118
+  ],
+  "shop:circus-circus-copenhagen": [
+   55.6759,
+   12.5655
+  ],
+  "shop:citizen-skate-shop-chicago": [
+   41.85,
+   -87.65
+  ],
+  "shop:civilist-berlin": [
+   52.5244,
+   13.4105
+  ],
+  "shop:collateral-zurich": [
+   47.3667,
+   8.55
+  ],
+  "shop:cowtown-skateboards-phoenix": [
+   33.4484,
+   -112.074
+  ],
+  "shop:coyote-grind-lounge-stockholm": [
+   59.3294,
+   18.0687
+  ],
+  "shop:cybercafe-lisbon": [
+   38.7167,
+   -9.1333
+  ],
+  "shop:dagger-family-madrid": [
+   40.4165,
+   -3.7026
+  ],
+  "shop:darkslide-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:dime-montreal": [
+   45.5088,
+   -73.5878
+  ],
+  "shop:dlx-skateshop-san-francisco": [
+   37.7749,
+   -122.4194
+  ],
+  "shop:do-you-copenhagen": [
+   55.6759,
+   12.5655
+  ],
+  "shop:easy-rider-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:eightynine-voss": [
+   60.6287,
+   6.4147
+  ],
+  "shop:el-nino-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:eva-hardware-stockholm": [
+   59.3294,
+   18.0687
+  ],
+  "shop:freedom-skateshop-vienna": [
+   48.2085,
+   16.3721
+  ],
+  "shop:ftc-skateboarding-san-francisco": [
+   37.7749,
+   -122.4194
+  ],
+  "shop:fuckit-skateboards-norrkoping": [
+   58.5942,
+   16.1826
+  ],
+  "shop:high-rollers-dublin": [
+   53.3331,
+   -6.2489
+  ],
+  "shop:kahalani-boardstore-stockholm": [
+   59.3294,
+   18.0687
+  ],
+  "shop:l-a-skate-co-los-angeles": [
+   34.0522,
+   -118.2437
+  ],
+  "shop:labcph-copenhagen": [
+   55.6759,
+   12.5655
+  ],
+  "shop:labor-skateboard-shop-new-york": [
+   40.7143,
+   -74.006
+  ],
+  "shop:lille-l-kka-oslo": [
+   59.9127,
+   10.7461
+  ],
+  "shop:lobby-skateshop-hamburg": [
+   53.5507,
+   9.993
+  ],
+  "shop:lockwood-avenue-antwerp": [
+   51.2205,
+   4.4003
+  ],
+  "shop:lockwood-hardgoods-antwerp": [
+   51.2205,
+   4.4003
+  ],
+  "shop:low-key-skate-shop-san-francisco": [
+   37.7749,
+   -122.4194
+  ],
+  "shop:manana-skateshop-tampere": [
+   61.4991,
+   23.7871
+  ],
+  "shop:mantis-skateshop-hamburg": [
+   53.5507,
+   9.993
+  ],
+  "shop:menu-skate-shop-vancouver": [
+   49.2497,
+   -123.1193
+  ],
+  "shop:my-favorite-things-helsinki": [
+   60.1695,
+   24.9354
+  ],
+  "shop:mystic-skates-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:no-comply-skateshop-austin": [
+   30.2672,
+   -97.7431
+  ],
+  "shop:nocturnal-skateshop-philadelphia": [
+   39.9523,
+   -75.1638
+  ],
+  "shop:nozbone-paris": [
+   48.8534,
+   2.3488
+  ],
+  "shop:orchard-skateshop-boston": [
+   42.3584,
+   -71.0598
+  ],
+  "shop:palm-isle-skateshop-montreal": [
+   45.5088,
+   -73.5878
+  ],
+  "shop:parlour-skate-shop-london": [
+   51.5085,
+   -0.1257
+  ],
+  "shop:pasteelo-copenhagen": [
+   55.6759,
+   12.5655
+  ],
+  "shop:ponke-s-the-shop-helsinki": [
+   60.1695,
+   24.9354
+  ],
+  "shop:popcorn-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:railslide-frankfurt": [
+   50.1155,
+   8.6842
+  ],
+  "shop:revolution-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:rip-city-skates-santa-monica": [
+   34.0194,
+   -118.4912
+  ],
+  "shop:rollladen-zurich": [
+   47.3667,
+   8.55
+  ],
+  "shop:sh-store-warsaw": [
+   52.2298,
+   21.0118
+  ],
+  "shop:shit-skate-shop-stavanger": [
+   58.9701,
+   5.7333
+  ],
+  "shop:shreddington-snow-lamina-helsinki": [
+   60.1695,
+   24.9354
+  ],
+  "shop:shrn-soo-hot-right-now-munich": [
+   48.1374,
+   11.5755
+  ],
+  "shop:sidewalk-aarhus-aarhus": [
+   56.1567,
+   10.2108
+  ],
+  "shop:sidewalk-skateshop-copenhagen": [
+   55.6759,
+   12.5655
+  ],
+  "shop:sk8land-madrid": [
+   40.4165,
+   -3.7026
+  ],
+  "shop:skate-brooklyn-new-york": [
+   40.7143,
+   -74.006
+  ],
+  "shop:skate-shop-helsinki": [
+   60.1695,
+   24.9354
+  ],
+  "shop:slam-city-skates-london": [
+   51.5085,
+   -0.1257
+  ],
+  "shop:so-hip-it-hurts-toronto": [
+   43.7001,
+   -79.4163
+  ],
+  "shop:st-louis-skateshop-vienna": [
+   48.2085,
+   16.3721
+  ],
+  "shop:stance-skateshop-madrid": [
+   40.4165,
+   -3.7026
+  ],
+  "shop:standtall-gothenburg": [
+   57.7072,
+   11.9668
+  ],
+  "shop:state-bcn-barcelona": [
+   41.3888,
+   2.159
+  ],
+  "shop:stigberget-skateshop-gothenburg": [
+   57.7072,
+   11.9668
+  ],
+  "shop:stratosphere-skateboards-atlanta": [
+   33.749,
+   -84.388
+  ],
+  "shop:streetlab-malmo": [
+   55.6059,
+   13.0007
+  ],
+  "shop:streetmarket-prague": [
+   50.088,
+   14.4208
+  ],
+  "shop:stuntwood-stockholm": [
+   59.3294,
+   18.0687
+  ],
+  "shop:surfers-paradise-varberg": [
+   57.1056,
+   12.2508
+  ],
+  "shop:tenant-new-york": [
+   40.7143,
+   -74.006
+  ],
+  "shop:the-drive-skate-shop-vancouver": [
+   49.2497,
+   -123.1193
+  ],
+  "shop:uncle-funkys-boards-new-york": [
+   40.7143,
+   -74.006
+  ],
+  "shop:uprise-skateshop-chicago": [
+   41.85,
+   -87.65
+  ],
+  "shop:vega-skateshop-paris": [
+   48.8534,
+   2.3488
+  ],
+  "shop:wallstreet-skateshop-lyon": [
+   45.7485,
+   4.8467
+  ],
+  "shop:welcome-skateboarding-madrid": [
+   40.4165,
+   -3.7026
+  ]
+ }
+}

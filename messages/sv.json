@@ -14,7 +14,8 @@
     "search": "Sök",
     "tools": "Verktyg",
     "tip": "Tipsa om event",
-    "openData": "Öppna data"
+    "openData": "Öppna data",
+    "explore": "Karta"
   },
   "sections": {
     "surfing": {
@@ -56,13 +57,14 @@
   "home": {
     "kicker": "Fyra element. En rörelse.",
     "title": "Vatten. Betong. Snö. Sinne.",
-    "lead": "Var ska du åka härnäst? {events} event, {parks} inomhusskateparker och {pools} vågpooler, alla kontrollerade mot källan.",
+    "lead": "Var ska du åka härnäst? {events} kommande event, {parks} inomhusskateparker och {pools} vågpooler, alla kontrollerade mot källan.",
     "enter": "Gå in",
     "nextUp": "Snart dags",
     "latest": "Nytt på sajten",
     "allIn": "Allt inom {section}",
     "events": "{count, plural, =0 {inga event än} one {# event} other {# event}}",
-    "articles": "{count, plural, =0 {inga artiklar än} one {# artikel} other {# artiklar}}"
+    "articles": "{count, plural, =0 {inga artiklar än} one {# artikel} other {# artiklar}}",
+    "exploreCta": "Utforska kartan →"
   },
   "calendar": {
     "title": "Kalender: {section}",
@@ -364,6 +366,33 @@
         "title": "Snowboardorter",
         "body": "Utvalda orter med högsta punkt, pistlängd, liftar, säsongsdatum och sådant som halfpipe, glaciär och park."
       }
+    }
+  },
+  "explore": {
+    "kicker": "Alla event och platser på en karta",
+    "title": "Världskartan",
+    "metaTitle": "Världskarta för brädsport: event, skateparker, vågpooler, shoppar, orter",
+    "metaDescription": "Alla kommande event i surf, skate och snowboard, plus inomhusskateparker, vågpooler, skateshoppar och snowboardorter på en karta. Filtrera på sport, typ och månad.",
+    "lead": "{events} kommande event och {places} platser att åka, handla och bo på. Filtrera på sport, typ och månad och dela vyn.",
+    "all": "Alla",
+    "sport": "Sport",
+    "type": "Typ",
+    "month": "Månad",
+    "anyMonth": "Alla månader",
+    "monthNote": "Månadsfiltret gäller event.",
+    "showing": "Visar {shown} av {total}",
+    "readMore": "Läs mer",
+    "reset": "Rensa filter",
+    "copy": "Kopiera länk",
+    "copied": "Länken kopierad",
+    "none": "Inget matchar filtren.",
+    "precision": "Platserna visas på ortnivå, inte exakt adress; event har egna koordinater. Kontrollera alltid adressen innan du åker. Kartbilder: © OpenStreetMap-bidragsgivare, © CARTO — kartbilderna hämtas från CARTO:s servrar.",
+    "types": {
+      "event": "Event",
+      "park": "Inomhusskateparker",
+      "pool": "Vågpooler",
+      "shop": "Skateshoppar",
+      "resort": "Snowboardorter"
     }
   }
 }

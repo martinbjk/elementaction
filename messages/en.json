@@ -14,7 +14,8 @@
     "search": "Search",
     "tools": "Tools",
     "tip": "Submit an event",
-    "openData": "Open data"
+    "openData": "Open data",
+    "explore": "Map"
   },
   "sections": {
     "surfing": {
@@ -56,13 +57,14 @@
   "home": {
     "kicker": "Four elements. One action.",
     "title": "Water. Concrete. Snow. Mind.",
-    "lead": "Where are you riding next? {events} events, {parks} indoor skateparks and {pools} wave pools, every one checked against its source.",
+    "lead": "Where are you riding next? {events} upcoming events, {parks} indoor skateparks and {pools} wave pools, every one checked against its source.",
     "enter": "Enter",
     "nextUp": "Coming up",
     "latest": "Fresh on the site",
     "allIn": "All in {section}",
     "events": "{count, plural, =0 {no events yet} one {# event} other {# events}}",
-    "articles": "{count, plural, =0 {no articles yet} one {# article} other {# articles}}"
+    "articles": "{count, plural, =0 {no articles yet} one {# article} other {# articles}}",
+    "exploreCta": "Explore the map →"
   },
   "calendar": {
     "title": "{section} calendar",
@@ -364,6 +366,33 @@
         "title": "Snowboard resorts",
         "body": "Selected resorts with top elevation, piste length, lifts, season dates and features such as halfpipe, glacier and terrain park."
       }
+    }
+  },
+  "explore": {
+    "kicker": "Every event and place on one map",
+    "title": "The world map",
+    "metaTitle": "World Map of Board Sports: Events, Skateparks, Wave Pools, Shops, Resorts",
+    "metaDescription": "Every upcoming surf, skate and snowboard event, plus indoor skateparks, wave pools, skate shops and snowboard resorts on one map. Filter by sport, type and month.",
+    "lead": "{events} upcoming events and {places} places to ride, shop and stay. Filter by sport, type and month, then share the view.",
+    "all": "All",
+    "sport": "Sport",
+    "type": "Type",
+    "month": "Month",
+    "anyMonth": "Any month",
+    "monthNote": "The month filter applies to events.",
+    "showing": "Showing {shown} of {total}",
+    "readMore": "Read more",
+    "reset": "Clear filters",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "none": "Nothing matches those filters.",
+    "precision": "Places are pinned at town level, not the exact address; events use their own coordinates. Always check the address before you travel. Map tiles: © OpenStreetMap contributors, © CARTO — the tiles load from CARTO's servers.",
+    "types": {
+      "event": "Events",
+      "park": "Indoor skateparks",
+      "pool": "Wave pools",
+      "shop": "Skate shops",
+      "resort": "Snowboard resorts"
     }
   }
 }

@@ -14,7 +14,8 @@
     "search": "Pesquisar",
     "tools": "Ferramentas",
     "tip": "Sugerir um evento",
-    "openData": "Dados abertos"
+    "openData": "Dados abertos",
+    "explore": "Mapa"
   },
   "sections": {
     "surfing": {
@@ -56,13 +57,14 @@
   "home": {
     "kicker": "Quatro elementos. Uma ação.",
     "title": "Água. Concreto. Neve. Mente.",
-    "lead": "Para onde vais a seguir? {events} eventos, {parks} skateparks cobertos e {pools} piscinas de ondas, todos verificados na fonte.",
+    "lead": "Para onde vais a seguir? {events} próximos eventos, {parks} skateparks cobertos e {pools} piscinas de ondas, todos verificados na fonte.",
     "enter": "Entrar",
     "nextUp": "Em breve",
     "latest": "Novo no site",
     "allIn": "Tudo sobre {section}",
     "events": "{count, plural, =0 {ainda sem eventos} one {# evento} other {# eventos}}",
-    "articles": "{count, plural, =0 {ainda sem artigos} one {# artigo} other {# artigos}}"
+    "articles": "{count, plural, =0 {ainda sem artigos} one {# artigo} other {# artigos}}",
+    "exploreCta": "Explora o mapa →"
   },
   "calendar": {
     "title": "Calendário: {section}",
@@ -364,6 +366,33 @@
         "title": "Estâncias de snowboard",
         "body": "Estâncias selecionadas com altitude máxima, quilómetros de pistas, elevadores, datas de época e extras como halfpipe, glaciar e snowpark."
       }
+    }
+  },
+  "explore": {
+    "kicker": "Todos os eventos e lugares num mapa",
+    "title": "O mapa do mundo",
+    "metaTitle": "Mapa mundial dos desportos de prancha: eventos, skateparks, piscinas de ondas, lojas, estâncias",
+    "metaDescription": "Todos os próximos eventos de surf, skate e snowboard, mais skateparks cobertos, piscinas de ondas, skateshops e estâncias de snowboard num mapa. Filtra por desporto, tipo e mês.",
+    "lead": "{events} próximos eventos e {places} lugares para andar, comprar e ficar. Filtra por desporto, tipo e mês e partilha a vista.",
+    "all": "Todos",
+    "sport": "Desporto",
+    "type": "Tipo",
+    "month": "Mês",
+    "anyMonth": "Todos os meses",
+    "monthNote": "O filtro de mês aplica-se aos eventos.",
+    "showing": "{shown} de {total}",
+    "readMore": "Ler mais",
+    "reset": "Limpar filtros",
+    "copy": "Copiar link",
+    "copied": "Link copiado",
+    "none": "Nada corresponde a esses filtros.",
+    "precision": "Os lugares aparecem ao nível da cidade, não na morada exata; os eventos têm coordenadas próprias. Confirma sempre a morada antes de viajar. Mapa: © contribuidores do OpenStreetMap, © CARTO — as imagens são carregadas dos servidores da CARTO.",
+    "types": {
+      "event": "Eventos",
+      "park": "Skateparks cobertos",
+      "pool": "Piscinas de ondas",
+      "shop": "Skateshops",
+      "resort": "Estâncias de snowboard"
     }
   }
 }

@@ -30,7 +30,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
   const nextUp = SECTIONS.map((s) => ({ section: s, events: getUpcomingEvents(s).slice(0, 3) })).filter((g) => g.events.length);
   const latest = getLatestAcrossSections(locale, 4);
   // Siffrorna i ingressen räknas vid varje bygge, så de stämmer alltid.
-  const totalEvents = SECTIONS.reduce((n, s) => n + counts[s].events, 0);
+  const totalEvents = SECTIONS.reduce((n, s) => n + getUpcomingEvents(s).length, 0); // bara kommande, som på kartan
 
   return (
     <div data-section="home" className="surface-home">
@@ -47,6 +47,9 @@ export default async function HomePage({ params: { locale } }: { params: { local
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
           {t('home.lead', { events: totalEvents, parks: verifiedIndoorSkateparks.length, pools: verifiedWavePools.length })}
         </p>
+        <Link href="/explore" className="mt-5 inline-flex items-center rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
+          {t('home.exploreCta')}
+        </Link>
       </div>
 
       <ElementPanels locale={locale} counts={counts} />

@@ -9,7 +9,7 @@ export const dynamic = 'force-static';
 
 /** Alla sidor × alla språk, med hreflang-alternativ per sida. Artiklar och event bara på sina riktiga språk. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths: string[] = ['', 'about/', 'privacy/', 'tools/', 'tools/surfboard-volume/', 'tools/season-guide/', 'tools/resort-finder/', 'tools/snowboard-size/', 'tools/wetsuit-guide/', 'tools/skate-shop-finder/', 'submit-event/', 'open-data/'];
+  const paths: string[] = ['', 'about/', 'privacy/', 'tools/', 'tools/surfboard-volume/', 'tools/season-guide/', 'tools/resort-finder/', 'tools/snowboard-size/', 'tools/wetsuit-guide/', 'tools/skate-shop-finder/', 'submit-event/', 'open-data/', 'explore/'];
   for (const s of SECTIONS) {
     paths.push(`${s}/`);
     for (const tab of TABS) paths.push(`${s}/${tab}/`);

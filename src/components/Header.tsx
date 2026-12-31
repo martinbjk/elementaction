@@ -5,7 +5,7 @@ import { Link, usePathname } from '@/i18n/navigation';
 import { SECTIONS, SECTION_COLORS, type SectionId } from '@/lib/sections';
 import { Logo, SectionMark } from './Logo';
 import { LanguageSwitcher } from './LanguageSwitcher';
-import { Search, Wrench } from 'lucide-react';
+import { Map as MapIcon, Search, Wrench } from 'lucide-react';
 
 /** Vilken sektion besökaren är i, utifrån sökvägen (/surfing/... osv). */
 export function useActiveSection(): SectionId | null {
@@ -61,6 +61,15 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-1 sm:gap-2">
+          <Link
+            href="/explore"
+            title={t('nav.explore')}
+            className="flex h-10 items-center gap-2 rounded-full px-2.5 text-white/75 transition hover:bg-white/10 hover:text-white"
+          >
+            <MapIcon size={19} aria-hidden />
+            <span className="hidden text-[15px] lg:inline">{t('nav.explore')}</span>
+            <span className="sr-only lg:hidden">{t('nav.explore')}</span>
+          </Link>
           <Link
             href="/tools"
             title={t('nav.tools')}
