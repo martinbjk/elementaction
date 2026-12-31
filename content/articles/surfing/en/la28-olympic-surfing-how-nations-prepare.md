@@ -2,6 +2,8 @@
 title: "Road to LA28: How the Surfing Nations Are Preparing for the Olympics"
 slug: "la28-olympic-surfing-how-nations-prepare"
 category: "reportage"
+format: "reportage"
+hook: "48 surfers at Lower Trestles"
 lang: "en"
 date: "2026-11-19"
 author: "Martin Björck"

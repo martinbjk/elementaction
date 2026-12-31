@@ -2,6 +2,8 @@
 title: "Surfprognoser som proffsen: bojar, bästa sajterna och var du kollar vågorna"
 slug: "surf-forecast-sites-and-buoys-guide"
 category: "reportage"
+format: "guide"
+hook: "Gratis och betalda prognossajter"
 lang: "sv"
 date: "2026-10-14"
 excerpt: "Hur prognosmakare läser havsbojar, vilka surfprognossajter som är gratis och vilka som är värda att betala för, vilka verktyg som passar vilken kust, samt sajter för webbkameror och surfspots. Med priser, källor och en lista över vad vi inte kunde verifiera."

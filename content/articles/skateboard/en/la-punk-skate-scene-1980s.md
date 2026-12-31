@@ -2,6 +2,8 @@
 title: "Skate and Destroy: How LA Punk and Skateboarding Grew Up Together"
 slug: "la-punk-skate-scene-1980s"
 category: "history"
+format: "history"
+hook: "Punk and skating, 1975 to the late '80s"
 lang: "en"
 date: "2026-10-30"
 excerpt: "Drained pools in Santa Monica, a band from Hermosa Beach that toured in a van, a Venice crew that turned skate culture into hardcore. The story of how Southern California punk and skateboarding became one scene, from 1975 to the end of the 1980s."

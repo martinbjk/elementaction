@@ -2,6 +2,8 @@
 title: "Wave Pools of the World: Every Surfable Pool and What a Session Costs"
 slug: "surfable-wave-pools-world"
 category: "reportage"
+format: "list"
+hook: "22 pools with prices and booking links"
 lang: "en"
 date: "2026-12-07"
 excerpt: "A verified, searchable guide to every commercial wave pool open for surfing — location, wave technology, difficulty levels, what a session costs, and where to book."

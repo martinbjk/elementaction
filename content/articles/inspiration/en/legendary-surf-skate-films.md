@@ -2,6 +2,8 @@
 title: "Legendary Surf and Skate Films: From The Endless Summer to Mid90s"
 slug: "legendary-surf-skate-films"
 category: "film"
+format: "list"
+hook: "A $50,000 film that made over $20 million"
 lang: "en"
 date: "2026-11-06"
 excerpt: "A $50,000 travel film that made over $20 million, a skate video that launched an actor's career, and an Oscar-nominated documentary about three friends in Rockford, Illinois. The surf and skate films every board rider should see, and why they matter."

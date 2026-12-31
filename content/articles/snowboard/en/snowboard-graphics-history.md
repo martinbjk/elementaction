@@ -2,6 +2,8 @@
 title: "From Logo to Canvas: A Short History of Snowboard Graphics"
 slug: "snowboard-graphics-history"
 category: "design"
+format: "design"
+hook: "The story told board by board"
 kind: "design"
 lang: "en"
 date: "2026-10-31"

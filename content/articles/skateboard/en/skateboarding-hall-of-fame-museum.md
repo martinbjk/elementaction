@@ -2,6 +2,8 @@
 title: "The Skateboarding Hall of Fame and Museum: Todd Huber's Collection and Every Inductee"
 slug: "skateboarding-hall-of-fame-museum"
 category: "history"
+format: "history"
+hook: "Every inductee, 2009 to 2026"
 lang: "en"
 date: "2026-10-31"
 excerpt: "A collection that started in a garage became the world's first skateboard museum. The story of Todd Huber's Skateboarding Hall of Fame and Museum in Simi Valley, California, and every inductee from 2009 to 2026, with a short note on each."

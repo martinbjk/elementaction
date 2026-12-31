@@ -21,28 +21,28 @@
       "name": "Surf",
       "element": "Agua",
       "tagline": "Agua fría, mares de fondo largos y la caza de la próxima ola.",
-      "intro": "Campeonatos de surf, guías de spots, piscinas de olas y previsiones — de la costa oeste sueca al océano abierto.",
+      "intro": "Mapas de spots de agua fría, todas las piscinas de olas con precios y las competiciones que merecen el viaje, de la costa oeste sueca a Nazaré.",
       "action": "Water action"
     },
     "skateboard": {
       "name": "Skateboard",
       "element": "Hormigón",
       "tagline": "Street, park, vert y slalom — todas las competiciones del planeta.",
-      "intro": "El calendario mundial de skateboard tiene un nuevo hogar: competiciones, reportajes, guías y los vídeos que formaron la cultura.",
+      "intro": "Cada competición del planeta, skateparks cubiertos comprobados para los días de lluvia y las historias detrás del deporte, de Dogtown a LA28.",
       "action": "Concrete action"
     },
     "snowboard": {
       "name": "Snowboard",
       "element": "Nieve",
       "tagline": "Halfpipe, slopestyle y líneas en la gran montaña.",
-      "intro": "Eventos de snowboard, historias de montaña y el diseño detrás de las tablas — hecho para el invierno.",
+      "intro": "Cuándo abren las estaciones, dónde están los snowparks, y las competiciones e historias que marcan el invierno.",
       "action": "Snow action"
     },
     "inspiration": {
       "name": "Inspiración",
       "element": "Mente",
       "tagline": "Diseño, fotografía y viajes — la chispa detrás de cada sesión.",
-      "intro": "Exposiciones, fotografía, diseño y viajes. Las ideas y los lugares que alimentan la cultura de la tabla.",
+      "intro": "Exposiciones, fotografía, cine y arquitectura: las ideas y los lugares de los que vive la cultura de la tabla.",
       "action": "Mind action"
     }
   },
@@ -56,10 +56,10 @@
   "home": {
     "kicker": "Cuatro elementos. Una acción.",
     "title": "Agua. Hormigón. Nieve. Mente.",
-    "lead": "Calendarios, artículos, diseño y vídeos de surf, skateboard y snowboard — y la inspiración que los impulsa.",
+    "lead": "¿Dónde vas a patinar o surfear ahora? {events} eventos, {parks} skateparks cubiertos y {pools} piscinas de olas, todos comprobados en su fuente.",
     "enter": "Entrar",
-    "nextUp": "Próximamente",
-    "latest": "Últimos artículos",
+    "nextUp": "Muy pronto",
+    "latest": "Nuevo en el sitio",
     "allIn": "Todo sobre {section}",
     "events": "{count, plural, =0 {aún no hay eventos} one {# evento} other {# eventos}}",
     "articles": "{count, plural, =0 {aún no hay artículos} one {# artículo} other {# artículos}}"
@@ -70,22 +70,32 @@
     "past": "Pasados",
     "all": "Todos",
     "search": "Buscar evento, ciudad o país",
-    "noResults": "Ningún evento coincide con tus filtros.",
-    "emptyTitle": "El calendario se está construyendo",
-    "emptyBody": "Solo publicamos eventos verificados con la fuente del organizador. Los primeros eventos de {section} están en camino.",
-    "seeAll": "Ver el calendario completo",
+    "noResults": "Nada coincide con esos filtros. Prueba una búsqueda más amplia.",
+    "emptyTitle": "Todo tranquilo por ahora",
+    "emptyBody": "Solo listamos eventos comprobados en la fuente del organizador. ¿Conoces alguno que falte? Mándanos el aviso.",
+    "seeAll": "Los {count} eventos →",
     "count": "{count, plural, one {# evento} other {# eventos}}"
   },
   "articles": {
     "title": "Artículos: {section}",
     "readMore": "Leer artículo",
-    "onlyInEnglish": "Solo en inglés",
-    "onlyInEnglishNote": "Este artículo solo está disponible en inglés por ahora.",
+    "onlyInEnglish": "EN",
+    "onlyInEnglishNote": "Este reportaje está escrito en inglés.",
     "backToArticles": "Todos los artículos",
-    "emptyTitle": "Pronto, los primeros artículos",
+    "emptyTitle": "Los primeros artículos están en camino",
     "emptyBody": "Artículos verificados, con una fuente para cada dato. Los primeros de esta sección se están escribiendo.",
-    "seeAll": "Todos los artículos",
-    "related": "Sigue leyendo"
+    "seeAll": "Los {count} artículos →",
+    "related": "Sigue leyendo",
+    "readTime": "{min} min de lectura",
+    "checked": "Comprobado el {date}",
+    "format": {
+      "guide": "Guía",
+      "list": "Lista",
+      "reportage": "Reportaje",
+      "history": "Historia",
+      "design": "Diseño",
+      "explainer": "Explicación"
+    }
   },
   "design": {
     "title": "Diseño: {section}",
@@ -93,7 +103,7 @@
     "fromArticle": "Del artículo",
     "emptyTitle": "El muro de diseño está vacío — por ahora",
     "emptyBody": "Aquí aparecerán carteles, gráficos de tablas y trabajo visual.",
-    "seeAll": "Abrir el muro de diseño",
+    "seeAll": "Al muro de diseño →",
     "videosTitle": "Diseño en vídeo"
   },
   "videos": {
@@ -102,7 +112,7 @@
     "watch": "Ver en YouTube",
     "emptyTitle": "Aún no hay vídeos elegidos",
     "emptyBody": "Elegimos los vídeos a mano — los primeros de esta sección están en la lista.",
-    "seeAll": "Todos los vídeos"
+    "seeAll": "Todos los vídeos →"
   },
   "status": {
     "upcoming": "Próximo",

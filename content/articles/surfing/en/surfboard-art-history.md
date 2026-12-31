@@ -2,6 +2,8 @@
 title: "The Surfboard as Canvas: Pinlines, Tints, Airbrush and Surf Art"
 slug: "surfboard-art-history"
 category: "design"
+format: "design"
+hook: "From koa wood to paint pens"
 kind: "design"
 lang: "en"
 date: "2026-10-31"

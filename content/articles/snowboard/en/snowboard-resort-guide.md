@@ -2,6 +2,8 @@
 title: "Snowboard Resort Guide: 26 Resorts for Park, Powder, Pistes and Parties"
 slug: "snowboard-resort-guide"
 category: "guide"
+format: "list"
+hook: "26 resorts, 2026/27 figures"
 lang: "en"
 date: "2026-11-07"
 excerpt: "From the Laax superpipe and the glaciers of Saas-Fee to the deep snow of Niseko: 26 resorts that snowboarders keep returning to, with updated 2026/27 figures for altitude, pistes, lifts, parks and season dates."

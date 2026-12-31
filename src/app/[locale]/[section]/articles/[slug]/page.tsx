@@ -91,9 +91,14 @@ export default async function ArticlePage({ params: { locale, section, slug } }:
         <Link data-pagefind-ignore href={`/${section}/articles`} className="text-sm text-sec-muted underline-offset-4 hover:text-sec-ink hover:underline">
           {t('backToArticles')}
         </Link>
-        <p className="mt-6 text-sm text-sec-muted">
-          {formatArticleDate(article.date, locale)}
-          {article.author && <> · <span className="font-semibold text-sec-ink">{article.author}</span></>}
+        <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-sec-muted">
+          <span className="rounded-full bg-sec-accent px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-[0.14em] text-sec-accent-ink">{t(`format.${article.cardFormat}`)}</span>
+          <span>{formatArticleDate(article.date, locale)}</span>
+          {article.author && <><span aria-hidden>·</span><span className="font-semibold text-sec-ink">{article.author}</span></>}
+          <span aria-hidden>·</span>
+          <span>{t('readTime', { min: article.readMinutes })}</span>
+          <span aria-hidden>·</span>
+          <span>{t('checked', { date: formatArticleDate(article.checked ?? article.date, locale) })}</span>
         </p>
         <h1 className="mt-2 font-head text-[clamp(2rem,5vw,3.5rem)] leading-[1.04] text-sec-ink">{article.title}</h1>
         <p className="mt-5 text-lg leading-relaxed text-sec-ink/85">{article.excerpt}</p>
@@ -133,7 +138,7 @@ export default async function ArticlePage({ params: { locale, section, slug } }:
           <BlockHeader title={t('related')} />
           <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {related.map((a) => (
-              <ArticleCard key={`${a.section}-${a.slug}`} article={a} locale={locale} onlyInEnglish={t('onlyInEnglish')} designLabel={tAll('tabs.design')} />
+              <ArticleCard key={`${a.section}-${a.slug}`} article={a} locale={locale} />
             ))}
           </div>
         </section>

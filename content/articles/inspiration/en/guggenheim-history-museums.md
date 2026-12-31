@@ -2,6 +2,8 @@
 title: "The Guggenheim Story: From a Mining Fortune to a Spiral, a Titanium Ship and a Museum in the Gulf"
 slug: "guggenheim-history-museums"
 category: "history"
+format: "history"
+hook: "From a copper fortune to Abu Dhabi"
 lang: "en"
 date: "2026-10-30"
 excerpt: "How a copper heir, a German baroness and Frank Lloyd Wright created one of the world's most famous museums, and how the Guggenheim name spread to Venice, Bilbao and Abu Dhabi. The full history of the foundation and all its museums."

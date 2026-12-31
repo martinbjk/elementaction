@@ -2,6 +2,8 @@
 title: "Rain, Nerves and Two 15-Year-Olds: The Park World Championship in Asunción"
 slug: "park-world-championship-asuncion-2026"
 category: "reportage"
+format: "reportage"
+hook: "Hasegawa and Bijueska take the titles"
 lang: "en"
 date: "2026-10-12"
 excerpt: "Mizuho Hasegawa and Egoitz Bijueska won the 2026 Park World Championship in Paraguay after a week of rain delays, slams and a men's semifinal that took two days to finish. How it unfolded, who made the podium, and what it means for LA28."

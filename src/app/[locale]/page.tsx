@@ -3,10 +3,11 @@ import { Link } from '@/i18n/navigation';
 import { SECTIONS, SECTION_COLORS, type SectionId } from '@/lib/sections';
 import { getEvents, getUpcomingEvents } from '@/lib/events';
 import { getArticles, getLatestAcrossSections } from '@/lib/articles';
-import { formatArticleDate } from '@/lib/articles-shared';
 import { withBase } from '@/lib/base-path';
 import { ElementPanels } from '@/components/ElementPanels';
 import { EventPreview } from '@/components/EventPreview';
+import { verifiedIndoorSkateparks } from '@/lib/article-embeds/skateparks/verified-indoor-skateparks-world.data';
+import { verifiedWavePools } from '@/lib/article-embeds/wavepools/verified-wave-pools-world.data';
 
 /** Rubrikens färger: sektionsfärgerna, något ljusare där det behövs för att läsas på mörk botten. */
 const HEADLINE_COLORS: Record<SectionId, string> = {
@@ -28,6 +29,8 @@ export default async function HomePage({ params: { locale } }: { params: { local
   // Nästa event per sektion som har några — så startsidan speglar alla element.
   const nextUp = SECTIONS.map((s) => ({ section: s, events: getUpcomingEvents(s).slice(0, 3) })).filter((g) => g.events.length);
   const latest = getLatestAcrossSections(locale, 4);
+  // Siffrorna i ingressen räknas vid varje bygge, så de stämmer alltid.
+  const totalEvents = SECTIONS.reduce((n, s) => n + counts[s].events, 0);
 
   return (
     <div data-section="home" className="surface-home">
@@ -41,7 +44,9 @@ export default async function HomePage({ params: { locale } }: { params: { local
             </span>
           ))}
         </h1>
-        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/70">{t('home.lead')}</p>
+        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/70">
+          {t('home.lead', { events: totalEvents, parks: verifiedIndoorSkateparks.length, pools: verifiedWavePools.length })}
+        </p>
       </div>
 
       <ElementPanels locale={locale} counts={counts} />
@@ -74,9 +79,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
                   <span>
                     <span className="flex items-center gap-2 text-sm text-white/55">
                       <span className="h-2 w-2 rounded-full" style={{ background: SECTION_COLORS[a.section].main }} aria-hidden />
-                      {t(`sections.${a.section}.name`)}, {formatArticleDate(a.date, locale)}
+                      {t(`sections.${a.section}.name`)} · {t(`articles.format.${a.cardFormat}`)} · {t('articles.readTime', { min: a.readMinutes })}
                     </span>
                     <span className="mt-1 block font-medium leading-snug text-white group-hover:underline group-hover:underline-offset-4">{a.title}</span>
+                    {a.hook && <span className="mt-1 block text-sm font-semibold" style={{ color: HEADLINE_COLORS[a.section] }}>{a.hook}</span>}
                   </span>
                 </Link>
               </li>

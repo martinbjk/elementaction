@@ -2,6 +2,8 @@
 title: "LA28 Skateboarding: 20 Skaters to Watch on the Road to Los Angeles"
 slug: "la28-skateboarding-skaters-to-watch"
 category: "reportage"
+format: "list"
+hook: "20 skaters, 5 in each event"
 lang: "en"
 date: "2026-12-07"
 author: "Martin Björck"

@@ -2,6 +2,8 @@
 title: "Uncrowded Waves: Nine Surf Trips Away From the Crowds"
 slug: "uncrowded-surf-travel"
 category: "travel"
+format: "list"
+hook: "9 trips away from the crowds"
 lang: "en"
 date: "2026-11-06"
 excerpt: "Arctic beaches under the northern lights, a reef in the Scottish Highlands, a desert barrel in Namibia and a country that limits how many surfers may visit its waves. Nine destinations where you can still find space in the line-up, and how to travel there with respect."

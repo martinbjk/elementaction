@@ -2,6 +2,8 @@
 title: "The Art Under Your Feet: A History of Skateboard Graphics"
 slug: "skateboard-graphics-history"
 category: "design"
+format: "design"
+hook: "50 years of art under your feet"
 kind: "design"
 lang: "en"
 date: "2026-10-31"

@@ -2,6 +2,8 @@
 title: "From Snurfer to Olympic Gold: The History of the Snowboard"
 slug: "snowboard-history"
 category: "history"
+format: "history"
+hook: "From a 1965 toy to Olympic gold"
 lang: "en"
 date: "2026-10-30"
 excerpt: "A Minnesota sled in 1917, a toy built in a Michigan garage on Christmas Day 1965, a handful of stubborn board builders and a fight to get onto the lifts. How snowboarding went from banned to Olympic in about thirty years."

@@ -2,6 +2,8 @@
 title: "The Physics of Surf: How a Storm Becomes a Wave You Can Ride"
 slug: "physics-of-surf-waves"
 category: "science"
+format: "explainer"
+hook: "How wind becomes a wave you can ride"
 lang: "en"
 date: "2026-10-30"
 excerpt: "Every surfable wave starts as wind on the open ocean, often thousands of kilometres away. How waves are born, why swell travels so far, what period really means, and why waves bend, grow and break when they reach the coast."

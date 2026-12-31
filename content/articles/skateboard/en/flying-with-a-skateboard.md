@@ -2,6 +2,8 @@
 title: "Flying With a Skateboard: What You Actually Need to Know"
 slug: "flying-with-a-skateboard"
 category: "reportage"
+format: "guide"
+hook: "Airline and battery rules, checked"
 lang: "en"
 date: "2026-09-06"
 excerpt: "Security rules, battery regulations, and airline policies compared and verified against official sources — for regular boards and electric boards, so you don't find out the hard way at the gate."

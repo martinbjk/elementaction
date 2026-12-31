@@ -2,6 +2,8 @@
 title: "World Skate Games 2026: Mizuho Hasegawa and JD Sanchez Take Vert Gold in Asunción"
 slug: "world-skate-games-2026-vert-asuncion"
 category: "reportage"
+format: "reportage"
+hook: "Hasegawa and Sanchez win vert gold"
 lang: "en"
 date: "2026-10-04"
 excerpt: "Japan's Mizuho Hasegawa and the USA's JD Sanchez opened the skateboarding program at the World Skate Games 2026 in Asunción, Paraguay, by winning the women's and men's Vert World Championships — the first titles decided at a Games running through October 18."

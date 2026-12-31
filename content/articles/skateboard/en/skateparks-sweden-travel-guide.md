@@ -2,6 +2,8 @@
 title: "Skating Sweden: A Searchable Guide to the Country's Concrete Skateparks"
 slug: "skateparks-sweden-travel-guide"
 category: "guide"
+format: "guide"
+hook: "Searchable, from Skåne to Luleå"
 lang: "en"
 date: "2026-11-25"
 author: "Martin Björck"

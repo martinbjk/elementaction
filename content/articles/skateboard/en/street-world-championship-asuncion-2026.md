@@ -2,6 +2,8 @@
 title: "Twelve Misses in a Row: How Onodera and Oda Won the Street World Championship in Asunción"
 slug: "street-world-championship-asuncion-2026"
 category: "reportage"
+format: "reportage"
+hook: "242 skaters from 66 countries"
 lang: "en"
 date: "2026-10-19"
 excerpt: "Ginwoo Onodera, 16, and Yumeka Oda won the 2026 Street World Championship in Paraguay. Full results, and a men's final where the first Best Trick landing came after twelve straight misses."

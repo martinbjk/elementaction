@@ -21,28 +21,28 @@
       "name": "Surfing",
       "element": "Vatten",
       "tagline": "Kallt vatten, långa dyningar och jakten på nästa våg.",
-      "intro": "Surftävlingar, spotguider, vågpooler och prognoser — från svenska västkusten till öppet hav.",
+      "intro": "Kartor över kallvattenspots, alla vågpooler med priser och tävlingarna som är värda en resa, från svenska västkusten till Nazaré.",
       "action": "Water action"
     },
     "skateboard": {
       "name": "Skateboard",
       "element": "Betong",
       "tagline": "Street, park, vert och slalom — varje tävling på planeten.",
-      "intro": "Den globala skateboardkalendern har fått ett nytt hem: tävlingar, reportage, guider och videorna som formade kulturen.",
+      "intro": "Varje tävling på planeten, kontrollerade inomhushallar för regniga dagar och berättelserna bakom sporten, från Dogtown till LA28.",
       "action": "Concrete action"
     },
     "snowboard": {
       "name": "Snowboard",
       "element": "Snö",
       "tagline": "Halfpipe, slopestyle och linjer i stora berg.",
-      "intro": "Snowboardevent, berättelser från bergen och designen bakom brädorna — byggt för vintersäsongen.",
+      "intro": "När orterna öppnar, var parkerna finns, och tävlingarna och berättelserna som formar vintern.",
       "action": "Snow action"
     },
     "inspiration": {
       "name": "Inspiration",
       "element": "Sinne",
       "tagline": "Design, fotografi och resor — gnistan bakom åkningen.",
-      "intro": "Utställningar, fotografi, design och resor. Idéerna och platserna som driver brädkulturen.",
+      "intro": "Utställningar, fotografi, film och arkitektur: idéerna och platserna som brädkulturen lever på.",
       "action": "Mind action"
     }
   },
@@ -56,10 +56,10 @@
   "home": {
     "kicker": "Fyra element. En rörelse.",
     "title": "Vatten. Betong. Snö. Sinne.",
-    "lead": "Kalendrar, artiklar, design och video för surfing, skateboard och snowboard — och inspirationen som driver dem.",
+    "lead": "Var ska du åka härnäst? {events} event, {parks} inomhusskateparker och {pools} vågpooler, alla kontrollerade mot källan.",
     "enter": "Gå in",
-    "nextUp": "Härnäst",
-    "latest": "Senaste artiklarna",
+    "nextUp": "Snart dags",
+    "latest": "Nytt på sajten",
     "allIn": "Allt inom {section}",
     "events": "{count, plural, =0 {inga event än} one {# event} other {# event}}",
     "articles": "{count, plural, =0 {inga artiklar än} one {# artikel} other {# artiklar}}"
@@ -70,22 +70,32 @@
     "past": "Tidigare",
     "all": "Alla",
     "search": "Sök event, stad eller land",
-    "noResults": "Inga event matchar dina filter.",
-    "emptyTitle": "Kalendern byggs just nu",
-    "emptyBody": "Vi listar bara event som vi har kontrollerat mot arrangörens egen källa. De första eventen för {section} är på väg.",
-    "seeAll": "Se hela kalendern",
+    "noResults": "Inget matchar filtren. Prova en bredare sökning.",
+    "emptyTitle": "Lugnt här just nu",
+    "emptyBody": "Vi listar bara event som är kontrollerade mot arrangörens egen källa. Vet du något vi missat? Tipsa oss.",
+    "seeAll": "Alla {count} event →",
     "count": "{count, plural, one {# event} other {# event}}"
   },
   "articles": {
     "title": "Artiklar: {section}",
     "readMore": "Läs artikeln",
-    "onlyInEnglish": "Bara på engelska",
-    "onlyInEnglishNote": "Den här artikeln finns bara på engelska än så länge.",
+    "onlyInEnglish": "EN",
+    "onlyInEnglishNote": "Reportaget är skrivet på engelska.",
     "backToArticles": "Alla artiklar",
-    "emptyTitle": "De första artiklarna kommer snart",
+    "emptyTitle": "De första artiklarna är på väg",
     "emptyBody": "Faktagranskade artiklar med en källa för varje påstående. De första för den här sektionen skrivs nu.",
-    "seeAll": "Alla artiklar",
-    "related": "Läs också"
+    "seeAll": "Alla {count} artiklar →",
+    "related": "Läs vidare",
+    "readTime": "{min} min läsning",
+    "checked": "Kontrollerad {date}",
+    "format": {
+      "guide": "Guide",
+      "list": "Lista",
+      "reportage": "Reportage",
+      "history": "Historia",
+      "design": "Design",
+      "explainer": "Förklaring"
+    }
   },
   "design": {
     "title": "Design: {section}",
@@ -93,7 +103,7 @@
     "fromArticle": "Från artikeln",
     "emptyTitle": "Designväggen är tom — än så länge",
     "emptyBody": "Affischer, brädgrafik och visuellt arbete kommer att visas här.",
-    "seeAll": "Öppna designväggen",
+    "seeAll": "Till designväggen →",
     "videosTitle": "Design på video"
   },
   "videos": {
@@ -102,7 +112,7 @@
     "watch": "Se på YouTube",
     "emptyTitle": "Inga videos valda än",
     "emptyBody": "Vi väljer videos för hand — de första för den här sektionen står på listan.",
-    "seeAll": "Alla videos"
+    "seeAll": "Alla videos →"
   },
   "status": {
     "upcoming": "Kommande",

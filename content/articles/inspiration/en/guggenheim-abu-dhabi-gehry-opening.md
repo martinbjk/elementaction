@@ -2,6 +2,8 @@
 title: "Guggenheim Abu Dhabi Opens: Frank Gehry's Last Great Museum, Explained"
 slug: "guggenheim-abu-dhabi-gehry-opening"
 category: "architecture"
+format: "design"
+hook: "80,000 m², 20 years, AED 70 entry"
 kind: "design"
 lang: "en"
 date: "2026-12-11"

@@ -21,28 +21,28 @@
       "name": "Surfing",
       "element": "Water",
       "tagline": "Cold water, long swells and the hunt for the next wave.",
-      "intro": "Surf contests, spot guides, wave pools and forecasting — from the Swedish west coast to the open ocean.",
+      "intro": "Cold-water spot maps, every wave pool with prices, and the contests worth a trip, from Sweden's west coast to Nazaré.",
       "action": "Water action"
     },
     "skateboard": {
       "name": "Skateboard",
       "element": "Concrete",
       "tagline": "Street, park, vert and slalom — every contest on the planet.",
-      "intro": "The global skateboard event calendar, now with its own home: contests, reports, guides and the videos that shaped the culture.",
+      "intro": "Every contest on the planet, verified indoor parks for rainy days, and the stories behind the sport, from Dogtown to LA28.",
       "action": "Concrete action"
     },
     "snowboard": {
       "name": "Snowboard",
       "element": "Snow",
       "tagline": "Halfpipe, slopestyle and big mountain lines.",
-      "intro": "Snowboard events, mountain stories and the design behind the boards — built for the winter season.",
+      "intro": "When the resorts open, where the parks are, and the contests and stories that shape the winter.",
       "action": "Snow action"
     },
     "inspiration": {
       "name": "Inspiration",
       "element": "Mind",
       "tagline": "Design, photography and travel — the spark behind the ride.",
-      "intro": "Exhibitions, photography, design and journeys. The ideas and places that fuel board culture.",
+      "intro": "Exhibitions, photography, films and architecture: the ideas and places that board culture feeds on.",
       "action": "Mind action"
     }
   },
@@ -56,10 +56,10 @@
   "home": {
     "kicker": "Four elements. One action.",
     "title": "Water. Concrete. Snow. Mind.",
-    "lead": "Calendars, articles, design and videos for surfing, skateboarding and snowboarding — and the inspiration that drives them.",
+    "lead": "Where are you riding next? {events} events, {parks} indoor skateparks and {pools} wave pools, every one checked against its source.",
     "enter": "Enter",
-    "nextUp": "Next up",
-    "latest": "Latest stories",
+    "nextUp": "Coming up",
+    "latest": "Fresh on the site",
     "allIn": "All in {section}",
     "events": "{count, plural, =0 {no events yet} one {# event} other {# events}}",
     "articles": "{count, plural, =0 {no articles yet} one {# article} other {# articles}}"
@@ -70,22 +70,32 @@
     "past": "Past",
     "all": "All",
     "search": "Search event, city or country",
-    "noResults": "No events match your filters.",
-    "emptyTitle": "The calendar is being built",
-    "emptyBody": "We only list events we have verified against the organizer's own source. The first {section} events are on their way.",
-    "seeAll": "See full calendar",
+    "noResults": "Nothing matches those filters. Try a wider search.",
+    "emptyTitle": "Quiet here right now",
+    "emptyBody": "We only list events checked against the organiser's own source. Know of one we've missed? Send us a tip.",
+    "seeAll": "All {count} events →",
     "count": "{count, plural, one {# event} other {# events}}"
   },
   "articles": {
     "title": "{section} articles",
     "readMore": "Read article",
-    "onlyInEnglish": "English only",
-    "onlyInEnglishNote": "This article is only available in English for now.",
+    "onlyInEnglish": "EN",
+    "onlyInEnglishNote": "This story is written in English.",
     "backToArticles": "All articles",
-    "emptyTitle": "First stories coming soon",
+    "emptyTitle": "First stories on the way",
     "emptyBody": "Fact-checked articles with a source for every claim. The first ones for this section are being written.",
-    "seeAll": "All articles",
-    "related": "Read next"
+    "seeAll": "All {count} stories →",
+    "related": "Keep reading",
+    "readTime": "{min} min read",
+    "checked": "Checked {date}",
+    "format": {
+      "guide": "Guide",
+      "list": "List",
+      "reportage": "Feature",
+      "history": "History",
+      "design": "Design",
+      "explainer": "Explainer"
+    }
   },
   "design": {
     "title": "{section} design",
@@ -93,7 +103,7 @@
     "fromArticle": "From the article",
     "emptyTitle": "The design wall is empty — for now",
     "emptyBody": "Posters, board graphics and visual work will appear here.",
-    "seeAll": "Open the design wall",
+    "seeAll": "To the design wall →",
     "videosTitle": "Design on video"
   },
   "videos": {
@@ -102,7 +112,7 @@
     "watch": "Watch on YouTube",
     "emptyTitle": "No videos picked yet",
     "emptyBody": "We pick videos by hand — the first ones for this section are on the list.",
-    "seeAll": "All videos"
+    "seeAll": "All videos →"
   },
   "status": {
     "upcoming": "Upcoming",

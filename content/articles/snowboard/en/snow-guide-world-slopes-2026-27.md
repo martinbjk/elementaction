@@ -2,6 +2,8 @@
 title: "Where the Snow Is: A Rider's Guide to the World's Slopes, 2026/27"
 slug: "snow-guide-world-slopes-2026-27"
 category: "guide"
+format: "guide"
+hook: "When the big resorts open, 2026/27"
 lang: "en"
 date: "2026-10-31"
 excerpt: "North America, Canada, Japan and Europe: when the big resorts open this winter, what each region is known for, how to read a snow report, and where to check live snow and avalanche conditions before you go."

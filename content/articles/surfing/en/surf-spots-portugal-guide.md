@@ -2,6 +2,8 @@
 title: "Surfing Portugal: A Region-by-Region Map of the Spots"
 slug: "surf-spots-portugal-guide"
 category: "guide"
+format: "guide"
+hook: "6 regions, 7 maps"
 lang: "en"
 date: "2026-11-03"
 excerpt: "From the river mouths of the Minho to the reefs of Ericeira and the cliffs of the Costa Vicentina: Portugal's surf coast in six regions and seven maps, with what each spot needs to work."

@@ -2,6 +2,8 @@
 title: "The State of Skateboarding 2026: Money, Power and a New Generation"
 slug: "state-of-skateboarding-2026"
 category: "reportage"
+format: "reportage"
+hook: "Vans revenue: $4.2bn down to $2.1bn"
 lang: "en"
 date: "2026-11-04"
 excerpt: "Vans has lost half its revenue, skate shops are closing, and Japanese teenagers win almost everything. Yet more Americans skate than a few years ago. A fact-based look at the skateboard industry, the European brands from Polar to Palace, who runs the sport, how pros make a living, and who actually profits when skateboarding grows."

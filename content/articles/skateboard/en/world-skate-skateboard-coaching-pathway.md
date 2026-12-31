@@ -2,6 +2,8 @@
 title: "From Grassroots to Olympic Coach: World Skate's Four-Level Skateboard Coaching Pathway Explained"
 slug: "world-skate-skateboard-coaching-pathway"
 category: "guide"
+format: "guide"
+hook: "4 coaching levels explained"
 lang: "en"
 date: "2026-11-28"
 author: "Martin Björck"

@@ -2,6 +2,8 @@
 title: "Books for Surfers and Skaters: Culture, History and the Road"
 slug: "surf-skate-books"
 category: "books"
+format: "list"
+hook: "From a Pulitzer winner to Point Break"
 lang: "en"
 date: "2026-11-06"
 excerpt: "A Pulitzer-winning surf memoir, the novel that inspired Point Break, the bible of skateboard graphics and the stories of two teenagers who drove to Central America looking for waves. The books that best explain surf and skate culture, and the ones that make you want to travel."

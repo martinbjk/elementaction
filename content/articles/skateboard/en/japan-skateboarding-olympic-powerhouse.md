@@ -2,6 +2,8 @@
 title: "Japan's Skateboarding Machine: How the Olympic Powerhouse Works, and What Comes Next"
 slug: "japan-skateboarding-olympic-powerhouse"
 category: "reportage"
+format: "reportage"
+hook: "9 Olympic medals, 5 of them gold"
 lang: "en"
 date: "2026-11-23"
 author: "Martin Björck"

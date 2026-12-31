@@ -2,6 +2,8 @@
 title: "Road to LA28: How the Skateboarding Nations Are Preparing for the Olympics"
 slug: "la28-olympic-skateboarding-how-nations-prepare"
 category: "reportage"
+format: "reportage"
+hook: "22 skaters per event, max 3 per nation"
 lang: "en"
 date: "2026-11-19"
 author: "Martin Björck"

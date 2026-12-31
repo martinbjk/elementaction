@@ -2,6 +2,8 @@
 title: "Portugal in 1992: What the Stormrider Guide Saw"
 slug: "portugal-surf-1992-stormrider-guide"
 category: "reportage"
+format: "history"
+hook: "Nazaré, 'most underrated' in 1992"
 lang: "en"
 date: "2026-11-03"
 excerpt: "In 1992 the first Stormrider Guide Europe called Nazaré 'Portugal's most underrated wave' and Ericeira 'the Mecca of Portuguese surfing'. We read the Portugal chapter again, spot by spot, and checked what happened next."

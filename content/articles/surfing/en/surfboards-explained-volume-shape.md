@@ -2,6 +2,8 @@
 title: "Surfboards Explained: Volume, Shape, Fins and How to Buy the Right Board"
 slug: "surfboards-explained-volume-shape"
 category: "guide"
+format: "guide"
+hook: "Find your volume step by step"
 lang: "en"
 date: "2026-10-30"
 excerpt: "Litres, rocker, rails, tails and fins: what all the numbers on a surfboard mean, which board types suit which waves, and a step-by-step method to work out the right volume and board for you."

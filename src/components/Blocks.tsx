@@ -1,3 +1,4 @@
+import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import type { ReactNode } from 'react';
 import { formatArticleDate, type Article } from '@/lib/articles';
@@ -29,35 +30,37 @@ export function EmptyState({ title, body, children }: { title: string; body: str
   );
 }
 
-export function ArticleCard({
-  article,
-  locale,
-  onlyInEnglish,
-  designLabel
-}: {
-  article: Article;
-  locale: string;
-  onlyInEnglish: string;
-  designLabel?: string;
-}) {
+/**
+ * ARTIKELKORTET. Uppifrån: bild, etikett (typ + ev. "EN"), rubrik,
+ * krok-siffran i accentfärg, ingress, och sist lästid + när fakta
+ * kontrollerades. Allt utom `hook` räknas fram — se lib/articles.ts.
+ */
+export async function ArticleCard({ article, locale }: { article: Article; locale: string }) {
+  const t = await getTranslations({ locale, namespace: 'articles' });
+  const checked = formatArticleDate(article.checked ?? article.date, locale);
   return (
-    <Link href={`/${article.section}/articles/${article.slug}`} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sec-line/15 bg-sec-card/70 transition hover:border-sec-accent/70">
+    <Link href={`/${article.section}/articles/${article.slug}`} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sec-line/15 bg-sec-card/70 transition hover:-translate-y-0.5 hover:border-sec-accent/70">
       <span className="block aspect-[1200/630] overflow-hidden bg-sec-deep">
         {/* eslint-disable-next-line @next/next/no-img-element -- statisk export, ingen bildoptimering */}
         <img src={withBase(article.ogImage)} alt="" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
       </span>
       <span className="flex flex-1 flex-col p-5">
-        <span className="text-xs text-sec-muted">
-          {formatArticleDate(article.date, locale)}
-          {article.kind === 'design' && designLabel && (
-            <span className="ml-2 rounded-full bg-sec-accent px-2 py-0.5 font-semibold text-sec-accent-ink">{designLabel}</span>
+        <span className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.14em]">
+          <span className="rounded-full bg-sec-accent px-2.5 py-1 text-sec-accent-ink">{t(`format.${article.cardFormat}`)}</span>
+          {article.isFallback && (
+            <span className="rounded-full border border-sec-line/30 px-2 py-0.5 text-sec-muted" title={t('onlyInEnglishNote')}>
+              {t('onlyInEnglish')}
+            </span>
           )}
-          {article.isFallback && <span className="ml-2 rounded-full border border-sec-line/25 px-2 py-0.5">{onlyInEnglish}</span>}
         </span>
-        <span className="mt-2 font-head text-xl leading-snug text-sec-ink group-hover:underline group-hover:decoration-sec-accent group-hover:underline-offset-4">
+        <span className="mt-3 font-head text-xl leading-snug text-sec-ink group-hover:underline group-hover:decoration-sec-accent group-hover:underline-offset-4">
           {article.title}
         </span>
-        <span className="mt-2 line-clamp-3 text-sm leading-relaxed text-sec-muted">{article.excerpt}</span>
+        {article.hook && <span className="mt-2 text-[15px] font-semibold leading-snug text-sec-accent">{article.hook}</span>}
+        <span className="mt-2 line-clamp-2 text-sm leading-relaxed text-sec-muted">{article.excerpt}</span>
+        <span className="mt-auto pt-4 text-xs text-sec-muted">
+          {t('readTime', { min: article.readMinutes })} · {t('checked', { date: checked })}
+        </span>
       </span>
     </Link>
   );

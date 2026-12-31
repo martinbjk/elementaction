@@ -2,6 +2,8 @@
 title: "Through the Lens: The Photographers Who Framed Board Culture"
 slug: "board-culture-photographers"
 category: "photography"
+format: "design"
+hook: "From LeRoy Grannis to Glen E. Friedman"
 kind: "design"
 lang: "en"
 date: "2026-10-31"

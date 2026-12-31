@@ -1,6 +1,6 @@
 // AUTO-GENERERAD av scripts/extract-skateparks.ts (körs som `prebuild`) — redigera inte för hand.
 // Källa: content/articles/skateboard/en/verified-indoor-skateparks-world.md
-// Senast genererad: 2026-11-30
+// Senast genererad: 2026-12-31
 
 import type { Skatepark } from './types';
 

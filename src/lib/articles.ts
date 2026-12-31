@@ -14,6 +14,15 @@ export * from './articles-shared';
  *
  * Nytt fält: `kind: "design"` gör att artikeln visas under fliken Design
  * i stället för Artiklar. Utelämnat = vanlig artikel.
+ *
+ * Fält för korten (alla valfria):
+ *   format   guide | list | reportage | history | design | explainer
+ *            Visas som etikett på kortet. Utelämnat = räknas fram
+ *            (design → design, category "guide"/"history" → samma, annars reportage).
+ *   hook     En kort krok, max 60 tecken, helst med en siffra ur artikeln:
+ *            "22 pools and what a session costs". Visas i accentfärg på kortet.
+ *   checked  YYYY-MM-DD — när fakta senast kontrollerades. Utelämnat = date.
+ * Lästiden räknas fram av texten (220 ord per minut).
  */
 const ARTICLES_DIR = path.join(process.cwd(), 'content', 'articles');
 const FALLBACK_LOCALE: Locale = 'en';
@@ -31,8 +40,13 @@ export const ArticleFrontmatterSchema = z.object({
   metaDescription: z.string().min(1).optional(),
   author: z.string().min(1).optional(),
   ogImage: z.string().regex(/^\/images\/articles\/.+/, 'ogImage måste vara en /images/articles/…-sökväg'),
-  tags: z.array(z.string()).optional()
+  tags: z.array(z.string()).optional(),
+  format: z.enum(['guide', 'list', 'reportage', 'history', 'design', 'explainer']).optional(),
+  hook: z.string().min(1).max(60, 'hook får vara högst 60 tecken').optional(),
+  checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'checked måste vara på formen YYYY-MM-DD').optional()
 });
+
+export type ArticleFormat = NonNullable<z.infer<typeof ArticleFrontmatterSchema>['format']>;
 
 export type ArticleFrontmatter = z.infer<typeof ArticleFrontmatterSchema>;
 
@@ -40,6 +54,10 @@ export interface Article extends ArticleFrontmatter {
   section: SectionId;
   content: string;
   isFallback: boolean;
+  /** Alltid satt: frontmatterns format, eller framräknat. */
+  cardFormat: ArticleFormat;
+  /** Ungefärlig lästid i minuter. */
+  readMinutes: number;
   ogImageWidth?: number;
   ogImageHeight?: number;
 }
@@ -57,6 +75,17 @@ function readPngSize(absPath: string): { width: number; height: number } | undef
   } finally {
     if (fd !== undefined) fs.closeSync(fd);
   }
+}
+
+/** Lästid: räknar ord i löptexten (utan kod, bildlänkar och tabelltecken), 220 ord/min. */
+function readMinutes(markdown: string): number {
+  const text = markdown
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\]\([^)]*\)/g, ']')
+    .replace(/[#>*_|`\-[\]]/g, ' ');
+  const words = text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+  return Math.max(1, Math.round(words / 220));
 }
 
 function listFiles(section: SectionId, locale: string): string[] {
@@ -77,11 +106,16 @@ function parse(section: SectionId, locale: string, file: string): Article {
     throw new Error(`${rel}: "slug" (${result.data.slug}) matchar inte filnamnet.`);
   }
   const size = readPngSize(path.join(process.cwd(), 'public', result.data.ogImage));
+  const fm = result.data;
+  const cardFormat: ArticleFormat =
+    fm.format ?? (fm.kind === 'design' ? 'design' : fm.category === 'guide' ? 'guide' : fm.category === 'history' ? 'history' : 'reportage');
   return {
-    ...result.data,
+    ...fm,
     section,
     content,
     isFallback: false,
+    cardFormat,
+    readMinutes: readMinutes(content),
     ogImageWidth: size?.width,
     ogImageHeight: size?.height
   };

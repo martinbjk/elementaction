@@ -21,28 +21,28 @@
       "name": "サーフィン",
       "element": "水",
       "tagline": "冷たい海、長いうねり、そして次の波を追いかけて。",
-      "intro": "サーフィン大会、スポットガイド、ウェーブプール、波予報 — スウェーデン西海岸から外洋まで。",
+      "intro": "冷たい海のスポットマップ、料金付きの全ウェーブプール、そして旅する価値のあるコンテスト。スウェーデン西海岸からナザレまで。",
       "action": "Water action"
     },
     "skateboard": {
       "name": "スケートボード",
       "element": "コンクリート",
       "tagline": "ストリート、パーク、バート、スラローム — 世界中の大会を。",
-      "intro": "世界のスケートボードイベントカレンダーが新しい拠点へ。大会、レポート、ガイド、そしてカルチャーを形づくった映像。",
+      "intro": "世界中のコンテスト、雨の日のための確認済み屋内パーク、そしてドッグタウンからLA28までのストーリー。",
       "action": "Concrete action"
     },
     "snowboard": {
       "name": "スノーボード",
       "element": "雪",
       "tagline": "ハーフパイプ、スロープスタイル、そして大きな山のライン。",
-      "intro": "スノーボードのイベント、山の物語、ボードの裏にあるデザイン — 冬のために。",
+      "intro": "リゾートのオープン時期、パークの場所、そして冬をつくるコンテストとストーリー。",
       "action": "Snow action"
     },
     "inspiration": {
       "name": "インスピレーション",
       "element": "心",
       "tagline": "デザイン、写真、旅 — ライドの原動力となる火花。",
-      "intro": "展覧会、写真、デザイン、旅。ボードカルチャーを動かすアイデアと場所。",
+      "intro": "展覧会、写真、映画、建築。ボードカルチャーを育てるアイデアと場所。",
       "action": "Mind action"
     }
   },
@@ -56,10 +56,10 @@
   "home": {
     "kicker": "四つのエレメント。ひとつのアクション。",
     "title": "水。コンクリート。雪。心。",
-    "lead": "サーフィン、スケートボード、スノーボードのカレンダー、記事、デザイン、動画 — そしてそれを動かすインスピレーション。",
+    "lead": "次はどこで滑る？ イベント{events}件、屋内スケートパーク{parks}か所、ウェーブプール{pools}か所。すべて出典で確認済み。",
     "enter": "入る",
-    "nextUp": "次のイベント",
-    "latest": "最新記事",
+    "nextUp": "まもなく",
+    "latest": "新着",
     "allIn": "{section}のすべて",
     "events": "{count, plural, =0 {イベントはまだありません} other {# 件のイベント}}",
     "articles": "{count, plural, =0 {記事はまだありません} other {# 本の記事}}"
@@ -70,22 +70,32 @@
     "past": "過去",
     "all": "すべて",
     "search": "イベント、都市、国を検索",
-    "noResults": "条件に合うイベントはありません。",
-    "emptyTitle": "カレンダーは準備中です",
-    "emptyBody": "主催者の公式情報で確認したイベントのみ掲載しています。{section}の最初のイベントを準備中です。",
-    "seeAll": "カレンダーをすべて見る",
+    "noResults": "条件に合うものがありません。検索を広げてみてください。",
+    "emptyTitle": "今は静かです",
+    "emptyBody": "主催者の公式情報で確認したイベントだけを掲載しています。抜けているイベントがあれば教えてください。",
+    "seeAll": "全{count}件のイベント →",
     "count": "{count, plural, other {# 件}}"
   },
   "articles": {
     "title": "{section} の記事",
     "readMore": "記事を読む",
-    "onlyInEnglish": "英語のみ",
-    "onlyInEnglishNote": "この記事は現在英語のみで公開しています。",
+    "onlyInEnglish": "EN",
+    "onlyInEnglishNote": "この記事は英語で書かれています。",
     "backToArticles": "すべての記事",
-    "emptyTitle": "最初の記事は近日公開",
+    "emptyTitle": "最初の記事を準備中です",
     "emptyBody": "すべての記述に出典を付けたファクトチェック済みの記事。このセクションの最初の記事を執筆中です。",
-    "seeAll": "すべての記事",
-    "related": "あわせて読みたい"
+    "seeAll": "全{count}記事 →",
+    "related": "続けて読む",
+    "readTime": "{min}分で読めます",
+    "checked": "{date}確認",
+    "format": {
+      "guide": "ガイド",
+      "list": "リスト",
+      "reportage": "ルポ",
+      "history": "歴史",
+      "design": "デザイン",
+      "explainer": "解説"
+    }
   },
   "design": {
     "title": "{section} のデザイン",
@@ -93,7 +103,7 @@
     "fromArticle": "掲載記事",
     "emptyTitle": "デザインウォールはまだ空です",
     "emptyBody": "ポスター、ボードグラフィック、ビジュアル作品をここに掲載します。",
-    "seeAll": "デザインウォールを開く",
+    "seeAll": "デザインウォールへ →",
     "videosTitle": "動画で見るデザイン"
   },
   "videos": {
@@ -102,7 +112,7 @@
     "watch": "YouTubeで見る",
     "emptyTitle": "まだ動画は選ばれていません",
     "emptyBody": "動画は一本ずつ選んでいます。このセクションの最初の動画を準備中です。",
-    "seeAll": "すべての動画"
+    "seeAll": "すべての動画 →"
   },
   "status": {
     "upcoming": "開催予定",

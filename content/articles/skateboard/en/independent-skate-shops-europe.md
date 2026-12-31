@@ -2,6 +2,8 @@
 title: "Support Your Local: Independent Skate Shops in the Nordics & Europe"
 slug: "independent-skate-shops-europe"
 category: "reportage"
+format: "list"
+hook: "Real addresses, no chains"
 lang: "en"
 date: "2026-11-16"
 author: "Martin Björck"

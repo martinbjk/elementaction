@@ -2,6 +2,8 @@
 title: "Cold Water Lines: A Surfer's Map of Norway"
 slug: "cold-water-surf-spots-norway"
 category: "reportage"
+format: "guide"
+hook: "Surf above the Arctic Circle"
 lang: "en"
 date: "2026-09-27"
 excerpt: "From the quiet reefs of Sørlandet to Unstad's Arctic point break above the polar circle — a region-by-region, source-checked map of Norway's surf coast."

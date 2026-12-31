@@ -2,6 +2,8 @@
 title: "Snowboard Types Explained: How to Choose the Right Board"
 slug: "snowboard-types-how-to-choose"
 category: "guide"
+format: "guide"
+hook: "Camber, rocker and size charts"
 lang: "en"
 date: "2026-10-30"
 excerpt: "All-mountain, freestyle, freeride, powder or splitboard? Camber or rocker? A clear guide to the different types of snowboard sold today, with length and width charts and a step-by-step way to pick the right one."

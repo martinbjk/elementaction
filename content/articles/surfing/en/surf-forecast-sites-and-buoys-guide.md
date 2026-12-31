@@ -2,6 +2,8 @@
 title: "Surf Forecasts Like a Pro: Buoys, Best Sites and Where to Check the Waves"
 slug: "surf-forecast-sites-and-buoys-guide"
 category: "reportage"
+format: "guide"
+hook: "Free vs. paid forecast sites"
 lang: "en"
 date: "2026-10-13"
 excerpt: "How forecasters read ocean buoys, which surf forecast sites are free and which are worth paying for, which tools suit which coast, plus webcam and surf spot sites. With prices, sources and a list of what we could not verify."

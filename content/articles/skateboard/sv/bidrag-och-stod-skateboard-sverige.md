@@ -2,6 +2,8 @@
 title: "Bidragsdjungeln: så hittar du pengar till din skateboardsatsning"
 slug: "bidrag-och-stod-skateboard-sverige"
 category: "guide"
+format: "guide"
+hook: "Så hittar du pengarna"
 lang: "sv"
 date: "2026-11-18"
 author: "Martin Björck"

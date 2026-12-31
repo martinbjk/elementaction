@@ -2,6 +2,8 @@
 title: "What to Do If You Get Hurt Skating Abroad"
 slug: "injured-skating-abroad"
 category: "reportage"
+format: "guide"
+hook: "From road rash to the hospital"
 lang: "en"
 date: "2026-09-06"
 excerpt: "From road rash to a real hospital visit: what to sort out before you travel, how to handle minor injuries yourself, and the red flags that mean you need actual care — sourced from NHS, EU, and government travel guidance."

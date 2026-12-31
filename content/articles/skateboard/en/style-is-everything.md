@@ -2,6 +2,8 @@
 title: "Style Is Everything"
 slug: "style-is-everything"
 category: "reportage"
+format: "reportage"
+hook: "Why style beats difficulty"
 lang: "en"
 date: "2026-09-10"
 excerpt: "What does 'style is everything' actually mean in skateboarding — and why has it always mattered more than raw technical difficulty? A look at where skate style comes from, how it shows up, and why it can't be faked."

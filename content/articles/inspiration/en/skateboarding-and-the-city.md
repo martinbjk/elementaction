@@ -2,6 +2,8 @@
 title: "Skateboarding and the City: Skatestoppers, Bans and the Cities That Design Skaters In"
 slug: "skateboarding-and-the-city"
 category: "design"
+format: "design"
+hook: "Skatestoppers vs. skate-friendly cities"
 kind: "design"
 lang: "en"
 date: "2026-11-20"

@@ -36,7 +36,7 @@ export default async function DesignPage({ params: { locale, section } }: Params
       {pieces.length > 0 && (
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {pieces.map((a) => (
-            <ArticleCard key={a.slug} article={a} locale={locale} onlyInEnglish={t('articles.onlyInEnglish')} />
+            <ArticleCard key={a.slug} article={a} locale={locale} />
           ))}
         </div>
       )}

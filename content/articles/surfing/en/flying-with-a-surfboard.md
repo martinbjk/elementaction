@@ -2,6 +2,8 @@
 title: "Flying With a Surfboard: What You Actually Need to Know"
 slug: "flying-with-a-surfboard"
 category: "reportage"
+format: "guide"
+hook: "50+ airlines' board rules compared"
 lang: "en"
 date: "2026-10-01"
 excerpt: "Length limits, oversize fees, liability and fin rules for more than fifty airlines, checked against their own pages — plus how to pack a board so it arrives in one piece."

@@ -2,6 +2,8 @@
 title: "Where Did All the Pros Go? How Skateboarding Lost Its Middle Class"
 slug: "where-did-the-pros-go"
 category: "reportage"
+format: "reportage"
+hook: "How skating lost its middle class"
 lang: "en"
 date: "2026-11-16"
 excerpt: "There used to be hundreds of skaters who could live off their board royalties, and a local shop in every town to back them. Today a handful of stars earn well and almost everyone else gets free product and a pat on the back. What happened? Debt-driven buyouts, the internet, dead magazines and an endless supply of talent – and why it looks a lot like the crash of the early 1990s."

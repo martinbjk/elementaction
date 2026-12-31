@@ -2,6 +2,8 @@
 title: "Verified Indoor Skateparks Around the World"
 slug: "verified-indoor-skateparks-world"
 category: "reportage"
+format: "list"
+hook: "Indoor parks checked against sources"
 lang: "en"
 date: "2026-09-05"
 excerpt: "A region-by-region guide to verified indoor skateparks worldwide, with addresses, contact details, and sources for every entry — for skaters planning a trip who don't want to show up at a park that's been closed for years."

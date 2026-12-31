@@ -2,6 +2,8 @@
 title: "Så väljer du kullager till skateboardhjul: en oberoende guide"
 slug: "skateboard-kullager-guide"
 category: "guide"
+format: "guide"
+hook: "Därför säger ABEC mindre än du tror"
 lang: "sv"
 date: "2026-09-27"
 excerpt: "ABEC-siffran på förpackningen säger mindre än du tror. Här är vad som faktiskt avgör hur ett kullager känns och håller — material, tätning, smörjning och byggkvalitet — med tydliga rekommendationer för varje åkstil."

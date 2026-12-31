@@ -2,6 +2,8 @@
 title: "How to Choose Skateboard Bearings: An Independent Guide"
 slug: "skateboard-kullager-guide"
 category: "guide"
+format: "guide"
+hook: "Why ABEC tells you less than you think"
 lang: "en"
 date: "2026-09-27"
 excerpt: "The ABEC number on the box tells you less than you think. Here's what actually determines how a bearing feels and how long it lasts — material, seal type, lubrication and build quality — with clear picks for every riding style."

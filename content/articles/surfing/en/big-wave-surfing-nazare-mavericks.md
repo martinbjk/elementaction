@@ -2,6 +2,8 @@
 title: "Nazaré and Mavericks: Inside the World of Big-Wave Surfing"
 slug: "big-wave-surfing-nazare-mavericks"
 category: "reportage"
+format: "reportage"
+hook: "The biggest waves ever ridden"
 lang: "en"
 date: "2026-10-30"
 excerpt: "A canyon that turns Atlantic swell into the biggest waves ever ridden, and a cold, shark-patrolled reef off California that one teenager surfed alone for years. The history, physics, records and risks of big-wave surfing at Nazaré and Mavericks."
