@@ -10,6 +10,12 @@ author: "Martin Björck"
 excerpt: "Sweden quietly built one of Europe's densest networks of public concrete skateparks. A searchable list of parks from Skåne to Luleå, with addresses, sizes, lights and terrain, plus practical tips for skaters travelling in Sweden."
 metaDescription: "Searchable guide to Sweden's concrete skateparks for travelling skaters: addresses, size, year, builder, bowl or street, lights, plus tips on seasons, indoor halls, transport and payments in Sweden."
 ogImage: "/images/articles/skateparks-sweden-travel-guide/og-image.png"
+cover: "/images/covers/skateparks-sweden-travel-guide.jpg"
+coverAlt: "Curved concrete forms at Brastad SK8 skatepark in Lysekil Municipality, Sweden"
+coverCredit: "W.carter"
+coverLicense: "CC BY-SA 4.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Brastad_SK8,_the_new_skatepark_in_Lysekil_Municipality_9.jpg"
 tags: ["sweden", "skateparks", "concrete", "travel", "skate trip", "malmö", "göteborg", "stockholm", "scandinavia"]
 ---
 

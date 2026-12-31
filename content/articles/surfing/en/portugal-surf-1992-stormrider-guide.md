@@ -9,6 +9,12 @@ date: "2026-11-03"
 excerpt: "In 1992 the first Stormrider Guide Europe called Nazaré 'Portugal's most underrated wave' and Ericeira 'the Mecca of Portuguese surfing'. We read the Portugal chapter again, spot by spot, and checked what happened next."
 metaDescription: "Portugal's surf scene in the 1992 Stormrider Guide Europe: the 72 breaks from Moledo to the Azores, the early surf industry, water quality, and what changed by 2026."
 ogImage: "/images/articles/portugal-surf-1992-stormrider-guide/og-image.png"
+cover: "/images/covers/portugal-surf-1992-stormrider-guide.jpg"
+coverAlt: "A tow-in surfer rides a big wave at Praia do Norte, Nazaré, watched from the fort"
+coverCredit: "Luis Ascenso"
+coverLicense: "CC BY 2.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Praia_do_Norte_beach_-_High_waves_-_Nazar%C3%A9_-_Portugal_(39615885300).jpg"
 tags: ["portugal", "surf history", "stormrider guide", "azores", "ericeira", "nazare", "peniche", "1990s"]
 ---
 

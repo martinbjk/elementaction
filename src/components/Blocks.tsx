@@ -42,7 +42,7 @@ export async function ArticleCard({ article, locale }: { article: Article; local
     <Link href={`/${article.section}/articles/${article.slug}`} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sec-line/15 bg-sec-card/70 transition hover:-translate-y-0.5 hover:border-sec-accent/70">
       <span className="block aspect-[1200/630] overflow-hidden bg-sec-deep">
         {/* eslint-disable-next-line @next/next/no-img-element -- statisk export, ingen bildoptimering */}
-        <img src={withBase(article.ogImage)} alt="" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+        <img src={withBase(article.cover ?? article.ogImage)} alt={article.cover ? article.coverAlt ?? '' : ''} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
       </span>
       <span className="flex flex-1 flex-col p-5">
         <span className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.14em]">

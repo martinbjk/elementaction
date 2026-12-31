@@ -10,6 +10,12 @@ author: "Martin Björck"
 excerpt: "Two Olympic champions, a 15-year-old Spanish park prodigy, a Korean street skater on a winning streak and a 13-year-old world champion. Our pick of the 20 skaters most likely to shape the skateboarding events at the Los Angeles 2028 Olympics, five in each event, based on the results of the first Olympic qualifying season."
 metaDescription: "Who will win skateboarding at LA28? 20 skaters to watch in men's and women's park and street: Horigome, Onodera, Juni Kang, Rayssa Leal, Chloe Covell, Egoitz Bijueska, Mizuho Hasegawa, Sky Brown and more, with 2026 results."
 ogImage: "/images/articles/la28-skateboarding-skaters-to-watch/og-image.png"
+cover: "/images/covers/la28-skateboarding-skaters-to-watch.jpg"
+coverAlt: "A skater slides a handrail in front of a packed grandstand at Street League Skateboarding in Cleveland, 2025"
+coverCredit: "EDrost88"
+coverLicense: "CC BY 4.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Street_League_Skateboarding_Cleveland_(54717017464).jpg"
 tags: ["la28", "olympics", "skateboarding", "street", "park", "world skateboarding tour", "horigome", "rayssa leal", "sky brown", "bijueska"]
 ---
 

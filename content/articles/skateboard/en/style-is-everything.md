@@ -9,6 +9,12 @@ date: "2026-09-10"
 excerpt: "What does 'style is everything' actually mean in skateboarding — and why has it always mattered more than raw technical difficulty? A look at where skate style comes from, how it shows up, and why it can't be faked."
 metaDescription: "Why style has always mattered more than difficulty in skateboarding — and why you can't fake it, only find it."
 ogImage: "/images/articles/style-is-everything/og-image.png"
+cover: "/images/covers/style-is-everything.jpg"
+coverAlt: "A concrete ledge and the shadow of a street lamp at Brastad SK8 skatepark, Sweden"
+coverCredit: "W.carter"
+coverLicense: "CC BY-SA 4.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Part_of_ramp_at_Brastad_SK8,_the_new_skatepark_in_Lysekil_Municipality.jpg"
 ---
 
 ## Intro

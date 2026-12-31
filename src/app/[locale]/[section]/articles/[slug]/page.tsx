@@ -108,10 +108,28 @@ export default async function ArticlePage({ params: { locale, section, slug } }:
         </div>
       </div>
 
+      {/* Omslagsfoto i full bredd, med fotograf och licens. Saknas det visas OG-grafiken i läsytan som förut. */}
+      {article.cover && (
+        <figure className="mt-10">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={withBase(article.cover)}
+            alt={article.coverAlt ?? ''}
+            data-pagefind-meta="image[src]"
+            className="h-[clamp(220px,46vw,560px)] w-full rounded-3xl object-cover"
+          />
+          <figcaption className="mt-2 text-xs text-sec-muted">
+            {t('photo')}: <a href={article.coverSource} target="_blank" rel="noreferrer noopener" className="underline underline-offset-2 hover:text-sec-ink">{article.coverCredit}</a> / Wikimedia Commons,{' '}
+            <a href={article.coverLicenseUrl} target="_blank" rel="noreferrer noopener" className="underline underline-offset-2 hover:text-sec-ink">{article.coverLicense}</a>
+          </figcaption>
+        </figure>
+      )}
+
       {/* Läsytan: ljust papper i alla sektioner, med sektionens rubrikfont och accentfärg. */}
       <div className="mt-10 rounded-3xl bg-white px-5 py-8 text-neutral-900 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.5)] sm:px-10 sm:py-12 lg:px-16">
         <div className="mx-auto max-w-[44rem]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
+          {!article.cover && (
+          // eslint-disable-next-line @next/next/no-img-element
           <img
             src={withBase(article.ogImage)}
             alt=""
@@ -120,6 +138,7 @@ export default async function ArticlePage({ params: { locale, section, slug } }:
             data-pagefind-meta="image[src]"
             className="mb-4 h-auto w-full rounded-xl border border-neutral-200"
           />
+          )}
           {embed && parts ? (
             <>
               <ArticleMarkdown content={parts.before} slug={article.slug} />

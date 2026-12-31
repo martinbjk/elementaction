@@ -110,7 +110,8 @@
       "history": "History",
       "design": "Design",
       "explainer": "Explainer"
-    }
+    },
+    "photo": "Photo"
   },
   "design": {
     "title": "{section} design",

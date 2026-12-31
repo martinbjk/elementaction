@@ -22,6 +22,8 @@ export * from './articles-shared';
  *   hook     En kort krok, max 60 tecken, helst med en siffra ur artikeln:
  *            "22 pools and what a session costs". Visas i accentfärg på kortet.
  *   checked  YYYY-MM-DD — när fakta senast kontrollerades. Utelämnat = date.
+ *   cover + coverAlt, coverCredit, coverLicense, coverLicenseUrl, coverSource
+ *            Omslagsfoto med fotograf och licens (bildtexten byggs av fälten).
  * Lästiden räknas fram av texten (220 ord per minut).
  */
 const ARTICLES_DIR = path.join(process.cwd(), 'content', 'articles');
@@ -43,7 +45,17 @@ export const ArticleFrontmatterSchema = z.object({
   tags: z.array(z.string()).optional(),
   format: z.enum(['guide', 'list', 'reportage', 'history', 'design', 'explainer']).optional(),
   hook: z.string().min(1).max(60, 'hook får vara högst 60 tecken').optional(),
-  checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'checked måste vara på formen YYYY-MM-DD').optional()
+  checked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'checked måste vara på formen YYYY-MM-DD').optional(),
+  // Omslagsfoto (valfritt). Visas överst i artikeln och på korten i stället för OG-grafiken.
+  // Alla fyra credit-fälten krävs när cover finns, så att fotograf och licens alltid anges.
+  cover: z.string().startsWith('/images/').optional(),
+  coverAlt: z.string().optional(),
+  coverCredit: z.string().optional(),
+  coverLicense: z.string().optional(),
+  coverLicenseUrl: z.string().url().optional(),
+  coverSource: z.string().url().optional()
+}).refine((d) => !d.cover || (d.coverAlt && d.coverCredit && d.coverLicense && d.coverLicenseUrl && d.coverSource), {
+  message: 'cover kräver coverAlt, coverCredit, coverLicense, coverLicenseUrl och coverSource'
 });
 
 export type ArticleFormat = NonNullable<z.infer<typeof ArticleFrontmatterSchema>['format']>;

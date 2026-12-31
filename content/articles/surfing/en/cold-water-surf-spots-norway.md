@@ -9,6 +9,12 @@ date: "2026-09-27"
 excerpt: "From the quiet reefs of Sørlandet to Unstad's Arctic point break above the polar circle — a region-by-region, source-checked map of Norway's surf coast."
 metaDescription: "A sourced map of Norway's surf spots — Sørlandet, Jæren, Stadlandet and Lofoten — with coordinates, wind directions and where the documentation runs out."
 ogImage: "/images/articles/cold-water-surf-spots-norway/og-image.png"
+cover: "/images/covers/cold-water-surf-spots-norway.jpg"
+coverAlt: "Bjørnsand beach in Lofoten, Norway: white sand and turquoise water below a steep mountain"
+coverCredit: "Paal Svendsen"
+coverLicense: "CC BY-SA 3.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Lofoten,_Bj%C3%B8rnsand.JPG"
 ---
 
 ## Intro

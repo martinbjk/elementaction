@@ -9,6 +9,12 @@ date: "2026-11-03"
 excerpt: "From the river mouths of the Minho to the reefs of Ericeira and the cliffs of the Costa Vicentina: Portugal's surf coast in six regions and seven maps, with what each spot needs to work."
 metaDescription: "Guide to Portugal's surf spots: the North, Figueira and Nazaré, Peniche and Supertubos, Ericeira World Surfing Reserve, Lisbon, Alentejo and the Algarve, with maps."
 ogImage: "/images/articles/surf-spots-portugal-guide/og-image.png"
+cover: "/images/covers/surf-spots-portugal-guide.jpg"
+coverAlt: "Ribeira d'Ilhas near Ericeira seen from the cliff, with waves rolling onto the beach"
+coverCredit: "GualdimG"
+coverLicense: "CC BY-SA 4.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Praia_de_Ribeira_d%27Ilhas_01.jpg"
 tags: ["portugal", "surf spots", "ericeira", "peniche", "supertubos", "nazare", "algarve", "surf travel"]
 ---
 
@@ -94,6 +100,8 @@ Most of these spots are reefs over rock, so they suit experienced surfers. The b
 10. **Foz do Lizandro:** a beach break with sandbars at the mouth of the Lizandro river. Suits learners and smaller days.
 11. **São Julião:** an open beach break further south, a good option when the swell is small.
 
+Planning a stay? The free travel guide [Wikivoyage: Ericeira](https://en.wikivoyage.org/wiki/Ericeira) covers getting there from Lisbon, places to stay and the town itself.
+
 ## V. Lisbon: Sintra, Cascais and Caparica
 
 The Lisbon coast is where Portuguese surfing began. **Pedro Martins de Lima**, often called the father of Portuguese surfing, started riding waves on a board at **Carcavelos** in **1959**. The area has two sides: the exposed west coast from Sintra to Guincho, and the south-facing "Estoril line" between Cascais and Lisbon, which needs a big W or S swell but is sheltered from north winds. South of the Tagus, the Caparica coast runs for more than 20 km.
@@ -146,6 +154,7 @@ South of Lisbon the coast becomes wilder. The Alentejo and the Costa Vicentina, 
 - [Wikipedia: World Surfing Reserves (dedication dates)](https://en.wikipedia-on-ipfs.org/wiki/World_Surfing_Reserves)
 - [Surfer Today: Ribeira d'Ilhas, the ultimate European point break](https://www.surfertoday.com/surfing/ribeira-dilhas-ericeira-the-ultimate-european-point-break)
 - [The Surf Atlas: Ericeira surf](https://thesurfatlas.com/surfing-portugal/ericeira-surf/)
+- [Wikivoyage: Ericeira travel guide](https://en.wikivoyage.org/wiki/Ericeira)
 - [Surf-forecast.com: Coxos break guide](https://www.surf-forecast.com/breaks/Coxos)
 - [Red Bull: Spot check, Supertubos, Peniche](https://www.redbull.com/int-en/spot-check-supertubos-peniche)
 - [Diário de Notícias: Peniche hosts the world tour for the tenth year (2018)](https://www.dn.pt/arquivo/diario-de-noticias/e-vao-dez-peniche-volta-a-receber-os-melhores-surfistas-do-planeta-10005402.html)

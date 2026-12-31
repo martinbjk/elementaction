@@ -9,6 +9,12 @@ date: "2026-11-07"
 excerpt: "From the Laax superpipe and the glaciers of Saas-Fee to the deep snow of Niseko: 26 resorts that snowboarders keep returning to, with updated 2026/27 figures for altitude, pistes, lifts, parks and season dates."
 metaDescription: "Snowboard resort guide 2026/27: Laax, Chamonix, Tignes, Val Thorens, Verbier, Zermatt, Mayrhofen, St Anton, Whistler, Niseko and more, with altitude, piste km, lifts, snowparks and season dates."
 ogImage: "/images/articles/snowboard-resort-guide/og-image.png"
+cover: "/images/covers/snowboard-resort-guide.jpg"
+coverAlt: "A snowboarder in mid-air against snowy spruce trees in Tannheim, Austria"
+coverCredit: "Søren Hoven"
+coverLicense: "CC BY 2.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Snowboarder_in_flight_(Tannheim,_Austria).jpg"
 tags: ["guide", "snowboard", "resorts", "snowpark", "freeride", "alps", "travel", "japan", "canada"]
 ---
 

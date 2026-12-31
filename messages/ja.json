@@ -110,7 +110,8 @@
       "history": "歴史",
       "design": "デザイン",
       "explainer": "解説"
-    }
+    },
+    "photo": "写真"
   },
   "design": {
     "title": "{section} のデザイン",

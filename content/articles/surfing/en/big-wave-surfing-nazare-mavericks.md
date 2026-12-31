@@ -9,6 +9,12 @@ date: "2026-10-30"
 excerpt: "A canyon that turns Atlantic swell into the biggest waves ever ridden, and a cold, shark-patrolled reef off California that one teenager surfed alone for years. The history, physics, records and risks of big-wave surfing at Nazaré and Mavericks."
 metaDescription: "Big-wave surfing at Nazaré and Mavericks: why the waves get so big, the world records from McNamara to Steudtner, tow-in versus paddle-in, contests and safety."
 ogImage: "/images/articles/big-wave-surfing-nazare-mavericks/og-image.png"
+cover: "/images/covers/big-wave-surfing-nazare-mavericks.jpg"
+coverAlt: "Spectators at the red lighthouse in Nazaré watch a giant wave, with a jet ski on the face"
+coverCredit: "Luis Ascenso"
+coverLicense: "CC BY 2.0"
+coverLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
+coverSource: "https://commons.wikimedia.org/wiki/File:Can_you_see_the_surfer%3F_(33988985575).jpg"
 tags: ["big wave", "nazare", "mavericks", "world record", "tow-in", "surfing history"]
 ---
 

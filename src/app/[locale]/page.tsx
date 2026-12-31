@@ -99,7 +99,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
               <li key={`${a.section}-${a.slug}`}>
                 <Link href={`/${a.section}/articles/${a.slug}`} className="group grid grid-cols-[6.5rem_1fr] gap-4 py-4 sm:grid-cols-[8.5rem_1fr]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={withBase(a.ogImage)} alt="" loading="lazy" className="aspect-[1200/630] w-full rounded-lg object-cover" />
+                  <img src={withBase(a.cover ?? a.ogImage)} alt="" loading="lazy" className="aspect-[1200/630] w-full rounded-lg object-cover" />
                   <span>
                     <span className="flex items-center gap-2 text-sm text-white/55">
                       <span className="h-2 w-2 rounded-full" style={{ background: SECTION_COLORS[a.section].main }} aria-hidden />
