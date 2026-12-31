@@ -13,7 +13,8 @@
     "privacy": "Privacidade",
     "search": "Pesquisar",
     "tools": "Ferramentas",
-    "tip": "Sugerir um evento"
+    "tip": "Sugerir um evento",
+    "openData": "Dados abertos"
   },
   "sections": {
     "surfing": {
@@ -306,5 +307,53 @@
     "privacy": "Usamos o seu e-mail apenas para perguntar sobre a sugestão, e nunca é guardado no site. Saiba mais na política de privacidade.",
     "privacyLink": "política de privacidade",
     "template": "Nome do evento:\nData:\nLocal (cidade, país):\nDesporto (skate / surf / snowboard / outro):\nLink (site oficial, Instagram ou inscrição):\nOrganizador:\nOutras informações:\n\nO seu nome, se quiser ser mencionado:\n"
+  },
+  "openData": {
+    "metaTitle": "Dados abertos: datasets gratuitos de desportos de prancha (CSV e JSON)",
+    "metaDescription": "Descarregue gratuitamente os dados do Elementaction: eventos, skateparks cobertos, piscinas de ondas, skateshops e estâncias de snowboard. CSV e JSON, CC BY 4.0.",
+    "title": "Dados abertos",
+    "intro": "O Elementaction recolhe e verifica factos sobre desportos de prancha: competições, skateparks, piscinas de ondas, lojas e estâncias. Aqui pode descarregar estas listas gratuitamente e usá-las na sua app, mapa, investigação, artigo ou site de clube.",
+    "intro2": "Os ficheiros são gerados de novo sempre que o site é atualizado, por isso correspondem sempre ao que vê no Elementaction.",
+    "datasetsTitle": "Conjuntos de dados",
+    "records": "{n} registos",
+    "updated": "atualizado {date}",
+    "downloadCsv": "Descarregar CSV (Excel)",
+    "downloadJson": "Descarregar JSON",
+    "fields": "Campos deste ficheiro",
+    "licenseTitle": "Licença: uso livre, com indicação da fonte",
+    "licenseBody": "Pode copiar, partilhar, adaptar e usar os dados, também para fins comerciais, ao abrigo da",
+    "creditBody": "A única condição é indicar a fonte. Escreva isto perto dos dados, por exemplo por baixo de um mapa ou tabela:",
+    "creditLink": "Num site, ligue estas palavras a elementaction.com/en/open-data/.",
+    "notIncludedTitle": "Não incluído",
+    "notIncluded1": "Skateparks exteriores da Suécia. Os dados vêm do Skateparksguiden, por isso não os podemos licenciar.",
+    "notIncluded2": "Endereços de e-mail e nomes de pessoas que enviaram sugestões. Foram retirados para evitar spam.",
+    "disclaimerTitle": "Confirme antes de ir",
+    "disclaimerBody": "Verificamos cada registo numa fonte, mas datas, preços e horários mudam. Confirme sempre com o organizador ou o local antes de viajar. Os dados são fornecidos tal como estão, sem garantia.",
+    "devTitle": "Para programadores",
+    "devBody": "Todos os ficheiros têm a mesma estrutura: nome, licença, atribuição, data de atualização e uma lista de dados. Um catálogo de todos os ficheiros com número de registos e campos:",
+    "contactTitle": "Encontrou um erro ou falta alguma coisa?",
+    "contactBody": "Escreva-nos e corrigimos:",
+    "ds": {
+      "events": {
+        "title": "Eventos de desportos de prancha",
+        "body": "Competições e festivais de surf, skate e snowboard em todo o mundo, além de eventos de design, fotografia e viagem. Passados e futuros, com datas, local, coordenadas e links oficiais."
+      },
+      "indoor-skateparks": {
+        "title": "Skateparks cobertos do mundo",
+        "body": "Skateparks cobertos com morada e site verificados na Europa, América do Norte, Ásia e Oceânia."
+      },
+      "wave-pools": {
+        "title": "Piscinas de ondas surfáveis",
+        "body": "Surf parks e piscinas de ondas abertos ao público, com tecnologia, dificuldade, preço aproximado por sessão e link de reserva."
+      },
+      "skate-shops": {
+        "title": "Skateshops independentes",
+        "body": "Skateshops independentes na Europa, nos EUA e no Canadá. As grandes cadeias não estão incluídas."
+      },
+      "snowboard-resorts": {
+        "title": "Estâncias de snowboard",
+        "body": "Estâncias selecionadas com altitude máxima, quilómetros de pistas, elevadores, datas de época e extras como halfpipe, glaciar e snowpark."
+      }
+    }
   }
 }

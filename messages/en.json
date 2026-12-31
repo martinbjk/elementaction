@@ -13,7 +13,8 @@
     "privacy": "Privacy",
     "search": "Search",
     "tools": "Tools",
-    "tip": "Submit an event"
+    "tip": "Submit an event",
+    "openData": "Open data"
   },
   "sections": {
     "surfing": {
@@ -306,5 +307,53 @@
     "privacy": "We only use your email address to ask about the tip, and it is never stored on the site. Read more in the privacy policy.",
     "privacyLink": "privacy policy",
     "template": "Event name:\nDate:\nPlace (city, country):\nSport (skateboarding / surfing / snowboarding / other):\nLink (official page, Instagram or registration):\nOrganizer:\nOther info:\n\nYour name, if you want to be credited as the tipster:\n"
+  },
+  "openData": {
+    "metaTitle": "Open Data: Free Board Sports Datasets (CSV & JSON)",
+    "metaDescription": "Free downloads of Elementaction's board sports data: events, indoor skateparks, wave pools, skate shops and snowboard resorts. CSV and JSON, CC BY 4.0.",
+    "title": "Open data",
+    "intro": "Elementaction collects and checks facts about board sports: contests, skateparks, wave pools, shops and resorts. Here you can download those lists for free, to use in your own app, map, research, article or club website.",
+    "intro2": "The files are rebuilt every time the site is updated, so they always match what you see on Elementaction.",
+    "datasetsTitle": "Datasets",
+    "records": "{n} records",
+    "updated": "updated {date}",
+    "downloadCsv": "Download CSV (Excel)",
+    "downloadJson": "Download JSON",
+    "fields": "Fields in this file",
+    "licenseTitle": "Licence: free to use, with credit",
+    "licenseBody": "You may copy, share, adapt and use the data, also commercially, under",
+    "creditBody": "The only condition is that you credit the source. Write this near the data, for example under a map or table:",
+    "creditLink": "On a website, please link the words to elementaction.com/en/open-data/.",
+    "notIncludedTitle": "Not included",
+    "notIncluded1": "Swedish outdoor skateparks. The details come from Skateparksguiden, so they are not ours to licence. Use their site instead.",
+    "notIncluded2": "Email addresses and the names of people who sent in tips. They are left out to protect against spam.",
+    "disclaimerTitle": "Check before you go",
+    "disclaimerBody": "We check every entry against a source, but dates, prices and opening hours change. Always confirm with the organiser or venue before you travel. The data is provided as is, without any guarantee.",
+    "devTitle": "For developers",
+    "devBody": "Every file has the same structure: name, licence, attribution, updated date and a data list. A catalogue of all files with counts and field names is here:",
+    "contactTitle": "Found an error or missing something?",
+    "contactBody": "Tell us and we will fix it:",
+    "ds": {
+      "events": {
+        "title": "Board sports events",
+        "body": "Surfing, skateboarding and snowboarding contests and festivals worldwide, plus design, photography and travel events. Past and upcoming, with dates, venue, coordinates and official links."
+      },
+      "indoor-skateparks": {
+        "title": "Indoor skateparks of the world",
+        "body": "Indoor skateparks with a checked address and website, in Europe, North America, Asia and Oceania."
+      },
+      "wave-pools": {
+        "title": "Surfable wave pools",
+        "body": "Open surf parks and wave pools with technology, difficulty, an approximate session price and a booking link."
+      },
+      "skate-shops": {
+        "title": "Independent skate shops",
+        "body": "Core and independent skate shops in Europe, the USA and Canada. Large chains are not included."
+      },
+      "snowboard-resorts": {
+        "title": "Snowboard resorts",
+        "body": "Selected resorts with top elevation, piste length, lifts, season dates and features such as halfpipe, glacier and terrain park."
+      }
+    }
   }
 }

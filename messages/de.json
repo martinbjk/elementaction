@@ -13,7 +13,8 @@
     "privacy": "Datenschutz",
     "search": "Suche",
     "tools": "Tools",
-    "tip": "Event melden"
+    "tip": "Event melden",
+    "openData": "Offene Daten"
   },
   "sections": {
     "surfing": {
@@ -306,5 +307,53 @@
     "privacy": "Wir nutzen deine E-Mail-Adresse nur für Rückfragen zum Tipp und speichern sie nicht auf der Website. Mehr dazu in der Datenschutzerklärung.",
     "privacyLink": "Datenschutzerklärung",
     "template": "Name des Events:\nDatum:\nOrt (Stadt, Land):\nSport (Skateboard / Surfen / Snowboard / anderes):\nLink (offizielle Seite, Instagram oder Anmeldung):\nVeranstalter:\nSonstiges:\n\nDein Name, falls du als Tippgeber genannt werden möchtest:\n"
+  },
+  "openData": {
+    "metaTitle": "Offene Daten: kostenlose Boardsport-Datensätze (CSV & JSON)",
+    "metaDescription": "Boardsport-Daten von Elementaction kostenlos herunterladen: Events, Indoor-Skateparks, Wellenbecken, Skateshops und Snowboardgebiete. CSV und JSON, CC BY 4.0.",
+    "title": "Offene Daten",
+    "intro": "Elementaction sammelt und prüft Fakten über Boardsport: Contests, Skateparks, Wellenbecken, Shops und Skigebiete. Hier kannst du diese Listen kostenlos herunterladen und in deiner eigenen App, Karte, Forschung, deinem Artikel oder auf der Vereinswebsite nutzen.",
+    "intro2": "Die Dateien werden bei jeder Aktualisierung der Website neu erstellt und stimmen daher immer mit Elementaction überein.",
+    "datasetsTitle": "Datensätze",
+    "records": "{n} Einträge",
+    "updated": "aktualisiert {date}",
+    "downloadCsv": "CSV herunterladen (Excel)",
+    "downloadJson": "JSON herunterladen",
+    "fields": "Felder in dieser Datei",
+    "licenseTitle": "Lizenz: frei nutzbar, mit Quellenangabe",
+    "licenseBody": "Du darfst die Daten kopieren, teilen, bearbeiten und nutzen, auch kommerziell, unter",
+    "creditBody": "Die einzige Bedingung ist die Quellenangabe. Schreibe dies in die Nähe der Daten, zum Beispiel unter eine Karte oder Tabelle:",
+    "creditLink": "Auf einer Website verlinke die Worte bitte mit elementaction.com/en/open-data/.",
+    "notIncludedTitle": "Nicht enthalten",
+    "notIncluded1": "Schwedische Outdoor-Skateparks. Die Angaben stammen von Skateparksguiden, daher dürfen wir sie nicht weiterlizenzieren.",
+    "notIncluded2": "E-Mail-Adressen und Namen von Personen, die Tipps eingesendet haben. Sie sind zum Schutz vor Spam entfernt.",
+    "disclaimerTitle": "Vor der Reise prüfen",
+    "disclaimerBody": "Wir prüfen jeden Eintrag anhand einer Quelle, aber Termine, Preise und Öffnungszeiten ändern sich. Bestätige vor der Reise immer beim Veranstalter oder Betreiber. Die Daten werden ohne Gewähr bereitgestellt.",
+    "devTitle": "Für Entwickler",
+    "devBody": "Jede Datei hat denselben Aufbau: Name, Lizenz, Quellenangabe, Aktualisierungsdatum und eine Datenliste. Ein Katalog aller Dateien mit Anzahl und Feldnamen:",
+    "contactTitle": "Fehler gefunden oder fehlt etwas?",
+    "contactBody": "Schreib uns, wir korrigieren es:",
+    "ds": {
+      "events": {
+        "title": "Boardsport-Events",
+        "body": "Surf-, Skateboard- und Snowboard-Contests und Festivals weltweit, dazu Design-, Foto- und Reise-Events. Vergangene und kommende, mit Datum, Ort, Koordinaten und offiziellen Links."
+      },
+      "indoor-skateparks": {
+        "title": "Indoor-Skateparks der Welt",
+        "body": "Indoor-Skateparks mit geprüfter Adresse und Website in Europa, Nordamerika, Asien und Ozeanien."
+      },
+      "wave-pools": {
+        "title": "Surfbare Wellenbecken",
+        "body": "Offene Surfparks und Wellenbecken mit Technik, Schwierigkeit, ungefährem Preis pro Session und Buchungslink."
+      },
+      "skate-shops": {
+        "title": "Unabhängige Skateshops",
+        "body": "Unabhängige Skateshops in Europa, den USA und Kanada. Große Ketten sind nicht enthalten."
+      },
+      "snowboard-resorts": {
+        "title": "Snowboardgebiete",
+        "body": "Ausgewählte Gebiete mit Gipfelhöhe, Pistenkilometern, Liften, Saisondaten sowie Halfpipe, Gletscher und Park."
+      }
+    }
   }
 }

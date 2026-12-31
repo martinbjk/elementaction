@@ -13,7 +13,8 @@
     "privacy": "Integritet",
     "search": "Sök",
     "tools": "Verktyg",
-    "tip": "Tipsa om event"
+    "tip": "Tipsa om event",
+    "openData": "Öppna data"
   },
   "sections": {
     "surfing": {
@@ -306,5 +307,53 @@
     "privacy": "Vi använder din e-postadress bara för att kunna fråga om tipset och sparar den inte på sajten. Läs mer i integritetspolicyn.",
     "privacyLink": "integritetspolicyn",
     "template": "Eventets namn:\nDatum:\nPlats (stad, land):\nSport (skateboard / surf / snowboard / annat):\nLänk (officiell sida, Instagram eller anmälan):\nArrangör:\nÖvrigt:\n\nDitt namn, om du vill bli nämnd som tipsare:\n"
+  },
+  "openData": {
+    "metaTitle": "Öppna data: gratis dataset om brädsport (CSV och JSON)",
+    "metaDescription": "Ladda ner Elementactions brädsportdata gratis: event, inomhusskateparker, vågpooler, skateshoppar och snowboardorter. CSV och JSON, CC BY 4.0.",
+    "title": "Öppna data",
+    "intro": "Elementaction samlar in och kontrollerar fakta om brädsport: tävlingar, skateparker, vågpooler, butiker och skidorter. Här kan du ladda ner listorna gratis och använda dem i din egen app, karta, forskning, artikel eller på klubbens hemsida.",
+    "intro2": "Filerna byggs om varje gång sajten uppdateras, så de stämmer alltid med det du ser på Elementaction.",
+    "datasetsTitle": "Dataset",
+    "records": "{n} poster",
+    "updated": "uppdaterad {date}",
+    "downloadCsv": "Ladda ner CSV (Excel)",
+    "downloadJson": "Ladda ner JSON",
+    "fields": "Fält i filen",
+    "licenseTitle": "Licens: fritt att använda, med källangivelse",
+    "licenseBody": "Du får kopiera, dela, bearbeta och använda datan, även kommersiellt, enligt",
+    "creditBody": "Det enda villkoret är att du anger källan. Skriv det här i närheten av datan, till exempel under en karta eller tabell:",
+    "creditLink": "På en webbplats: länka gärna orden till elementaction.com/en/open-data/.",
+    "notIncludedTitle": "Det här ingår inte",
+    "notIncluded1": "Svenska utomhusskateparker. Uppgifterna kommer från Skateparksguiden, så vi har inte rätt att licensiera dem vidare. Använd deras sajt i stället.",
+    "notIncluded2": "E-postadresser och namn på personer som skickat in tips. De är bortplockade som skydd mot spam.",
+    "disclaimerTitle": "Kontrollera innan du åker",
+    "disclaimerBody": "Vi kontrollerar varje uppgift mot en källa, men datum, priser och öppettider ändras. Stäm alltid av med arrangören eller anläggningen innan du reser. Datan lämnas i befintligt skick, utan garantier.",
+    "devTitle": "För utvecklare",
+    "devBody": "Alla filer har samma uppbyggnad: namn, licens, källangivelse, uppdateringsdatum och en datalista. En katalog över alla filer med antal poster och fältnamn finns här:",
+    "contactTitle": "Hittat ett fel eller saknar något?",
+    "contactBody": "Hör av dig så rättar vi det:",
+    "ds": {
+      "events": {
+        "title": "Brädsportevent",
+        "body": "Tävlingar och festivaler i surf, skateboard och snowboard över hela världen, plus event inom design, foto och resor. Gamla och kommande, med datum, plats, koordinater och officiella länkar."
+      },
+      "indoor-skateparks": {
+        "title": "Världens inomhusskateparker",
+        "body": "Inomhusskateparker med kontrollerad adress och webbplats i Europa, Nordamerika, Asien och Oceanien."
+      },
+      "wave-pools": {
+        "title": "Surfbara vågpooler",
+        "body": "Öppna surfparker och vågpooler med teknik, svårighetsgrad, ungefärligt pris per session och bokningslänk."
+      },
+      "skate-shops": {
+        "title": "Oberoende skateshoppar",
+        "body": "Oberoende skateshoppar i Europa, USA och Kanada. Stora kedjor ingår inte."
+      },
+      "snowboard-resorts": {
+        "title": "Snowboardorter",
+        "body": "Utvalda orter med högsta punkt, pistlängd, liftar, säsongsdatum och sådant som halfpipe, glaciär och park."
+      }
+    }
   }
 }

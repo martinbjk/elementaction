@@ -13,7 +13,8 @@
     "privacy": "Privacidad",
     "search": "Buscar",
     "tools": "Herramientas",
-    "tip": "Enviar un evento"
+    "tip": "Enviar un evento",
+    "openData": "Datos abiertos"
   },
   "sections": {
     "surfing": {
@@ -306,5 +307,53 @@
     "privacy": "Solo usamos tu correo para preguntarte sobre el aviso y nunca se guarda en el sitio. Más información en la política de privacidad.",
     "privacyLink": "política de privacidad",
     "template": "Nombre del evento:\nFecha:\nLugar (ciudad, país):\nDeporte (skate / surf / snowboard / otro):\nEnlace (web oficial, Instagram o inscripción):\nOrganizador:\nOtros datos:\n\nTu nombre, si quieres que te mencionemos:\n"
+  },
+  "openData": {
+    "metaTitle": "Datos abiertos: datasets gratuitos de deportes de tabla (CSV y JSON)",
+    "metaDescription": "Descarga gratis los datos de Elementaction: eventos, skateparks cubiertos, piscinas de olas, skateshops y estaciones de snowboard. CSV y JSON, CC BY 4.0.",
+    "title": "Datos abiertos",
+    "intro": "Elementaction recopila y comprueba datos sobre deportes de tabla: competiciones, skateparks, piscinas de olas, tiendas y estaciones. Aquí puedes descargar estas listas gratis y usarlas en tu app, mapa, investigación, artículo o web de club.",
+    "intro2": "Los archivos se regeneran cada vez que se actualiza el sitio, así que siempre coinciden con lo que ves en Elementaction.",
+    "datasetsTitle": "Conjuntos de datos",
+    "records": "{n} registros",
+    "updated": "actualizado {date}",
+    "downloadCsv": "Descargar CSV (Excel)",
+    "downloadJson": "Descargar JSON",
+    "fields": "Campos de este archivo",
+    "licenseTitle": "Licencia: uso libre, citando la fuente",
+    "licenseBody": "Puedes copiar, compartir, adaptar y usar los datos, también con fines comerciales, bajo",
+    "creditBody": "La única condición es citar la fuente. Escribe esto cerca de los datos, por ejemplo bajo un mapa o una tabla:",
+    "creditLink": "En una web, enlaza esas palabras a elementaction.com/en/open-data/.",
+    "notIncludedTitle": "No incluido",
+    "notIncluded1": "Skateparks exteriores de Suecia. Los datos vienen de Skateparksguiden, así que no podemos licenciarlos.",
+    "notIncluded2": "Direcciones de correo y nombres de personas que enviaron avisos. Se han quitado para evitar el spam.",
+    "disclaimerTitle": "Compruébalo antes de ir",
+    "disclaimerBody": "Comprobamos cada dato con una fuente, pero las fechas, precios y horarios cambian. Confírmalo siempre con el organizador o la instalación antes de viajar. Los datos se ofrecen tal cual, sin garantía.",
+    "devTitle": "Para desarrolladores",
+    "devBody": "Todos los archivos tienen la misma estructura: nombre, licencia, atribución, fecha de actualización y una lista de datos. Un catálogo de todos los archivos con número de registros y campos:",
+    "contactTitle": "¿Has encontrado un error o falta algo?",
+    "contactBody": "Escríbenos y lo corregimos:",
+    "ds": {
+      "events": {
+        "title": "Eventos de deportes de tabla",
+        "body": "Competiciones y festivales de surf, skateboard y snowboard en todo el mundo, además de eventos de diseño, fotografía y viajes. Pasados y próximos, con fechas, lugar, coordenadas y enlaces oficiales."
+      },
+      "indoor-skateparks": {
+        "title": "Skateparks cubiertos del mundo",
+        "body": "Skateparks cubiertos con dirección y web comprobadas en Europa, Norteamérica, Asia y Oceanía."
+      },
+      "wave-pools": {
+        "title": "Piscinas de olas surfeables",
+        "body": "Surf parks y piscinas de olas abiertos al público, con tecnología, dificultad, precio aproximado por sesión y enlace de reserva."
+      },
+      "skate-shops": {
+        "title": "Skateshops independientes",
+        "body": "Skateshops independientes en Europa, Estados Unidos y Canadá. No se incluyen las grandes cadenas."
+      },
+      "snowboard-resorts": {
+        "title": "Estaciones de snowboard",
+        "body": "Estaciones seleccionadas con cota máxima, kilómetros de pistas, remontes, fechas de temporada y extras como halfpipe, glaciar y snowpark."
+      }
+    }
   }
 }

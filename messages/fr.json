@@ -13,7 +13,8 @@
     "privacy": "Confidentialité",
     "search": "Rechercher",
     "tools": "Outils",
-    "tip": "Proposer un événement"
+    "tip": "Proposer un événement",
+    "openData": "Données ouvertes"
   },
   "sections": {
     "surfing": {
@@ -306,5 +307,53 @@
     "privacy": "Nous utilisons votre adresse e-mail uniquement pour vous poser des questions sur l’événement, et elle n’est jamais enregistrée sur le site. En savoir plus dans la politique de confidentialité.",
     "privacyLink": "politique de confidentialité",
     "template": "Nom de l’événement :\nDate :\nLieu (ville, pays) :\nSport (skate / surf / snowboard / autre) :\nLien (site officiel, Instagram ou inscription) :\nOrganisateur :\nAutres infos :\n\nVotre nom, si vous voulez être cité :\n"
+  },
+  "openData": {
+    "metaTitle": "Données ouvertes : jeux de données gratuits sur les sports de glisse (CSV & JSON)",
+    "metaDescription": "Téléchargez gratuitement les données d'Elementaction : événements, skateparks couverts, piscines à vagues, skateshops et stations de snowboard. CSV et JSON, CC BY 4.0.",
+    "title": "Données ouvertes",
+    "intro": "Elementaction rassemble et vérifie des faits sur les sports de glisse : compétitions, skateparks, piscines à vagues, boutiques et stations. Vous pouvez télécharger ces listes gratuitement et les utiliser dans votre appli, carte, recherche, article ou site de club.",
+    "intro2": "Les fichiers sont régénérés à chaque mise à jour du site et correspondent donc toujours à ce que vous voyez sur Elementaction.",
+    "datasetsTitle": "Jeux de données",
+    "records": "{n} entrées",
+    "updated": "mis à jour le {date}",
+    "downloadCsv": "Télécharger CSV (Excel)",
+    "downloadJson": "Télécharger JSON",
+    "fields": "Champs de ce fichier",
+    "licenseTitle": "Licence : libre d'utilisation, avec mention de la source",
+    "licenseBody": "Vous pouvez copier, partager, adapter et utiliser les données, y compris à des fins commerciales, sous",
+    "creditBody": "La seule condition est de citer la source. Indiquez ceci près des données, par exemple sous une carte ou un tableau :",
+    "creditLink": "Sur un site web, merci de lier ces mots à elementaction.com/en/open-data/.",
+    "notIncludedTitle": "Non inclus",
+    "notIncluded1": "Les skateparks extérieurs suédois. Les informations viennent de Skateparksguiden, nous ne pouvons donc pas les placer sous licence.",
+    "notIncluded2": "Les adresses e-mail et les noms des personnes ayant envoyé des suggestions. Ils sont retirés pour éviter le spam.",
+    "disclaimerTitle": "Vérifiez avant de partir",
+    "disclaimerBody": "Chaque entrée est vérifiée auprès d'une source, mais les dates, prix et horaires changent. Confirmez toujours auprès de l'organisateur ou du lieu avant de voyager. Les données sont fournies telles quelles, sans garantie.",
+    "devTitle": "Pour les développeurs",
+    "devBody": "Chaque fichier a la même structure : nom, licence, attribution, date de mise à jour et une liste de données. Un catalogue de tous les fichiers avec le nombre d'entrées et les champs :",
+    "contactTitle": "Une erreur ou un oubli ?",
+    "contactBody": "Écrivez-nous et nous corrigerons :",
+    "ds": {
+      "events": {
+        "title": "Événements de glisse",
+        "body": "Compétitions et festivals de surf, skateboard et snowboard dans le monde, ainsi que des événements de design, photo et voyage. Passés et à venir, avec dates, lieu, coordonnées et liens officiels."
+      },
+      "indoor-skateparks": {
+        "title": "Skateparks couverts du monde",
+        "body": "Skateparks couverts avec adresse et site web vérifiés, en Europe, Amérique du Nord, Asie et Océanie."
+      },
+      "wave-pools": {
+        "title": "Piscines à vagues surfables",
+        "body": "Surf parks et piscines à vagues ouverts au public, avec technologie, niveau, prix approximatif par session et lien de réservation."
+      },
+      "skate-shops": {
+        "title": "Skateshops indépendants",
+        "body": "Skateshops indépendants en Europe, aux États-Unis et au Canada. Les grandes chaînes ne sont pas incluses."
+      },
+      "snowboard-resorts": {
+        "title": "Stations de snowboard",
+        "body": "Stations sélectionnées avec altitude maximale, kilomètres de pistes, remontées, dates de saison et équipements comme halfpipe, glacier et snowpark."
+      }
+    }
   }
 }

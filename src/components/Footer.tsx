@@ -45,6 +45,9 @@ export async function Footer({ locale }: { locale: string }) {
         <Link href="/tools" className="hover:text-white">
           {t('nav.tools')}
         </Link>
+        <Link href="/open-data" className="hover:text-white">
+          {t('nav.openData')}
+        </Link>
         <Link href="/about" className="hover:text-white">
           {t('nav.about')}
         </Link>
