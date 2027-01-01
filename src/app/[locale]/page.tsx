@@ -65,7 +65,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
       {/* HERO: signaturen, live-raden och siffrorna. Vågen har egen yta längst ner, under texten. */}
       <div className="relative overflow-hidden">
       <HeroWave />
-      <div className="relative mx-auto max-w-7xl px-4 pb-[162px] pt-14 sm:px-6 sm:pb-[250px] md:pb-[290px] md:pt-20">
+      <div className="relative mx-auto max-w-7xl px-4 pb-[124px] pt-12 sm:px-6 sm:pt-14 sm:pb-[250px] md:pb-[290px] md:pt-20">
         <p className="hero-rise text-white/60">{t('home.kicker')}</p>
         {/* Ett typsnitt för alla fyra orden; varje ord i sin sektionsfärg, som i logotypen. */}
         <h1 className="mt-2 max-w-5xl text-[clamp(2.3rem,5.6vw,4.4rem)] font-bold leading-[1.02] tracking-[-0.035em]">
@@ -82,11 +82,11 @@ export default async function HomePage({ params: { locale } }: { params: { local
           ))}
         </h1>
         {/* LIVE-raden: nästa stora event med nedräkning. */}
-        <div className="mt-8">
+        <div className="mt-6 sm:mt-8">
           <HeroLive events={nowEvents} initial={computeNow(nowEvents, new Date())} />
         </div>
         {/* Siffrorna: stora, vita, klickbara — sajtens bevis. */}
-        <div className="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 sm:flex sm:flex-wrap sm:items-end sm:gap-x-12">
+        <div className="mt-8 grid grid-cols-2 gap-x-8 gap-y-4 sm:mt-10 sm:gap-y-6 sm:flex sm:flex-wrap sm:items-end sm:gap-x-12">
           {[
             { n: totalEvents, label: t('home.statLabels.events'), href: '/explore?type=event' },
             { n: verifiedIndoorSkateparks.length, label: t('home.statLabels.parks'), href: '/explore?type=park' },
