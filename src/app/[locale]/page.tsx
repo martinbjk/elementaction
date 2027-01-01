@@ -8,17 +8,18 @@ import { withBase } from '@/lib/base-path';
 import { ElementPanels } from '@/components/ElementPanels';
 import { HomeNow } from '@/components/HomeNow';
 import { HeroLive } from '@/components/HeroLive';
+import { HeroWave } from '@/components/HeroWave';
 import { getExploreItems } from '@/lib/explore';
 import { computeNow, type NowEvent } from '@/lib/home-now';
 import { verifiedIndoorSkateparks } from '@/lib/article-embeds/skateparks/verified-indoor-skateparks-world.data';
 import { verifiedWavePools } from '@/lib/article-embeds/wavepools/verified-wave-pools-world.data';
 
-/** Rubrikens färger: sektionsfärgerna, något ljusare där det behövs för att läsas på mörk botten. */
+/** Färgen ett ord tänds i: sektionsfärgen, ljusare så att den lyser på mörk botten. */
 const HEADLINE_COLORS: Record<SectionId, string> = {
-  surfing: '#4a90f0',
-  skateboard: '#a3a8ad',
-  snowboard: '#dce8f3',
-  inspiration: '#44d62c'
+  surfing: '#5aa0ff',
+  skateboard: '#c3c7cc',
+  snowboard: '#5fd3ea',
+  inspiration: '#5fd14a'
 };
 
 export default async function HomePage({ params: { locale } }: { params: { locale: string } }) {
@@ -61,15 +62,20 @@ export default async function HomePage({ params: { locale } }: { params: { local
 
   return (
     <div data-section="home" className="surface-home">
-      {/* HERO: bara signaturen och en diskret rad siffror. Allt annat kommer efter panelerna. */}
-      <div className="mx-auto max-w-7xl px-4 pb-12 pt-14 sm:px-6 md:pb-16 md:pt-20">
+      {/* HERO: signaturen, live-raden och siffrorna. Vågen har egen yta längst ner, under texten. */}
+      <div className="relative overflow-hidden">
+      <HeroWave />
+      <div className="relative mx-auto max-w-7xl px-4 pb-[200px] pt-14 sm:px-6 sm:pb-[250px] md:pb-[290px] md:pt-20">
         <p className="hero-rise text-white/60">{t('home.kicker')}</p>
         {/* Ett typsnitt för alla fyra orden; varje ord i sin sektionsfärg, som i logotypen. */}
         <h1 className="mt-2 max-w-5xl text-[clamp(2.3rem,5.6vw,4.4rem)] font-bold leading-[1.02] tracking-[-0.035em]">
           {SECTIONS.map((s, i) => (
             <Fragment key={s}>
-              <span className="hero-rise inline-block" style={{ color: HEADLINE_COLORS[s], animationDelay: `${0.08 + i * 0.08}s` }}>
-                {t(`sections.${s}.element`)}.
+              <span className="hero-rise inline-block" style={{ animationDelay: `${0.08 + i * 0.08}s` }}>
+                {/* Tänds ett ord i taget, 2 s isär — vågen byter färg i samma takt. */}
+                <span className="hero-word" style={{ ['--lc' as string]: HEADLINE_COLORS[s], animationDelay: `${i * 2}s` }}>
+                  {t(`sections.${s}.element`)}.
+                </span>
               </span>
               {i < SECTIONS.length - 1 ? ' ' : ''}
             </Fragment>
@@ -100,6 +106,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
             </Link>
           </div>
         </div>
+      </div>
       </div>
 
       <ElementPanels locale={locale} counts={counts} next={nextPerSection} />

@@ -267,3 +267,37 @@ div.leaflet-container { background: #aad3df; }
 .hero-rise { opacity: 0; animation: hero-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
 @keyframes panel-breathe { from { transform: scale(1); } to { transform: scale(1.07) translateY(-1.5%); } }
 .panel-breathe { animation: panel-breathe 16s ease-in-out infinite alternate; }
+
+/* Heron: "Fyra element. En rörelse." Orden tänds ett i taget (2 s var, 8 s varv)
+   och vågen i bakgrunden byter till samma sektionsfärg i exakt samma takt. */
+@keyframes hero-word {
+  0%, 31%, 100% { color: rgb(255 255 255 / 0.55); }
+  6%, 24% { color: var(--lc); }
+}
+.hero-word { color: rgb(255 255 255 / 0.55); animation: hero-word 8s linear infinite; }
+@keyframes hero-wave-fill {
+  0%, 100% { fill: #2fa81c; }
+  6%, 24% { fill: #1565d8; }
+  31%, 49% { fill: #7d8791; }
+  56%, 74% { fill: #0aa3c2; }
+  81%, 99% { fill: #2fa81c; }
+}
+@keyframes hero-wave-fill-back {
+  0%, 100% { fill: #1b6a10; }
+  6%, 24% { fill: #0c3f8f; }
+  31%, 49% { fill: #4a525a; }
+  56%, 74% { fill: #086a7e; }
+  81%, 99% { fill: #1b6a10; }
+}
+@keyframes hero-wave-drift {
+  from { transform: translateX(-4%) translateY(2%); }
+  to { transform: translateX(4%) translateY(0); }
+}
+.hero-wave-fill { fill: #1565d8; animation: hero-wave-fill 8s linear infinite; }
+.hero-wave-fill-back { fill: #0c3f8f; animation: hero-wave-fill-back 8s linear infinite; }
+.hero-wave-front { transform-origin: 60% 100%; animation: hero-wave-drift 10s ease-in-out infinite alternate; }
+.hero-wave-back { animation: hero-wave-drift 14s ease-in-out infinite alternate-reverse; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-word { animation: none !important; color: var(--lc); }
+  .hero-wave-fill, .hero-wave-fill-back, .hero-wave-front, .hero-wave-back { animation: none !important; }
+}
