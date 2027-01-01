@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { SECTIONS, type SectionId } from '@/lib/sections';
@@ -6,6 +7,8 @@ import { getArticles, getLatestAcrossSections } from '@/lib/articles';
 import { withBase } from '@/lib/base-path';
 import { ElementPanels } from '@/components/ElementPanels';
 import { HomeNow } from '@/components/HomeNow';
+import { HeroLive } from '@/components/HeroLive';
+import { getExploreItems } from '@/lib/explore';
 import { computeNow, type NowEvent } from '@/lib/home-now';
 import { verifiedIndoorSkateparks } from '@/lib/article-embeds/skateparks/verified-indoor-skateparks-world.data';
 import { verifiedWavePools } from '@/lib/article-embeds/wavepools/verified-wave-pools-world.data';
@@ -28,6 +31,17 @@ export default async function HomePage({ params: { locale } }: { params: { local
 
   const latest = getLatestAcrossSections(locale, 4);
   // Siffrorna i ingressen räknas vid varje bygge, så de stämmer alltid.
+  // Nästa event per sektion till panelerna (datum, ingen nedräkning — sidan byggs om varje morgon).
+  const nextPerSection = Object.fromEntries(
+    SECTIONS.map((s) => {
+      // Första event som börjar framöver; finns inget, det som pågår (då utan datum).
+      const today = new Date().toISOString().slice(0, 10);
+      const up = getUpcomingEvents(s);
+      const e = up.find((x) => x.startDate.slice(0, 10) >= today) ?? up[0];
+      return [s, e ? { name: e.name, date: e.startDate.slice(0, 10) >= today ? e.startDate.slice(0, 10) : '', slug: e.slug } : null];
+    })
+  ) as Record<SectionId, { name: string; date: string; slug: string } | null>;
+  const mapPlaces = getExploreItems().length; // allt som syns på kartan
   const totalEvents = SECTIONS.reduce((n, s) => n + getUpcomingEvents(s).length, 0); // bara kommande, som på kartan
   // "Just nu"-panelen: kommande event inom ett år, i kompakt form för webbläsaren.
   const horizon = new Date(Date.now() + 365 * 86_400_000).toISOString().slice(0, 10);
@@ -49,26 +63,46 @@ export default async function HomePage({ params: { locale } }: { params: { local
     <div data-section="home" className="surface-home">
       {/* HERO: bara signaturen och en diskret rad siffror. Allt annat kommer efter panelerna. */}
       <div className="mx-auto max-w-7xl px-4 pb-12 pt-14 sm:px-6 md:pb-16 md:pt-20">
-        <p className="text-white/60">{t('home.kicker')}</p>
+        <p className="hero-rise text-white/60">{t('home.kicker')}</p>
         {/* Ett typsnitt för alla fyra orden; varje ord i sin sektionsfärg, som i logotypen. */}
         <h1 className="mt-2 max-w-5xl text-[clamp(2.3rem,5.6vw,4.4rem)] font-bold leading-[1.02] tracking-[-0.035em]">
           {SECTIONS.map((s, i) => (
-            <span key={s} style={{ color: HEADLINE_COLORS[s] }}>
-              {t(`sections.${s}.element`)}.{i < SECTIONS.length - 1 ? ' ' : ''}
-            </span>
+            <Fragment key={s}>
+              <span className="hero-rise inline-block" style={{ color: HEADLINE_COLORS[s], animationDelay: `${0.08 + i * 0.08}s` }}>
+                {t(`sections.${s}.element`)}.
+              </span>
+              {i < SECTIONS.length - 1 ? ' ' : ''}
+            </Fragment>
           ))}
         </h1>
-        <p className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/50">
-          <span>{t('home.stats.events', { n: totalEvents })}</span>
-          <span>{t('home.stats.parks', { n: verifiedIndoorSkateparks.length })}</span>
-          <span>{t('home.stats.pools', { n: verifiedWavePools.length })}</span>
-          <Link href="/explore" className="font-semibold text-white/85 underline-offset-4 hover:text-white hover:underline">
-            {t('home.exploreCta')}
-          </Link>
-        </p>
+        {/* LIVE-raden: nästa stora event med nedräkning. */}
+        <div className="mt-8">
+          <HeroLive events={nowEvents} initial={computeNow(nowEvents, new Date())} />
+        </div>
+        {/* Siffrorna: stora, vita, klickbara — sajtens bevis. */}
+        <div className="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 sm:flex sm:flex-wrap sm:items-end sm:gap-x-12">
+          {[
+            { n: totalEvents, label: t('home.statLabels.events'), href: '/explore?type=event' },
+            { n: verifiedIndoorSkateparks.length, label: t('home.statLabels.parks'), href: '/explore?type=park' },
+            { n: verifiedWavePools.length, label: t('home.statLabels.pools'), href: '/explore?type=pool' },
+            { n: mapPlaces, label: t('home.statLabels.places'), href: '/explore' }
+          ].map((x, i) => (
+            <div key={x.label} className="hero-rise" style={{ animationDelay: `${0.6 + i * 0.08}s` }}>
+              <Link href={x.href} className="group block">
+                <span className="block text-4xl font-bold tabular-nums tracking-tight text-white transition group-hover:text-white/80 sm:text-5xl">{x.n}</span>
+                <span className="mt-1 block text-sm text-white/55 group-hover:text-white/80">{x.label}</span>
+              </Link>
+            </div>
+          ))}
+          <div className="hero-rise col-span-2 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
+            <Link href="/explore" className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
+              {t('home.exploreCta')}
+            </Link>
+          </div>
+        </div>
       </div>
 
-      <ElementPanels locale={locale} counts={counts} />
+      <ElementPanels locale={locale} counts={counts} next={nextPerSection} />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28">
         <HomeNow events={nowEvents} initial={computeNow(nowEvents, new Date())} locale={locale} />

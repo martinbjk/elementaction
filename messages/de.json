@@ -82,6 +82,14 @@
       "events": "{n} kommende Events",
       "parks": "{n} Indoor-Skateparks",
       "pools": "{n} Wellenbecken"
+    },
+    "live": "Jetzt",
+    "panelNext": "Als Nächstes",
+    "statLabels": {
+      "events": "kommende Events",
+      "parks": "Indoor-Skateparks",
+      "pools": "Wellenbecken",
+      "places": "Orte auf der Karte"
     }
   },
   "calendar": {

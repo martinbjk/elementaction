@@ -82,6 +82,14 @@
       "events": "{n} próximos eventos",
       "parks": "{n} skateparks cubiertos",
       "pools": "{n} piscinas de olas"
+    },
+    "live": "Ahora",
+    "panelNext": "Próximo",
+    "statLabels": {
+      "events": "próximos eventos",
+      "parks": "skateparks cubiertos",
+      "pools": "piscinas de olas",
+      "places": "lugares en el mapa"
     }
   },
   "calendar": {

@@ -82,6 +82,14 @@
       "events": "{n} événements à venir",
       "parks": "{n} skateparks couverts",
       "pools": "{n} piscines à vagues"
+    },
+    "live": "En ce moment",
+    "panelNext": "Prochain",
+    "statLabels": {
+      "events": "événements à venir",
+      "parks": "skateparks couverts",
+      "pools": "piscines à vagues",
+      "places": "lieux sur la carte"
     }
   },
   "calendar": {

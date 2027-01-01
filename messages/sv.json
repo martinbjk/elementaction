@@ -82,6 +82,14 @@
       "events": "{n} kommande event",
       "parks": "{n} inomhusskateparker",
       "pools": "{n} vågpooler"
+    },
+    "live": "Just nu",
+    "panelNext": "Nästa",
+    "statLabels": {
+      "events": "kommande event",
+      "parks": "inomhusskateparker",
+      "pools": "vågpooler",
+      "places": "platser på kartan"
     }
   },
   "calendar": {

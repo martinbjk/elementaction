@@ -82,6 +82,14 @@
       "events": "{n} upcoming events",
       "parks": "{n} indoor skateparks",
       "pools": "{n} wave pools"
+    },
+    "live": "Live",
+    "panelNext": "Next",
+    "statLabels": {
+      "events": "upcoming events",
+      "parks": "indoor skateparks",
+      "pools": "wave pools",
+      "places": "places on the map"
     }
   },
   "calendar": {

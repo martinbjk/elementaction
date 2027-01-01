@@ -82,6 +82,14 @@
       "events": "{n} próximos eventos",
       "parks": "{n} skateparks cobertos",
       "pools": "{n} piscinas de ondas"
+    },
+    "live": "Agora",
+    "panelNext": "Próximo",
+    "statLabels": {
+      "events": "próximos eventos",
+      "parks": "skateparks cobertos",
+      "pools": "piscinas de ondas",
+      "places": "lugares no mapa"
     }
   },
   "calendar": {
