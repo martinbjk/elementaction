@@ -77,6 +77,11 @@
       "eventsThisMonth": "{n, plural, one {# event} other {# event}} den här månaden",
       "noneThisMonth": "Inga event den här månaden",
       "allOnMap": "Se allt på kartan →"
+    },
+    "stats": {
+      "events": "{n} kommande event",
+      "parks": "{n} inomhusskateparker",
+      "pools": "{n} vågpooler"
     }
   },
   "calendar": {
@@ -387,7 +392,7 @@
     "title": "Världskartan",
     "metaTitle": "Världskarta för brädsport: event, skateparker, vågpooler, shoppar, orter",
     "metaDescription": "Alla kommande event i surf, skate och snowboard, plus inomhusskateparker, vågpooler, skateshoppar och snowboardorter på en karta. Filtrera på sport, typ och månad.",
-    "lead": "{events} kommande event och {places} platser att åka, handla och bo på. Filtrera på sport, typ och månad och dela vyn.",
+    "lead": "{events} kommande event och {places} platser",
     "all": "Alla",
     "sport": "Sport",
     "type": "Typ",

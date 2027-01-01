@@ -77,6 +77,11 @@
       "eventsThisMonth": "{n, plural, one {# événement} other {# événements}} ce mois-ci",
       "noneThisMonth": "Aucun événement ce mois-ci",
       "allOnMap": "Tout voir sur la carte →"
+    },
+    "stats": {
+      "events": "{n} événements à venir",
+      "parks": "{n} skateparks couverts",
+      "pools": "{n} piscines à vagues"
     }
   },
   "calendar": {
@@ -387,7 +392,7 @@
     "title": "La carte du monde",
     "metaTitle": "Carte mondiale de la glisse : événements, skateparks, piscines à vagues, shops, stations",
     "metaDescription": "Tous les événements de surf, skate et snowboard à venir, plus les skateparks couverts, piscines à vagues, skateshops et stations de snowboard sur une carte. Filtre par sport, type et mois.",
-    "lead": "{events} événements à venir et {places} lieux où rider, acheter et séjourner. Filtre par sport, type et mois, puis partage la vue.",
+    "lead": "{events} événements à venir et {places} lieux",
     "all": "Tous",
     "sport": "Sport",
     "type": "Type",

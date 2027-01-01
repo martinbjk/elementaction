@@ -77,6 +77,11 @@
       "eventsThisMonth": "{n, plural, one {# event} other {# events}} this month",
       "noneThisMonth": "No events this month",
       "allOnMap": "See it all on the map →"
+    },
+    "stats": {
+      "events": "{n} upcoming events",
+      "parks": "{n} indoor skateparks",
+      "pools": "{n} wave pools"
     }
   },
   "calendar": {
@@ -387,7 +392,7 @@
     "title": "The world map",
     "metaTitle": "World Map of Board Sports: Events, Skateparks, Wave Pools, Shops, Resorts",
     "metaDescription": "Every upcoming surf, skate and snowboard event, plus indoor skateparks, wave pools, skate shops and snowboard resorts on one map. Filter by sport, type and month.",
-    "lead": "{events} upcoming events and {places} places to ride, shop and stay. Filter by sport, type and month, then share the view.",
+    "lead": "{events} upcoming events and {places} places",
     "all": "All",
     "sport": "Sport",
     "type": "Type",

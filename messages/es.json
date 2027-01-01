@@ -77,6 +77,11 @@
       "eventsThisMonth": "{n, plural, one {# evento} other {# eventos}} este mes",
       "noneThisMonth": "Sin eventos este mes",
       "allOnMap": "Verlo todo en el mapa →"
+    },
+    "stats": {
+      "events": "{n} próximos eventos",
+      "parks": "{n} skateparks cubiertos",
+      "pools": "{n} piscinas de olas"
     }
   },
   "calendar": {
@@ -387,7 +392,7 @@
     "title": "El mapa del mundo",
     "metaTitle": "Mapa mundial de deportes de tabla: eventos, skateparks, piscinas de olas, tiendas, estaciones",
     "metaDescription": "Todos los próximos eventos de surf, skate y snowboard, además de skateparks cubiertos, piscinas de olas, skateshops y estaciones de snowboard en un mapa. Filtra por deporte, tipo y mes.",
-    "lead": "{events} próximos eventos y {places} lugares para patinar, surfear, comprar y alojarse. Filtra por deporte, tipo y mes, y comparte la vista.",
+    "lead": "{events} próximos eventos y {places} lugares",
     "all": "Todos",
     "sport": "Deporte",
     "type": "Tipo",

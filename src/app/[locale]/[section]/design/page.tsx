@@ -34,7 +34,7 @@ export default async function DesignPage({ params: { locale, section } }: Params
       <BlockHeader as="h1" title={t('design.title', { section: t(`sections.${section}.name`) })} />
       <p className="mt-4 max-w-2xl text-sec-muted">{t('design.intro')}</p>
       {pieces.length > 0 && (
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
           {pieces.map((a) => (
             <ArticleCard key={a.slug} article={a} locale={locale} />
           ))}

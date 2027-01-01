@@ -33,10 +33,10 @@ export default async function ArticlesPage({ params: { locale, section } }: Para
           <EmptyState title={t('articles.emptyTitle')} body={t('articles.emptyBody')} />
         </div>
       ) : (
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
           {/* Den senaste artikeln får dubbel bredd — en tydlig ingång i listan. */}
           <div className="md:col-span-2">
-            <ArticleCard article={lead} locale={locale} />
+            <ArticleCard article={lead} locale={locale} lead />
           </div>
           {rest.map((a) => (
             <ArticleCard key={a.slug} article={a} locale={locale} />

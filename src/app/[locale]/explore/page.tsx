@@ -47,13 +47,13 @@ export default async function ExplorePage({ params: { locale } }: { params: { lo
 
   return (
     <div className="min-h-screen bg-[#0e0f11] text-white">
-      <div className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6 sm:pt-14">
-        <p className="text-sm text-white/60">{t('explore.kicker')}</p>
-        <h1 className="mt-2 font-head text-4xl leading-tight sm:text-6xl">{t('explore.title')}</h1>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/75">
-          {t('explore.lead', { events, places: items.length - events })}
-        </p>
-        <div className="mt-8">
+      <div className="mx-auto max-w-7xl px-4 pb-16 pt-8 sm:px-6 sm:pt-10">
+        {/* Kort rubrik + en rad; kartan är huvudpersonen. */}
+        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <h1 className="font-head text-3xl leading-tight sm:text-4xl">{t('explore.title')}</h1>
+          <p className="text-sm text-white/55">{t('explore.lead', { events, places: items.length - events })}</p>
+        </div>
+        <div className="mt-6">
           <WorldMap items={items} locale={locale} labels={labels} />
         </div>
         <p className="mt-4 max-w-3xl text-xs leading-relaxed text-white/50">{t('explore.precision')}</p>

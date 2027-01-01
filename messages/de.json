@@ -77,6 +77,11 @@
       "eventsThisMonth": "{n, plural, one {# Event} other {# Events}} in diesem Monat",
       "noneThisMonth": "Keine Events in diesem Monat",
       "allOnMap": "Alles auf der Karte →"
+    },
+    "stats": {
+      "events": "{n} kommende Events",
+      "parks": "{n} Indoor-Skateparks",
+      "pools": "{n} Wellenbecken"
     }
   },
   "calendar": {
@@ -387,7 +392,7 @@
     "title": "Die Weltkarte",
     "metaTitle": "Weltkarte des Boardsports: Events, Skateparks, Wellenbecken, Shops, Gebiete",
     "metaDescription": "Alle kommenden Surf-, Skate- und Snowboard-Events sowie Indoor-Skateparks, Wellenbecken, Skateshops und Snowboardgebiete auf einer Karte. Nach Sport, Typ und Monat filtern.",
-    "lead": "{events} kommende Events und {places} Orte zum Fahren, Einkaufen und Bleiben. Nach Sport, Typ und Monat filtern und die Ansicht teilen.",
+    "lead": "{events} kommende Events und {places} Orte",
     "all": "Alle",
     "sport": "Sport",
     "type": "Typ",

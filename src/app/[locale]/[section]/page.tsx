@@ -63,7 +63,7 @@ export default async function SectionOverview({ params: { locale, section } }: P
         <BlockHeader title={t('tabs.articles')} href={`/${s}/articles`} linkText={t('articles.seeAll', { count: getArticles(s, locale).length })} />
         <div className="mt-6">
           {articles.length ? (
-            <div className="grid gap-6 md:grid-cols-3">
+            <div className="grid gap-x-6 gap-y-14 md:grid-cols-3">
               {articles.map((a) => (
                 <ArticleCard key={a.slug} article={a} locale={locale} />
               ))}

@@ -77,6 +77,11 @@
       "eventsThisMonth": "{n, plural, one {# evento} other {# eventos}} este mês",
       "noneThisMonth": "Sem eventos este mês",
       "allOnMap": "Ver tudo no mapa →"
+    },
+    "stats": {
+      "events": "{n} próximos eventos",
+      "parks": "{n} skateparks cobertos",
+      "pools": "{n} piscinas de ondas"
     }
   },
   "calendar": {
@@ -387,7 +392,7 @@
     "title": "O mapa do mundo",
     "metaTitle": "Mapa mundial dos desportos de prancha: eventos, skateparks, piscinas de ondas, lojas, estâncias",
     "metaDescription": "Todos os próximos eventos de surf, skate e snowboard, mais skateparks cobertos, piscinas de ondas, skateshops e estâncias de snowboard num mapa. Filtra por desporto, tipo e mês.",
-    "lead": "{events} próximos eventos e {places} lugares para andar, comprar e ficar. Filtra por desporto, tipo e mês e partilha a vista.",
+    "lead": "{events} próximos eventos e {places} lugares",
     "all": "Todos",
     "sport": "Desporto",
     "type": "Tipo",

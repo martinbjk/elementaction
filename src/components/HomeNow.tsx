@@ -1,21 +1,19 @@
 'use client';
 
 /**
- * STARTSIDANS "JUST NU".
+ * STARTSIDANS "JUST NU" — lugn, utan lådor.
  *
- * Vänster: nästa stora event med nedräkning. Höger: hur många event varje
- * sport har den här månaden, med länk till kartan filtrerad på sport + månad.
+ * Vänster: nästa stora event som stor typografi (nedräkning, namn, plats, datum).
+ * Höger: månadens event per sport som en enkel lista med tunna linjer; varje rad
+ * öppnar kartan filtrerad på sport + månad.
  *
- * Allt räknas om i besökarens webbläsare med dagens datum, så nedräkningen
- * stämmer även om sajten inte har byggts om. Sidan byggs dessutom om varje
- * morgon (GitHub Actions), så gamla event försvinner ur datan.
- * Första visningen (innan JavaScript har körts) använder byggdatumet.
+ * Räknas om i webbläsaren med dagens datum (nedräkningen stämmer alltid).
+ * Första visningen använder byggdatumet. Logiken ligger i lib/home-now.ts.
  */
 import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { SECTIONS } from '@/lib/sections';
-import { SectionArt } from './SectionArt';
 import { SectionMark } from './Logo';
 import { computeNow, type NowEvent, type NowState } from '@/lib/home-now';
 
@@ -30,68 +28,55 @@ export function HomeNow({ events, initial, locale }: { events: NowEvent[]; initi
 
   const monthName = new Intl.DateTimeFormat(locale, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2027, now.month - 1, 1)));
   const fmt = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', timeZone: 'UTC' });
-  const range = (e: NowEvent) => {
-    const a = fmt.format(new Date(`${e.a}T00:00:00Z`));
-    return e.a === e.b ? a : `${a} – ${fmt.format(new Date(`${e.b}T00:00:00Z`))}`;
+  const range = (a: string, b: string) => {
+    const x = fmt.format(new Date(`${a}T00:00:00Z`));
+    return a === b ? x : `${x} – ${fmt.format(new Date(`${b}T00:00:00Z`))}`;
   };
   const e = now.next;
+  const countdown = !e ? '' : now.days === -1 ? t('ongoing') : now.days === 0 ? t('today') : now.days === 1 ? t('tomorrow') : t('inDays', { n: now.days });
 
   return (
-    <div className="grid gap-1.5 lg:grid-cols-[1.45fr_1fr]">
-      {e ? (
-        <section data-section={e.s} className="relative flex min-h-[340px] flex-col justify-end overflow-hidden rounded-2xl text-sec-ink lg:min-h-[400px]">
-          <SectionArt section={e.s} />
-          <div className="absolute inset-0 bg-gradient-to-t from-sec-bg via-sec-bg/70 to-sec-bg/10" />
-          <div className="relative p-6 sm:p-8">
-            <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-sec-ink/85">
-              <SectionMark section={e.s} size={22} />
-              {t('nextBig')} · {ts(`${e.s}.name`)}
-            </p>
-            <p className="mt-4 font-head text-[clamp(3rem,9vw,6.5rem)] leading-[0.9] tracking-tight">
-              {now.days === -1 ? t('ongoing') : now.days === 0 ? t('today') : now.days === 1 ? t('tomorrow') : t('inDays', { n: now.days })}
-            </p>
-            <h2 className="mt-4 max-w-2xl font-head text-2xl leading-tight sm:text-3xl">{e.n}</h2>
-            <p className="mt-2 text-[15px] text-sec-ink/80">
-              {e.p} · {range(e)}
-            </p>
-            <Link
-              href={`/${e.s}/calendar/${e.slug}`}
-              className="mt-5 inline-flex items-center rounded-full bg-sec-accent px-5 py-2.5 text-sm font-semibold text-sec-accent-ink transition hover:opacity-90"
-            >
-              {t('toEvent')}
-            </Link>
-          </div>
-        </section>
-      ) : (
-        <div />
+    <div className="grid gap-14 lg:grid-cols-[1.3fr_1fr] lg:gap-24">
+      {e && (
+        <div data-section={e.s}>
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
+            {t('nextBig')} · {ts(`${e.s}.name`)}
+          </p>
+          <Link href={`/${e.s}/calendar/${e.slug}`} className="group mt-5 block">
+            <span className="block font-head text-[clamp(2.75rem,7vw,5.5rem)] leading-[0.95] tracking-tight text-white">{countdown}</span>
+            <span className="mt-5 block max-w-xl text-2xl font-medium leading-snug text-white group-hover:underline group-hover:decoration-white/40 group-hover:underline-offset-4">
+              {e.n}
+            </span>
+            <span className="mt-2 block text-base text-white/55">
+              {e.p} · {range(e.a, e.b)}
+            </span>
+            <span className="mt-6 inline-block text-sm font-semibold text-sec-accent">{t('toEvent')}</span>
+          </Link>
+        </div>
       )}
 
-      <section className="flex flex-col rounded-2xl border border-white/10 bg-[#16181b] p-6 sm:p-8">
-        <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/60">{t('seasonKicker')}</p>
-        <h2 className="mt-2 text-2xl font-semibold text-white first-letter:uppercase">{t('seasonTitle', { month: monthName })}</h2>
-        <ul className="mt-5 flex flex-1 flex-col divide-y divide-white/10">
+      <div>
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">{t('seasonTitle', { month: monthName })}</p>
+        <ul className="mt-5 border-t border-white/10">
           {SECTIONS.map((s) => (
-            <li key={s}>
-              <Link
-                href={`/explore?sport=${s}&type=event&month=${now.month}`}
-                className="group flex items-center gap-3 py-3.5 text-white/85 transition hover:text-white"
-              >
-                <SectionMark section={s} size={26} />
-                <span className="flex-1">
-                  <span className="block font-medium">{ts(`${s}.name`)}</span>
-                  <span className="block text-sm text-white/60">{now.perSport[s] ? t('eventsThisMonth', { n: now.perSport[s] }) : t('noneThisMonth')}</span>
+            <li key={s} className="border-b border-white/10">
+              <Link href={`/explore?sport=${s}&type=event&month=${now.month}`} className="group flex items-center gap-4 py-4 text-white/80 transition hover:text-white">
+                <SectionMark section={s} size={22} />
+                <span className="flex-1 font-medium">{ts(`${s}.name`)}</span>
+                <span className="text-sm text-white/50 group-hover:text-white/80">
+                  {now.perSport[s] ? t('eventsThisMonth', { n: now.perSport[s] }) : t('noneThisMonth')}
                 </span>
-                <span aria-hidden className="text-white/40 transition group-hover:translate-x-0.5 group-hover:text-white">
+                <span aria-hidden className="text-white/30 transition group-hover:translate-x-0.5 group-hover:text-white">
                   →
                 </span>
               </Link>
             </li>
           ))}
         </ul>
-        <Link href="/explore" className="mt-4 text-sm font-semibold text-white underline-offset-4 hover:underline">
+        <Link href="/explore" className="mt-5 inline-block text-sm font-semibold text-white/80 underline-offset-4 hover:text-white hover:underline">
           {t('allOnMap')}
         </Link>
-      </section>
+      </div>
     </div>
   );
 }

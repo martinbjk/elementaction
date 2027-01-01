@@ -148,7 +148,8 @@ export function WorldMap({ items, locale, labels }: { items: ExploreItem[]; loca
   }, [ready, visible, labels, locale, dateFmt, sport, type, month]);
 
   const chip = (active: boolean) =>
-    `rounded-full border px-3.5 py-1.5 text-sm transition ${active ? 'border-white bg-white text-[#0e0f11]' : 'border-white/20 text-white/80 hover:border-white/60 hover:text-white'}`;
+    `whitespace-nowrap rounded-full px-3 py-1.5 text-sm transition ${active ? 'bg-white text-[#0e0f11]' : 'text-white/70 hover:bg-white/10 hover:text-white'}`;
+  const select = 'rounded-full border border-white/15 bg-transparent px-3 py-1.5 text-sm text-white/85 hover:border-white/40 [&>option]:bg-[#16181b]';
 
   const copyLink = async () => {
     try {
@@ -162,64 +163,51 @@ export function WorldMap({ items, locale, labels }: { items: ExploreItem[]; loca
 
   return (
     <div>
-      <div className="flex flex-col gap-4">
-        <div role="group" aria-label={labels.sport} className="flex flex-wrap items-center gap-2">
+      {/* EN rad: sport som chips, typ och månad som menyer, antal + dela längst till höger. */}
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-3">
+        <div role="group" aria-label={labels.sport} className="flex flex-wrap items-center gap-1">
           <button type="button" className={chip(!sport)} onClick={() => setSport('')}>
             {labels.all}
           </button>
           {SECTIONS.map((s) => (
             <button key={s} type="button" className={chip(sport === s)} onClick={() => setSport(sport === s ? '' : s)} aria-pressed={sport === s}>
-              <span className="mr-1.5 inline-block h-2.5 w-2.5 rounded-full align-middle" style={{ background: DOT[s] }} aria-hidden />
+              <span className="mr-1.5 inline-block h-2 w-2 rounded-full align-middle" style={{ background: DOT[s] }} aria-hidden />
               {labels.sections[s]}
             </button>
           ))}
         </div>
-        <div role="group" aria-label={labels.type} className="flex flex-wrap items-center gap-2">
-          <button type="button" className={chip(!type)} onClick={() => setType('')}>
-            {labels.all}
-          </button>
+        <span className="mx-1 hidden h-5 w-px bg-white/15 sm:block" aria-hidden />
+        <select aria-label={labels.type} value={type} onChange={(e) => setType(e.target.value as ExploreType | '')} className={select}>
+          <option value="">{labels.type}: {labels.all.toLowerCase()}</option>
           {TYPES.map((t) => (
-            <button key={t} type="button" className={chip(type === t)} onClick={() => setType(type === t ? '' : t)} aria-pressed={type === t}>
+            <option key={t} value={t}>
               {labels.types[t]}
-            </button>
+            </option>
           ))}
-        </div>
-        <div className="flex flex-wrap items-center gap-3">
-          <label className="flex items-center gap-2 text-sm text-white/80">
-            {labels.month}
-            <select
-              value={month}
-              onChange={(e) => setMonth(Number(e.target.value))}
-              className="rounded-full border border-white/20 bg-[#16181b] px-3 py-1.5 text-sm text-white"
-            >
-              <option value={0}>{labels.anyMonth}</option>
-              {monthNames.map((name, i) => (
-                <option key={i} value={i + 1}>
-                  {name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <span className="text-xs text-white/55">{labels.monthNote}</span>
-        </div>
-      </div>
-
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-sm text-white/70">
-        <span aria-live="polite">{labels.showing.replace('{shown}', String(visible.length)).replace('{total}', String(items.length))}</span>
-        <span className="flex gap-2">
+        </select>
+        <select aria-label={labels.month} title={labels.monthNote} value={month} onChange={(e) => setMonth(Number(e.target.value))} className={select}>
+          <option value={0}>{labels.anyMonth}</option>
+          {monthNames.map((name, i) => (
+            <option key={i} value={i + 1}>
+              {name}
+            </option>
+          ))}
+        </select>
+        <span className="ml-auto flex items-center gap-3 text-sm text-white/50">
+          <span aria-live="polite">{labels.showing.replace('{shown}', String(visible.length)).replace('{total}', String(items.length))}</span>
           {Boolean(sport || type || month) && (
-            <button type="button" onClick={() => { setSport(''); setType(''); setMonth(0); }} className="rounded-full px-3 py-1.5 text-white/70 underline-offset-4 hover:underline">
+            <button type="button" onClick={() => { setSport(''); setType(''); setMonth(0); }} className="underline-offset-4 hover:text-white hover:underline">
               {labels.reset}
             </button>
           )}
-          <button type="button" onClick={copyLink} className="rounded-full border border-white/20 px-3.5 py-1.5 text-white/85 hover:border-white/60">
+          <button type="button" onClick={copyLink} className="font-semibold text-white/80 underline-offset-4 hover:text-white hover:underline">
             {copied ? labels.copied : labels.copy}
           </button>
         </span>
       </div>
 
-      <div className="relative mt-3 overflow-hidden rounded-2xl border border-white/10">
-        <div ref={el} className="h-[70vh] min-h-[420px] w-full bg-[#191a1d]" />
+      <div className="relative mt-4 overflow-hidden rounded-2xl">
+        <div ref={el} className="h-[calc(100vh-15rem)] min-h-[460px] w-full bg-[#191a1d]" />
         {ready && visible.length === 0 && (
           <div className="pointer-events-none absolute inset-0 z-[500] flex items-center justify-center">
             <p className="rounded-xl bg-black/70 px-4 py-3 text-sm text-white">{labels.none}</p>

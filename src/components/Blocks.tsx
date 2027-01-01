@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import type { ReactNode } from 'react';
-import { formatArticleDate, type Article } from '@/lib/articles';
+import { type Article } from '@/lib/articles';
 import type { DesignItem } from '@/lib/design-wall';
 import { withBase } from '@/lib/base-path';
 
@@ -31,37 +31,36 @@ export function EmptyState({ title, body, children }: { title: string; body: str
 }
 
 /**
- * ARTIKELKORTET. Uppifrån: bild, etikett (typ + ev. "EN"), rubrik,
- * krok-siffran i accentfärg, ingress, och sist lästid + när fakta
- * kontrollerades. Allt utom `hook` räknas fram — se lib/articles.ts.
+ * ARTIKELKORTET — rent och redaktionellt: ingen ram, ingen låda.
+ * Bild, en liten etikett (typ · EN), rubrik, krok och lästid.
+ * Allt utom `hook` räknas fram — se lib/articles.ts.
  */
-export async function ArticleCard({ article, locale }: { article: Article; locale: string }) {
+export async function ArticleCard({ article, locale, lead = false }: { article: Article; locale: string; lead?: boolean }) {
   const t = await getTranslations({ locale, namespace: 'articles' });
-  const checked = formatArticleDate(article.checked ?? article.date, locale);
   return (
-    <Link href={`/${article.section}/articles/${article.slug}`} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-sec-line/15 bg-sec-card/70 transition hover:-translate-y-0.5 hover:border-sec-accent/70">
-      <span className="block aspect-[1200/630] overflow-hidden bg-sec-deep">
+    <Link href={`/${article.section}/articles/${article.slug}`} className="group flex h-full flex-col">
+      <span className={`block overflow-hidden rounded-xl bg-sec-deep aspect-[1200/630]`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- statisk export, ingen bildoptimering */}
-        <img src={withBase(article.cover ?? article.ogImage)} alt={article.cover ? article.coverAlt ?? '' : ''} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+        <img
+          src={withBase(article.cover ?? article.ogImage)}
+          alt={article.cover ? article.coverAlt ?? '' : ''}
+          loading="lazy"
+          className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02]"
+        />
       </span>
-      <span className="flex flex-1 flex-col p-5">
-        <span className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.14em]">
-          <span className="rounded-full bg-sec-accent px-2.5 py-1 text-sec-accent-ink">{t(`format.${article.cardFormat}`)}</span>
-          {article.isFallback && (
-            <span className="rounded-full border border-sec-line/30 px-2 py-0.5 text-sec-muted" title={t('onlyInEnglishNote')}>
-              {t('onlyInEnglish')}
-            </span>
-          )}
-        </span>
-        <span className="mt-3 font-head text-xl leading-snug text-sec-ink group-hover:underline group-hover:decoration-sec-accent group-hover:underline-offset-4">
-          {article.title}
-        </span>
-        {article.hook && <span className="mt-2 text-[15px] font-semibold leading-snug text-sec-accent">{article.hook}</span>}
-        <span className="mt-2 line-clamp-2 text-sm leading-relaxed text-sec-muted">{article.excerpt}</span>
-        <span className="mt-auto pt-4 text-xs text-sec-muted">
-          {t('readTime', { min: article.readMinutes })} · {t('checked', { date: checked })}
-        </span>
+      <span className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-sec-accent">
+        {t(`format.${article.cardFormat}`)}
+        {article.isFallback && (
+          <span className="text-sec-muted" title={t('onlyInEnglishNote')}>
+            {' '}· {t('onlyInEnglish')}
+          </span>
+        )}
       </span>
+      <span className={`mt-2 font-head leading-snug text-sec-ink ${lead ? 'text-3xl' : 'text-xl'} group-hover:underline group-hover:decoration-sec-accent/60 group-hover:underline-offset-4`}>
+        {article.title}
+      </span>
+      {article.hook && <span className="mt-1.5 text-[15px] leading-snug text-sec-muted">{article.hook}</span>}
+      <span className="mt-3 text-xs text-sec-muted/80">{t('readTime', { min: article.readMinutes })}</span>
     </Link>
   );
 }

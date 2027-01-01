@@ -155,7 +155,7 @@ export default async function ArticlePage({ params: { locale, section, slug } }:
       {related.length > 0 && (
         <section data-pagefind-ignore className="mt-16">
           <BlockHeader title={t('related')} />
-          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-x-6 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
             {related.map((a) => (
               <ArticleCard key={`${a.section}-${a.slug}`} article={a} locale={locale} />
             ))}
