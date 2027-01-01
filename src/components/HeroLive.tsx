@@ -11,6 +11,8 @@ import { Link } from '@/i18n/navigation';
 import { computeNow, type NowEvent, type NowState } from '@/lib/home-now';
 
 const DOT: Record<string, string> = { surfing: '#4a90f0', skateboard: '#c9ced4', snowboard: '#9fd3ff', inspiration: '#44d62c' };
+/** Live-lampan är alltid grön, oavsett sport. */
+const LIVE = '#44d62c';
 
 export function HeroLive({ events, initial }: { events: NowEvent[]; initial: NowState }) {
   const t = useTranslations('home');
@@ -23,8 +25,8 @@ export function HeroLive({ events, initial }: { events: NowEvent[]; initial: Now
   return (
     <Link href={`/${e.s}/calendar/${e.slug}`} className="hero-rise group inline-flex max-w-full items-center gap-3 text-[15px] sm:text-base" style={{ animationDelay: '0.45s' }}>
       <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden>
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-70" style={{ background: DOT[e.s] }} />
-        <span className="relative inline-flex h-2.5 w-2.5 rounded-full" style={{ background: DOT[e.s] }} />
+        <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-70" style={{ background: LIVE }} />
+        <span className="relative inline-flex h-2.5 w-2.5 rounded-full" style={{ background: LIVE }} />
       </span>
       <span className="shrink-0 text-xs font-bold uppercase tracking-[0.18em] text-white/60">{t('live')}</span>
       <span className="truncate text-white">
