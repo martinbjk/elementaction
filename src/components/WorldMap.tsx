@@ -8,18 +8,18 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import 'leaflet/dist/leaflet.css';
 import type { Map as LeafletMap, LayerGroup } from 'leaflet';
-import { SECTIONS, SECTION_COLORS, type SectionId } from '@/lib/sections';
+import { SECTIONS, type SectionId } from '@/lib/sections';
 import { withBase } from '@/lib/base-path';
 import type { ExploreItem, ExploreType } from '@/lib/explore';
 
 const TYPES: ExploreType[] = ['event', 'park', 'pool', 'shop', 'resort'];
 
-/** Kartfärger: sektionens färg, men skateboard och snö ljusare så att de syns mot mörk karta. */
+/** Prickfärger mot den vanliga (ljusa) OSM-kartan: mättade, med vit kant. */
 const DOT: Record<SectionId, string> = {
-  surfing: '#3d8bff',
-  skateboard: '#c9ced4',
-  snowboard: '#9fd3ff',
-  inspiration: SECTION_COLORS.inspiration.main
+  surfing: '#1565d8',
+  skateboard: '#5f656b',
+  snowboard: '#0aa3c2',
+  inspiration: '#2fa81c'
 };
 
 export interface WorldMapLabels {
@@ -93,11 +93,9 @@ export function WorldMap({ items, locale, labels }: { items: ExploreItem[]; loca
       const L = (await import('leaflet')).default;
       if (cancelled || !el.current || map.current) return;
       const m = L.map(el.current, { worldCopyJump: true, minZoom: 2, zoomControl: true }).setView([30, 10], 2);
-      // OpenStreetMaps egna kartbilder: gratis, ingen nyckel, kräver att källan anges.
-      // De görs mörka med CSS-filtret .ea-tiles i globals.css.
+      // OpenStreetMaps vanliga karta i naturliga färger: gratis, ingen nyckel, kräver att källan anges.
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-        className: 'ea-tiles',
         maxZoom: 18
       }).addTo(m);
       map.current = m;
@@ -127,8 +125,8 @@ export function WorldMap({ items, locale, labels }: { items: ExploreItem[]; loca
           `<a class="ea-pop-a" href="${withBase(`/${locale}${it.u}`)}">${esc(labels.readMore)} →</a></div>`;
         L.circleMarker([it.lat, it.lng], {
           radius: isEvent ? 7 : 5.5,
-          color: isEvent ? '#ffffff' : '#0e0f11',
-          weight: isEvent ? 2 : 1.5,
+          color: '#ffffff',
+          weight: isEvent ? 2.5 : 1.5,
           fillColor: DOT[it.s],
           fillOpacity: 0.95
         })
@@ -207,7 +205,7 @@ export function WorldMap({ items, locale, labels }: { items: ExploreItem[]; loca
       </div>
 
       <div className="relative mt-4 overflow-hidden rounded-2xl">
-        <div ref={el} className="h-[calc(100vh-15rem)] min-h-[460px] w-full bg-[#191a1d]" />
+        <div ref={el} className="h-[calc(100vh-15rem)] min-h-[460px] w-full bg-[#aad3df]" />
         {ready && visible.length === 0 && (
           <div className="pointer-events-none absolute inset-0 z-[500] flex items-center justify-center">
             <p className="rounded-xl bg-black/70 px-4 py-3 text-sm text-white">{labels.none}</p>

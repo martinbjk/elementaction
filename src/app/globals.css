@@ -248,22 +248,18 @@ body {
 .site-search mark { background: #f5c542; color: #111; border-radius: 3px; padding: 0 2px; }
 .site-search .pagefind-ui__result-thumb { border-radius: 8px; overflow: hidden; }
 
-/* Världskartan (/explore): Leaflet-popupen i sajtens mörka stil. */
-div.leaflet-container { background: #191a1d; }
-.leaflet-container .leaflet-popup-content-wrapper, .leaflet-container .leaflet-popup-tip { background: #16181b; color: #fff; border: 1px solid rgba(255,255,255,.12); }
+/* Världskartan (/explore): vanlig OSM-karta i naturliga färger, ljus popup. */
+div.leaflet-container { background: #aad3df; }
+.leaflet-container .leaflet-popup-content-wrapper, .leaflet-container .leaflet-popup-tip { background: #fff; color: #14171a; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
 .leaflet-container .leaflet-popup-content { margin: 12px 14px; }
-.leaflet-container a.leaflet-popup-close-button { color: rgba(255,255,255,.7); }
+.leaflet-container a.leaflet-popup-close-button { color: rgba(0,0,0,.5); }
 .ea-pop-k { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .ea-pop-n { margin-top: 4px; font-size: 15px; font-weight: 600; line-height: 1.3; }
-.ea-pop-p { margin-top: 2px; font-size: 13px; color: rgba(255,255,255,.7); }
-.ea-pop-d { margin-top: 4px; font-size: 13px; color: rgba(255,255,255,.9); }
-.leaflet-container a.ea-pop-a { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.ea-pop-p { margin-top: 2px; font-size: 13px; color: rgba(0,0,0,.6); }
+.ea-pop-d { margin-top: 4px; font-size: 13px; color: rgba(0,0,0,.8); }
+.leaflet-container a.ea-pop-a { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; color: #14171a; text-decoration: underline; text-underline-offset: 3px; }
 .leaflet-container { font: inherit; }
-.leaflet-container .leaflet-control-attribution { background: rgba(14,15,17,.75); color: rgba(255,255,255,.6); }
-.leaflet-container .leaflet-control-attribution a { color: rgba(255,255,255,.8); }
 
-/* OSM-kartbilderna i mörkt läge: inverterade, utan blåstick. */
-.ea-tiles { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.35); }
 
 /* Startsidans energi: orden och raderna i heron glider upp i tur och ordning,
    och panelernas bilder andas långsamt. Stängs av med "minska rörelse". */
