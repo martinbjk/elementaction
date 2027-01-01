@@ -65,15 +65,15 @@ export default async function HomePage({ params: { locale } }: { params: { local
       {/* HERO: signaturen, live-raden och siffrorna. Vågen har egen yta längst ner, under texten. */}
       <div className="relative overflow-hidden">
       <HeroWave />
-      <div className="relative mx-auto max-w-7xl px-4 pb-[200px] pt-14 sm:px-6 sm:pb-[250px] md:pb-[290px] md:pt-20">
+      <div className="relative mx-auto max-w-7xl px-4 pb-[162px] pt-14 sm:px-6 sm:pb-[250px] md:pb-[290px] md:pt-20">
         <p className="hero-rise text-white/60">{t('home.kicker')}</p>
         {/* Ett typsnitt för alla fyra orden; varje ord i sin sektionsfärg, som i logotypen. */}
         <h1 className="mt-2 max-w-5xl text-[clamp(2.3rem,5.6vw,4.4rem)] font-bold leading-[1.02] tracking-[-0.035em]">
           {SECTIONS.map((s, i) => (
             <Fragment key={s}>
               <span className="hero-rise inline-block" style={{ animationDelay: `${0.08 + i * 0.08}s` }}>
-                {/* Tänds ett ord i taget, 2 s isär — vågen byter färg i samma takt. */}
-                <span className="hero-word" style={{ ['--lc' as string]: HEADLINE_COLORS[s], animationDelay: `${i * 2}s` }}>
+                {/* Tänds ett ord i taget, 1 s isär — vågen byter färg i samma takt. */}
+                <span className="hero-word" style={{ ['--lc' as string]: HEADLINE_COLORS[s], animationDelay: `${i}s` }}>
                   {t(`sections.${s}.element`)}.
                 </span>
               </span>

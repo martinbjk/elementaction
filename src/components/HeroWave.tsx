@@ -1,6 +1,6 @@
 /**
  * Brytande våg i heron. Egen ritad SVG (ingen bild, inget lånat material).
- * Färgen byts i samma takt som rubrikens ord tänds (8 s varv, se .hero-word i globals.css).
+ * Färgen byts i samma takt som rubrikens ord tänds (4 s varv, se .hero-word i globals.css).
  * Vid "minska rörelse" står vågen still i surfblått.
  */
 export function HeroWave() {
