@@ -10,6 +10,8 @@ import { HomeNow } from '@/components/HomeNow';
 import { HeroLive } from '@/components/HeroLive';
 import { HeroWave } from '@/components/HeroWave';
 import { CountUp } from '@/components/CountUp';
+import { ShareButton } from '@/components/ShareButton';
+import { SITE_URL } from '@/lib/site';
 import { getExploreItems } from '@/lib/explore';
 import { computeNow, type NowEvent } from '@/lib/home-now';
 import { verifiedIndoorSkateparks } from '@/lib/article-embeds/skateparks/verified-indoor-skateparks-world.data';
@@ -114,10 +116,17 @@ export default async function HomePage({ params: { locale } }: { params: { local
                 </Link>
               </div>
             ))}
-            <div className="hero-rise col-span-4 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
+            <div className="hero-rise col-span-4 flex flex-wrap items-center gap-3 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
               <Link href="/explore" className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
                 {t('home.exploreCta')}
               </Link>
+              {/* Dela hela sajten: telefonens delningsmeny, annars kopieras länken. Förhandsbilden är /brand/og-image.png. */}
+              <ShareButton
+                url={`${SITE_URL}/${locale}/`}
+                title={t('meta.siteTitle')}
+                text={t('meta.siteDescription')}
+                className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
+              />
             </div>
           </div>
         </div>

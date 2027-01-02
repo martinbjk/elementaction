@@ -41,9 +41,9 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       siteName: t('siteName'),
       type: 'website',
       locale,
-      images: [{ url: `${SITE_URL}/brand/og-image.png`, width: 1200, height: 630, alt: t('siteName') }]
+      images: [{ url: `${SITE_URL}/brand/og-image.png?v=2`, width: 1200, height: 630, alt: t('siteName') }]
     },
-    twitter: { card: 'summary_large_image', title: t('siteTitle'), description: t('siteDescription'), images: [`${SITE_URL}/brand/og-image.png`] },
+    twitter: { card: 'summary_large_image', title: t('siteTitle'), description: t('siteDescription'), images: [`${SITE_URL}/brand/og-image.png?v=2`] },
     alternates: localeAlternates(locale, '')
   };
 }
