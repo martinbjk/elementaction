@@ -11,6 +11,7 @@ export interface NowEvent {
   p: string;
   a: string; // startdatum YYYY-MM-DD
   b: string; // slutdatum YYYY-MM-DD
+  t: string; // exakt starttid (ISO med tidszon) — för live-panelens nedräkning
   pro: boolean;
 }
 

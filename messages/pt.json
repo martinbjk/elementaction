@@ -90,6 +90,17 @@
       "parks": "skateparks cobertos",
       "pools": "piscinas de ondas",
       "places": "lugares no mapa"
+    },
+    "countdown": {
+      "days": "dias",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s"
+    },
+    "timeline": {
+      "hint": "Passe o cursor ou toque num ponto para ver o evento.",
+      "today": "Hoje",
+      "empty": "Sem eventos este mês · leia os artigos →"
     }
   },
   "calendar": {

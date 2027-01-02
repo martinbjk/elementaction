@@ -9,6 +9,7 @@ import { ElementPanels } from '@/components/ElementPanels';
 import { HomeNow } from '@/components/HomeNow';
 import { HeroLive } from '@/components/HeroLive';
 import { HeroWave } from '@/components/HeroWave';
+import { CountUp } from '@/components/CountUp';
 import { getExploreItems } from '@/lib/explore';
 import { computeNow, type NowEvent } from '@/lib/home-now';
 import { verifiedIndoorSkateparks } from '@/lib/article-embeds/skateparks/verified-indoor-skateparks-world.data';
@@ -39,9 +40,9 @@ export default async function HomePage({ params: { locale } }: { params: { local
       const today = new Date().toISOString().slice(0, 10);
       const up = getUpcomingEvents(s);
       const e = up.find((x) => x.startDate.slice(0, 10) >= today) ?? up[0];
-      return [s, e ? { name: e.name, date: e.startDate.slice(0, 10) >= today ? e.startDate.slice(0, 10) : '', slug: e.slug } : null];
+      return [s, e ? { name: e.name, date: e.startDate.slice(0, 10) >= today ? e.startDate.slice(0, 10) : '', slug: e.slug, days: Math.round((Date.parse(e.startDate.slice(0, 10)) - Date.parse(today)) / 86_400_000) } : null];
     })
-  ) as Record<SectionId, { name: string; date: string; slug: string } | null>;
+  ) as Record<SectionId, { name: string; date: string; slug: string; days: number } | null>;
   const mapPlaces = getExploreItems().length; // allt som syns på kartan
   const totalEvents = SECTIONS.reduce((n, s) => n + getUpcomingEvents(s).length, 0); // bara kommande, som på kartan
   // "Just nu"-panelen: kommande event inom ett år, i kompakt form för webbläsaren.
@@ -56,63 +57,74 @@ export default async function HomePage({ params: { locale } }: { params: { local
         p: [e.location.city, localizedCountryName(e.location.countryCode, locale, e.location.country ?? '')].filter(Boolean).join(', '),
         a: e.startDate.slice(0, 10),
         b: e.endDate.slice(0, 10),
+        t: e.startDate,
         pro: e.level === 'pro'
       }))
   );
 
   return (
     <div data-section="home" className="surface-home">
-      {/* HERO: signaturen, live-raden och siffrorna. Vågen har egen yta längst ner, under texten. */}
+      {/* HERO: rubriken och siffrorna till vänster, live-panelen till höger (på mobil mellan dem).
+          Vågen ligger längst ner och går in under korten, så att heron och korten hänger ihop. */}
       <div className="relative overflow-hidden">
-      <HeroWave />
-      <div className="relative mx-auto max-w-7xl px-4 pb-[124px] pt-12 sm:px-6 sm:pt-14 sm:pb-[250px] md:pb-[290px] md:pt-20">
-        <p className="hero-rise text-white/60">{t('home.kicker')}</p>
-        {/* Ett typsnitt för alla fyra orden; varje ord i sin sektionsfärg, som i logotypen. */}
-        <h1 className="mt-2 max-w-5xl text-[clamp(2.3rem,5.6vw,4.4rem)] font-bold leading-[1.02] tracking-[-0.035em]">
-          {SECTIONS.map((s, i) => (
-            <Fragment key={s}>
-              <span className="hero-rise inline-block" style={{ animationDelay: `${0.08 + i * 0.08}s` }}>
-                {/* Tänds ett ord i taget, 1 s isär — vågen byter färg i samma takt. */}
-                <span className="hero-word" style={{ ['--lc' as string]: HEADLINE_COLORS[s], animationDelay: `${i}s` }}>
-                  {t(`sections.${s}.element`)}.
-                </span>
-              </span>
-              {i < SECTIONS.length - 1 ? ' ' : ''}
-            </Fragment>
-          ))}
-        </h1>
-        {/* LIVE-raden: nästa stora event med nedräkning. */}
-        <div className="mt-6 sm:mt-8">
-          <HeroLive events={nowEvents} initial={computeNow(nowEvents, new Date())} />
-        </div>
-        {/* Siffrorna: stora, vita, klickbara — sajtens bevis. */}
-        <div className="mt-8 grid grid-cols-2 gap-x-8 gap-y-4 sm:mt-10 sm:gap-y-6 sm:flex sm:flex-wrap sm:items-end sm:gap-x-12">
-          {[
-            { n: totalEvents, label: t('home.statLabels.events'), href: '/explore?type=event' },
-            { n: verifiedIndoorSkateparks.length, label: t('home.statLabels.parks'), href: '/explore?type=park' },
-            { n: verifiedWavePools.length, label: t('home.statLabels.pools'), href: '/explore?type=pool' },
-            { n: mapPlaces, label: t('home.statLabels.places'), href: '/explore' }
-          ].map((x, i) => (
-            <div key={x.label} className="hero-rise" style={{ animationDelay: `${0.6 + i * 0.08}s` }}>
-              <Link href={x.href} className="group block">
-                <span className="block text-4xl font-bold tabular-nums tracking-tight text-white transition group-hover:text-white/80 sm:text-5xl">{x.n}</span>
-                <span className="mt-1 block text-sm text-white/55 group-hover:text-white/80">{x.label}</span>
+        <HeroWave />
+        <div className="relative mx-auto grid max-w-7xl gap-x-14 gap-y-7 px-4 pb-[118px] pt-12 sm:px-6 sm:pb-[170px] sm:pt-14 md:pb-[200px] md:pt-20 lg:grid-cols-[1.45fr_1fr]">
+          <div>
+            <p className="hero-rise text-white/60">{t('home.kicker')}</p>
+            {/* Ett typsnitt för alla fyra orden; orden tänds ett i taget i sin sektionsfärg. */}
+            <h1 className="mt-2 text-[clamp(2.3rem,5.6vw,4.4rem)] font-bold leading-[1.02] tracking-[-0.035em]">
+              {SECTIONS.map((s, i) => (
+                <Fragment key={s}>
+                  <span className="hero-rise inline-block" style={{ animationDelay: `${0.08 + i * 0.08}s` }}>
+                    {/* Tänds ett ord i taget, 1 s isär — vågen byter färg i samma takt. */}
+                    <span className="hero-word" style={{ ['--lc' as string]: HEADLINE_COLORS[s], animationDelay: `${i}s` }}>
+                      {t(`sections.${s}.element`)}.
+                    </span>
+                  </span>
+                  {i < SECTIONS.length - 1 ? ' ' : ''}
+                </Fragment>
+              ))}
+            </h1>
+          </div>
+
+          {/* LIVE-panelen: nästa stora event med tickande nedräkning. */}
+          <div className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-end">
+            <HeroLive events={nowEvents} initial={computeNow(nowEvents, new Date())} />
+          </div>
+
+          {/* Siffrorna: räknar upp när sidan öppnas; pricken visar vilket element siffran hör till. */}
+          <div className="grid grid-cols-2 gap-x-8 gap-y-5 sm:flex sm:flex-wrap sm:items-end sm:gap-x-10 sm:gap-y-6 lg:col-start-1 lg:row-start-2">
+            {[
+              { n: totalEvents, label: t('home.statLabels.events'), href: '/explore?type=event', c: '#44d62c' },
+              { n: verifiedIndoorSkateparks.length, label: t('home.statLabels.parks'), href: '/explore?type=park', c: HEADLINE_COLORS.skateboard },
+              { n: verifiedWavePools.length, label: t('home.statLabels.pools'), href: '/explore?type=pool', c: HEADLINE_COLORS.surfing },
+              { n: mapPlaces, label: t('home.statLabels.places'), href: '/explore', c: HEADLINE_COLORS.snowboard }
+            ].map((x, i) => (
+              <div key={x.label} className="hero-rise" style={{ animationDelay: `${0.6 + i * 0.08}s` }}>
+                <Link href={x.href} className="group block">
+                  <span className="block text-4xl font-bold tabular-nums tracking-tight text-white transition group-hover:text-white/80 sm:text-5xl">
+                    <CountUp to={x.n} delay={600 + i * 80} />
+                  </span>
+                  <span className="mt-1 flex items-center gap-2 text-sm text-white/55 group-hover:text-white/80">
+                    <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: x.c }} />
+                    {x.label}
+                  </span>
+                </Link>
+              </div>
+            ))}
+            <div className="hero-rise col-span-2 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
+              <Link href="/explore" className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
+                {t('home.exploreCta')}
               </Link>
             </div>
-          ))}
-          <div className="hero-rise col-span-2 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
-            <Link href="/explore" className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
-              {t('home.exploreCta')}
-            </Link>
           </div>
         </div>
-      </div>
       </div>
 
       <ElementPanels locale={locale} counts={counts} next={nextPerSection} />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-28">
-        <HomeNow events={nowEvents} initial={computeNow(nowEvents, new Date())} locale={locale} />
+        <HomeNow events={nowEvents} initial={computeNow(nowEvents, new Date())} locale={locale} buildDate={new Date().toISOString().slice(0, 10)} />
       </section>
 
       <section className="mx-auto max-w-7xl border-t border-white/10 px-4 pb-24 pt-16 sm:px-6">

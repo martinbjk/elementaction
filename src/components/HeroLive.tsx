@@ -1,40 +1,100 @@
 'use client';
 
 /**
- * HERONS LIVE-RAD: en pulserande prick + "Just nu" + nedräkning till nästa
- * stora event, som EN textrad (ingen låda). Räknas om med dagens datum i
- * webbläsaren; första visningen använder byggdatumet (lib/home-now.ts).
+ * HERONS LIVE-PANEL: nästa stora event med en nedräkning som tickar
+ * (dagar, timmar, minuter, sekunder). Grön pulserande lampa = live.
+ *
+ * Valet av event görs i lib/home-now.ts. Första visningen använder
+ * byggdatumet; i webbläsaren räknas allt om med klockan just nu.
+ * Vid "minska rörelse" tickar bara minuterna (ingen sekundvisare).
  */
 import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { computeNow, type NowEvent, type NowState } from '@/lib/home-now';
 
-const DOT: Record<string, string> = { surfing: '#4a90f0', skateboard: '#c9ced4', snowboard: '#9fd3ff', inspiration: '#44d62c' };
+/** Sektionsfärgerna, ljusare för mörk botten (samma som rubriken). */
+export const LIGHT: Record<string, string> = { surfing: '#5aa0ff', skateboard: '#c3c7cc', snowboard: '#5fd3ea', inspiration: '#5fd14a' };
 /** Live-lampan är alltid grön, oavsett sport. */
 const LIVE = '#44d62c';
 
+const pad = (n: number) => String(n).padStart(2, '0');
+
 export function HeroLive({ events, initial }: { events: NowEvent[]; initial: NowState }) {
   const t = useTranslations('home');
+  const ts = useTranslations('sections');
   const [now, setNow] = useState<NowState>(initial);
-  useEffect(() => setNow(computeNow(events, new Date())), [events]);
+  const [clock, setClock] = useState<number | null>(null); // null = server/första visning
+
+  useEffect(() => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const tick = () => {
+      const d = new Date();
+      setClock(d.getTime());
+      setNow(computeNow(events, d));
+    };
+    tick();
+    const id = window.setInterval(tick, reduce ? 30_000 : 1_000);
+    return () => window.clearInterval(id);
+  }, [events]);
+
   const e = now.next;
   if (!e) return null;
-  const when = now.days === -1 ? t('now.ongoing') : now.days === 0 ? t('now.today') : now.days === 1 ? t('now.tomorrow') : t('now.inDays', { n: now.days });
+
+  const ongoing = now.days === -1;
+  // Tid kvar till start. Före första tick (server) visas bara hela dagar.
+  const left = clock === null ? null : Math.max(0, Date.parse(e.t) - clock);
+  const parts =
+    left === null
+      ? null
+      : [
+          { v: Math.floor(left / 86_400_000), l: t('countdown.days') },
+          { v: Math.floor(left / 3_600_000) % 24, l: t('countdown.hours') },
+          { v: Math.floor(left / 60_000) % 60, l: t('countdown.minutes') },
+          { v: Math.floor(left / 1000) % 60, l: t('countdown.seconds') }
+        ];
+  const whenText = ongoing ? t('now.ongoing') : now.days === 0 ? t('now.today') : now.days === 1 ? t('now.tomorrow') : t('now.inDays', { n: now.days });
 
   return (
-    <Link href={`/${e.s}/calendar/${e.slug}`} className="hero-rise group inline-flex max-w-full items-center gap-3 text-[15px] sm:text-base" style={{ animationDelay: '0.45s' }}>
-      <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden>
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-70" style={{ background: LIVE }} />
-        <span className="relative inline-flex h-2.5 w-2.5 rounded-full" style={{ background: LIVE }} />
-      </span>
-      <span className="shrink-0 text-xs font-bold uppercase tracking-[0.18em] text-white/60">{t('live')}</span>
-      <span className="truncate text-white">
-        <span className="font-semibold" style={{ color: DOT[e.s] }}>{when}</span>
-        <span className="text-white/40"> · </span>
-        <span className="font-medium group-hover:underline group-hover:decoration-white/40 group-hover:underline-offset-4">{e.n}</span>
-      </span>
-      <span aria-hidden className="shrink-0 text-white/40 transition group-hover:translate-x-1 group-hover:text-white">→</span>
+    <Link
+      href={`/${e.s}/calendar/${e.slug}`}
+      className="hero-rise group block rounded-2xl border border-white/12 bg-white/[0.035] p-5 backdrop-blur-sm transition hover:border-white/25 hover:bg-white/[0.06] sm:p-6"
+      style={{ animationDelay: '0.45s' }}
+    >
+      <div className="flex items-center gap-3">
+        <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden>
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-70" style={{ background: LIVE }} />
+          <span className="relative inline-flex h-2.5 w-2.5 rounded-full" style={{ background: LIVE }} />
+        </span>
+        <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/60">{t('live')}</span>
+        <span className="text-white/25">·</span>
+        <span className="text-xs font-bold uppercase tracking-[0.18em]" style={{ color: LIGHT[e.s] }}>{ts(`${e.s}.name`)}</span>
+      </div>
+
+      <p className="mt-3 line-clamp-2 text-lg font-semibold leading-snug text-white group-hover:underline group-hover:decoration-white/40 group-hover:underline-offset-4 sm:text-xl">
+        {e.n}
+      </p>
+      {e.p && <p className="mt-1 text-sm text-white/55">{e.p}</p>}
+
+      {ongoing || !parts ? (
+        <p className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl" style={{ color: ongoing ? LIVE : LIGHT[e.s] }}>
+          {whenText}
+        </p>
+      ) : (
+        <div className="mt-5 flex items-end gap-2 sm:gap-3" aria-label={whenText}>
+          {parts.map((x, i) => (
+            <div key={x.l} className="flex items-end gap-2 sm:gap-3">
+              <div className="min-w-[3.2rem] rounded-xl bg-white/[0.06] px-2 py-2 text-center sm:min-w-[3.8rem]">
+                <span className="block text-2xl font-bold tabular-nums leading-none text-white sm:text-3xl" style={i === 0 ? { color: LIGHT[e.s] } : undefined}>
+                  {i === 0 ? x.v : pad(x.v)}
+                </span>
+                <span className="mt-1.5 block text-[10px] font-semibold uppercase tracking-[0.14em] text-white/45">{x.l}</span>
+              </div>
+            </div>
+          ))}
+          <span aria-hidden className="mb-3 ml-auto text-xl text-white/40 transition group-hover:translate-x-1 group-hover:text-white">→</span>
+        </div>
+      )}
     </Link>
   );
 }

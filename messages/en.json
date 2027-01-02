@@ -90,6 +90,17 @@
       "parks": "indoor skateparks",
       "pools": "wave pools",
       "places": "places on the map"
+    },
+    "countdown": {
+      "days": "days",
+      "hours": "hrs",
+      "minutes": "min",
+      "seconds": "sec"
+    },
+    "timeline": {
+      "hint": "Point at or tap a dot to see the event.",
+      "today": "Today",
+      "empty": "No events this month · read the articles →"
     }
   },
   "calendar": {

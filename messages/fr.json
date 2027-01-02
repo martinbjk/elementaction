@@ -90,6 +90,17 @@
       "parks": "skateparks couverts",
       "pools": "piscines à vagues",
       "places": "lieux sur la carte"
+    },
+    "countdown": {
+      "days": "jours",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s"
+    },
+    "timeline": {
+      "hint": "Survolez ou touchez un point pour voir l’événement.",
+      "today": "Aujourd’hui",
+      "empty": "Aucun événement ce mois-ci · lire les articles →"
     }
   },
   "calendar": {

@@ -90,6 +90,17 @@
       "parks": "Indoor-Skateparks",
       "pools": "Wellenbecken",
       "places": "Orte auf der Karte"
+    },
+    "countdown": {
+      "days": "Tage",
+      "hours": "Std",
+      "minutes": "Min",
+      "seconds": "Sek"
+    },
+    "timeline": {
+      "hint": "Zeig auf einen Punkt oder tippe ihn an, um das Event zu sehen.",
+      "today": "Heute",
+      "empty": "Keine Events diesen Monat · zu den Artikeln →"
     }
   },
   "calendar": {

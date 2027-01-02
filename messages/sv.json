@@ -90,6 +90,17 @@
       "parks": "inomhusskateparker",
       "pools": "vågpooler",
       "places": "platser på kartan"
+    },
+    "countdown": {
+      "days": "dagar",
+      "hours": "tim",
+      "minutes": "min",
+      "seconds": "sek"
+    },
+    "timeline": {
+      "hint": "Peka eller tryck på en prick för att se eventet.",
+      "today": "Idag",
+      "empty": "Inga event den här månaden · läs artiklarna →"
     }
   },
   "calendar": {

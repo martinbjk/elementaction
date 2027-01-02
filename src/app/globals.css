@@ -301,3 +301,30 @@ div.leaflet-container { background: #aad3df; }
   .hero-word { animation: none !important; color: var(--lc); }
   .hero-wave-fill, .hero-wave-fill-back, .hero-wave-front, .hero-wave-back { animation: none !important; }
 }
+
+/* Startsidans kort: en egen liten rörelse i varje bild när man pekar på kortet (bara pekskärm-fria enheter). */
+@keyframes art-sway { from { transform: translateX(-1.6%) rotate(-0.6deg); } to { transform: translateX(1.6%) rotate(0.6deg); } }
+@keyframes art-kick {
+  0%, 100% { transform: none; }
+  30% { transform: translateY(-3%) rotate(-3deg); }
+  55% { transform: translateY(0.5%) rotate(1deg); }
+  75% { transform: none; }
+}
+@keyframes art-turn { from { transform: rotate(0deg) scale(1); } to { transform: rotate(4deg) scale(1.04); } }
+@keyframes snow-fall { to { background-position: 0 90px, 30px 120px; } }
+.panel-snow {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  background-image: radial-gradient(circle, rgb(255 255 255 / 0.95) 1.6px, transparent 2.2px),
+    radial-gradient(circle, rgb(150 172 196 / 0.7) 1.2px, transparent 1.8px);
+  background-size: 90px 90px, 60px 60px;
+}
+@media (hover: hover) {
+  .panel:hover .art-surfing { animation: art-sway 3.2s ease-in-out infinite alternate; }
+  .panel:hover .art-skateboard { animation: art-kick 1.8s ease-in-out infinite; transform-origin: 50% 60%; }
+  .panel:hover .art-inspiration { animation: art-turn 5s ease-in-out infinite alternate; transform-origin: 70% 40%; }
+  .panel:hover .panel-snow { opacity: 1; animation: snow-fall 5s linear infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-art, .panel-snow { animation: none !important; }
+}
