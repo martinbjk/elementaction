@@ -25,6 +25,8 @@ export async function ElementPanels({
 }) {
   const t = await getTranslations({ locale });
   const fmt = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  // Samma år står redan i datumet — ta bort ett avslutande årtal så att namnen blir kortare och jämnare.
+  const short = (name: string) => name.replace(/\s+20\d\d(\/\d\d)?$/, '');
   const inDays = (d: number) => (d <= 0 ? t('home.now.today') : d === 1 ? t('home.now.tomorrow') : t('home.now.inDays', { n: d }));
 
   return (
@@ -36,7 +38,7 @@ export async function ElementPanels({
             key={s}
             data-section={s}
             style={{ containerType: 'inline-size' }}
-            className="panel group/panel relative flex min-h-[190px] flex-col justify-end overflow-hidden rounded-2xl text-sec-ink shadow-[0_-12px_40px_rgba(0,0,0,0.35)] transition-[flex-grow] duration-500 ease-out md:min-h-0 md:flex-1 md:hover:flex-[2.3] md:focus-within:flex-[2.3]"
+            className="panel group/panel relative flex min-h-[190px] flex-col justify-end overflow-hidden rounded-2xl text-sec-ink shadow-[0_-20px_50px_-10px_rgba(0,0,0,0.45)] transition-[flex-grow] duration-500 ease-out md:min-h-0 md:flex-1 md:hover:flex-[2.3] md:focus-within:flex-[2.3]"
           >
             <div className="panel-breathe absolute inset-0" style={{ animationDelay: `${i * -4}s` }}>
               <div className={`panel-art art-${s} absolute inset-0`}>
@@ -61,13 +63,15 @@ export async function ElementPanels({
               {/* Nästa event: först datum och nedräkning, sedan namnet (två rader på desktop i stället för "…"). */}
               {n ? (
                 <div className="mt-3 text-sm text-sec-ink">
-                  <p className="flex flex-wrap items-baseline gap-x-2 text-[11px] font-bold uppercase tracking-[0.14em]">
+                  <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-bold uppercase tracking-[0.14em]">
                     <span className="text-sec-accent">{t('home.panelNext')}</span>
-                    <span className="text-sec-ink/70">
-                      {n.date ? `${fmt.format(new Date(`${n.date}T00:00:00Z`))} · ${inDays(n.days)}` : t('home.now.ongoing')}
+                    {n.date && <span className="text-sec-ink/70">{fmt.format(new Date(`${n.date}T00:00:00Z`))}</span>}
+                    {/* Nedräkningen är det mest intressanta — egen, tydlig etikett. */}
+                    <span className="rounded-full bg-sec-accent px-2 py-0.5 text-[12px] tracking-[0.08em] text-sec-accent-ink">
+                      {n.date ? inDays(n.days) : t('home.now.ongoing')}
                     </span>
                   </p>
-                  <p className="mt-1 truncate font-medium md:line-clamp-2 md:whitespace-normal">{n.name}</p>
+                  <p className="mt-1.5 line-clamp-2 font-medium leading-snug" title={n.name}>{short(n.name)}</p>
                 </div>
               ) : (
                 <p className="mt-3 text-sm text-sec-ink/75 first-letter:uppercase">
@@ -90,7 +94,7 @@ export async function ElementPanels({
             {/* En tydlig pil i stället för fyra knappar. */}
             <span
               aria-hidden
-              className="pointer-events-none absolute bottom-5 right-5 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-sec-ink/30 text-sec-ink transition duration-300 group-hover/panel:translate-x-0.5 group-hover/panel:border-sec-ink group-hover/panel:bg-sec-ink group-hover/panel:text-sec-bg md:bottom-auto md:right-6 md:top-6 lg:right-8 lg:top-8"
+              className="pointer-events-none absolute bottom-5 right-5 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-sec-ink/50 bg-sec-bg/30 text-lg text-sec-ink backdrop-blur-sm transition duration-300 group-hover/panel:scale-110 group-hover/panel:border-sec-ink group-hover/panel:bg-sec-ink group-hover/panel:text-sec-bg md:bottom-auto md:right-6 md:top-6 lg:right-8 lg:top-8"
             >
               →
             </span>

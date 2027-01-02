@@ -62,33 +62,33 @@ export function HeroLive({ events, initial }: { events: NowEvent[]; initial: Now
       style={{ animationDelay: '0.45s' }}
     >
       <div className="flex items-center gap-3">
-        <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden>
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-70" style={{ background: LIVE }} />
-          <span className="relative inline-flex h-2.5 w-2.5 rounded-full" style={{ background: LIVE }} />
+        <span className="relative flex h-3 w-3 shrink-0" aria-hidden>
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-80" style={{ background: LIVE }} />
+          <span className="relative inline-flex h-3 w-3 rounded-full ring-4 ring-[#44d62c]/20" style={{ background: LIVE }} />
         </span>
-        <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/60">{t('live')}</span>
+        <span className="text-xs font-bold uppercase tracking-[0.18em]" style={{ color: LIVE }}>{t('live')}</span>
         <span className="text-white/25">·</span>
         <span className="text-xs font-bold uppercase tracking-[0.18em]" style={{ color: LIGHT[e.s] }}>{ts(`${e.s}.name`)}</span>
       </div>
 
-      <p className="mt-3 line-clamp-2 text-lg font-semibold leading-snug text-white group-hover:underline group-hover:decoration-white/40 group-hover:underline-offset-4 sm:text-xl">
+      <p className="mt-3 line-clamp-2 text-[1.35rem] font-bold leading-tight tracking-tight text-white group-hover:underline group-hover:decoration-white/40 group-hover:underline-offset-4 sm:text-[1.6rem]">
         {e.n}
       </p>
-      {e.p && <p className="mt-1 text-sm text-white/55">{e.p}</p>}
+      {e.p && <p className="mt-1.5 text-[15px] text-white/70">{e.p}</p>}
 
       {ongoing || !parts ? (
-        <p className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl" style={{ color: ongoing ? LIVE : LIGHT[e.s] }}>
+        <p className="mt-4 text-2xl font-bold tracking-tight sm:text-4xl" style={{ color: ongoing ? LIVE : LIGHT[e.s] }}>
           {whenText}
         </p>
       ) : (
-        <div className="mt-5 flex items-end gap-2 sm:gap-3" aria-label={whenText}>
+        <div className="mt-4 flex items-end gap-2" aria-label={whenText}>
           {parts.map((x, i) => (
-            <div key={x.l} className="flex items-end gap-2 sm:gap-3">
-              <div className="min-w-[3.2rem] rounded-xl bg-white/[0.06] px-2 py-2 text-center sm:min-w-[3.8rem]">
-                <span className="block text-2xl font-bold tabular-nums leading-none text-white sm:text-3xl" style={i === 0 ? { color: LIGHT[e.s] } : undefined}>
+            <div key={x.l} className="flex items-end gap-2">
+              <div className="min-w-[3rem] rounded-lg border border-white/10 bg-white/[0.1] px-2 py-1.5 text-center sm:min-w-[3.4rem]">
+                <span className="block text-xl font-bold tabular-nums leading-none text-white sm:text-2xl" style={i === 0 ? { color: LIGHT[e.s] } : undefined}>
                   {i === 0 ? x.v : pad(x.v)}
                 </span>
-                <span className="mt-1.5 block text-[10px] font-semibold uppercase tracking-[0.14em] text-white/45">{x.l}</span>
+                <span className="mt-1 block text-[10px] font-semibold uppercase tracking-[0.14em] text-white/60">{x.l}</span>
               </div>
             </div>
           ))}

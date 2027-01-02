@@ -68,7 +68,9 @@ export default async function HomePage({ params: { locale } }: { params: { local
           Vågen ligger längst ner och går in under korten, så att heron och korten hänger ihop. */}
       <div className="relative overflow-hidden">
         <HeroWave />
-        <div className="relative mx-auto grid max-w-7xl gap-x-14 gap-y-7 px-4 pb-[118px] pt-12 sm:px-6 sm:pb-[170px] sm:pt-14 md:pb-[200px] md:pt-20 lg:grid-cols-[1.45fr_1fr]">
+        {/* Vågens nederkant tonas ut i sidans färg, där korten tar vid — ingen hård kant. */}
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-b from-transparent to-[#0e0f11] md:h-24" />
+        <div className="relative mx-auto grid max-w-7xl gap-x-14 gap-y-6 px-4 pb-[118px] pt-9 sm:px-6 sm:pb-[170px] sm:pt-14 md:pb-[200px] md:pt-20 lg:grid-cols-[1.45fr_1fr]">
           <div>
             <p className="hero-rise text-white/60">{t('home.kicker')}</p>
             {/* Ett typsnitt för alla fyra orden; orden tänds ett i taget i sin sektionsfärg. */}
@@ -93,7 +95,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
           </div>
 
           {/* Siffrorna: räknar upp när sidan öppnas; pricken visar vilket element siffran hör till. */}
-          <div className="grid grid-cols-2 gap-x-8 gap-y-5 sm:flex sm:flex-wrap sm:items-end sm:gap-x-10 sm:gap-y-6 lg:col-start-1 lg:row-start-2">
+          <div className="grid grid-cols-4 gap-x-3 gap-y-5 sm:flex sm:flex-wrap sm:items-end sm:gap-x-10 sm:gap-y-6 lg:col-start-1 lg:row-start-2">
             {[
               { n: totalEvents, label: t('home.statLabels.events'), href: '/explore?type=event', c: '#44d62c' },
               { n: verifiedIndoorSkateparks.length, label: t('home.statLabels.parks'), href: '/explore?type=park', c: HEADLINE_COLORS.skateboard },
@@ -102,17 +104,17 @@ export default async function HomePage({ params: { locale } }: { params: { local
             ].map((x, i) => (
               <div key={x.label} className="hero-rise" style={{ animationDelay: `${0.6 + i * 0.08}s` }}>
                 <Link href={x.href} className="group block">
-                  <span className="block text-4xl font-bold tabular-nums tracking-tight text-white transition group-hover:text-white/80 sm:text-5xl">
+                  <span className="block text-[1.7rem] font-bold tabular-nums leading-none tracking-tight text-white transition group-hover:text-white/80 sm:text-5xl sm:leading-tight">
                     <CountUp to={x.n} delay={600 + i * 80} />
                   </span>
-                  <span className="mt-1 flex items-center gap-2 text-sm text-white/55 group-hover:text-white/80">
-                    <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: x.c }} />
+                  <span className="mt-1.5 flex items-start gap-1.5 min-w-0 text-[11px] leading-tight text-white/60 [hyphens:auto] [overflow-wrap:break-word] group-hover:text-white/85 sm:items-center sm:gap-2 sm:text-sm">
+                    <span aria-hidden className="mt-[3px] h-2 w-2 shrink-0 rounded-full sm:mt-0" style={{ background: x.c, boxShadow: `0 0 0 3px ${x.c}26` }} />
                     {x.label}
                   </span>
                 </Link>
               </div>
             ))}
-            <div className="hero-rise col-span-2 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
+            <div className="hero-rise col-span-4 sm:col-span-1 sm:pb-1" style={{ animationDelay: '0.95s' }}>
               <Link href="/explore" className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#0e0f11] transition hover:bg-white/85">
                 {t('home.exploreCta')}
               </Link>
