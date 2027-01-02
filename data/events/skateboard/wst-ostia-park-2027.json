@@ -1,0 +1,35 @@
+{
+  "slug": "wst-ostia-park-2027",
+  "name": "WST Ostia Park 2027",
+  "series": "World Skateboarding Tour (WST)",
+  "category": [
+    "park"
+  ],
+  "level": "pro",
+  "startDate": "2027-04-10T09:00:00+02:00",
+  "endDate": "2027-04-17T20:00:00+02:00",
+  "timezone": "Europe/Rome",
+  "location": {
+    "venue": "Ostia Park",
+    "city": "Ostia Lido",
+    "country": "Italien",
+    "countryCode": "IT",
+    "continent": "europe",
+    "lat": 41.7326,
+    "lng": 12.2796
+  },
+  "description": {
+    "sv": "Park-deltävling i World Skateboarding Tour (WST) på Ostia Park i Ostia Lido utanför Rom.",
+    "en": "Park stop of the World Skateboarding Tour (WST) at Ostia Park in Ostia Lido, near Rome."
+  },
+  "officialUrl": "https://www.worldskate.org/events/upcoming-events/event/515.html",
+  "organizer": "World Skate",
+  "disciplines": [
+    "Park"
+  ],
+  "source": {
+    "note": "Datum och ort bekräftade på World Skates officiella eventsida (kommande event). Exakt schema ej publicerat.",
+    "url": "https://www.worldskate.org/events/upcoming-events/event/515.html",
+    "retrievedAt": "2027-01-01T21:00:00+01:00"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "wst-rome-street-2027",
+  "name": "WST Rome Street 2027",
+  "series": "World Skateboarding Tour (WST)",
+  "category": [
+    "street"
+  ],
+  "level": "pro",
+  "startDate": "2027-06-05T09:00:00+02:00",
+  "endDate": "2027-06-12T20:00:00+02:00",
+  "timezone": "Europe/Rome",
+  "location": {
+    "venue": "TBD",
+    "city": "Rom",
+    "country": "Italien",
+    "countryCode": "IT",
+    "continent": "europe",
+    "lat": 41.9028,
+    "lng": 12.4964
+  },
+  "description": {
+    "sv": "Street-deltävling i World Skateboarding Tour (WST) i Rom.",
+    "en": "Street stop of the World Skateboarding Tour (WST) in Rome."
+  },
+  "officialUrl": "https://www.worldskate.org/events/upcoming-events/event/514.html",
+  "organizer": "World Skate",
+  "disciplines": [
+    "Street"
+  ],
+  "source": {
+    "note": "Datum och ort bekräftade på World Skates officiella eventsida (kommande event). Exakt schema ej publicerat.",
+    "url": "https://www.worldskate.org/events/upcoming-events/event/514.html",
+    "retrievedAt": "2027-01-01T21:00:00+01:00"
+  }
+}
