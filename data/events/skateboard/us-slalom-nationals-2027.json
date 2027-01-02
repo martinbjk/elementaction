@@ -1,0 +1,33 @@
+{
+  "slug": "us-slalom-nationals-2027",
+  "name": "U.S. Slalom Nationals",
+  "category": [
+    "slalom"
+  ],
+  "level": "open",
+  "startDate": "2027-10-01T09:00:00-07:00",
+  "endDate": "2027-10-03T18:00:00-07:00",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "venue": "TBD",
+    "city": "Antioch",
+    "country": "USA",
+    "countryCode": "US",
+    "continent": "north-america",
+    "lat": 38.0049,
+    "lng": -121.8058
+  },
+  "description": {
+    "sv": "Slalomtävling i skateboard i Antioch, Kalifornien. Preliminärt datum enligt USA Slalom Skateboardings kalender för 2027 – kontrollera med arrangören före resa.",
+    "en": "Slalom skateboard race in Antioch, California. Provisional date from USA Slalom Skateboarding's 2027 calendar – confirm with the organizer before travelling."
+  },
+  "officialUrl": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+  "disciplines": [
+    "Slalom"
+  ],
+  "source": {
+    "note": "Preliminärt datum och ort enligt USA Slalom Skateboardings provisoriska tävlingskalender för 2027 (publicerad nov 2026). Datum kan ändras och ISSA-sanktion är inte fastställd; exakt plats ej publicerad.",
+    "url": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+    "retrievedAt": "2027-01-01T20:45:00+01:00"
+  }
+}

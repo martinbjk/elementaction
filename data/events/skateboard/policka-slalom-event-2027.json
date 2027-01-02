@@ -1,0 +1,33 @@
+{
+  "slug": "policka-slalom-event-2027",
+  "name": "Polička Slalom Event",
+  "category": [
+    "slalom"
+  ],
+  "level": "open",
+  "startDate": "2027-08-14T09:00:00+02:00",
+  "endDate": "2027-08-15T18:00:00+02:00",
+  "timezone": "Europe/Prague",
+  "location": {
+    "venue": "TBD",
+    "city": "Polička",
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "continent": "europe",
+    "lat": 49.7147,
+    "lng": 16.2655
+  },
+  "description": {
+    "sv": "Slalomtävling i skateboard i Polička, Tjeckien. Preliminärt datum enligt USA Slalom Skateboardings kalender för 2027 – kontrollera med arrangören före resa.",
+    "en": "Slalom skateboard race in Polička, Czech Republic. Provisional date from USA Slalom Skateboarding's 2027 calendar – confirm with the organizer before travelling."
+  },
+  "officialUrl": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+  "disciplines": [
+    "Slalom"
+  ],
+  "source": {
+    "note": "Preliminärt datum och ort enligt USA Slalom Skateboardings provisoriska tävlingskalender för 2027 (publicerad nov 2026). Datum kan ändras och ISSA-sanktion är inte fastställd; exakt plats ej publicerad.",
+    "url": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+    "retrievedAt": "2027-01-01T20:45:00+01:00"
+  }
+}

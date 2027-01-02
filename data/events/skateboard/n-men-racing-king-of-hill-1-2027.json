@@ -1,0 +1,34 @@
+{
+  "slug": "n-men-racing-king-of-hill-1-2027",
+  "name": "N-Men Racing King of the Hill #1",
+  "category": [
+    "slalom"
+  ],
+  "level": "open",
+  "startDate": "2027-05-01T09:00:00-07:00",
+  "endDate": "2027-05-01T18:00:00-07:00",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "venue": "TBD",
+    "city": "El Dorado Hills",
+    "country": "USA",
+    "countryCode": "US",
+    "continent": "north-america",
+    "lat": 38.6857,
+    "lng": -121.0822
+  },
+  "description": {
+    "sv": "Slalomtävling i skateboard i El Dorado Hills, Kalifornien. Preliminärt datum enligt USA Slalom Skateboardings kalender för 2027 – kontrollera med arrangören före resa.",
+    "en": "Slalom skateboard race in El Dorado Hills, California. Provisional date from USA Slalom Skateboarding's 2027 calendar – confirm with the organizer before travelling."
+  },
+  "officialUrl": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+  "organizer": "N-Men Racing",
+  "disciplines": [
+    "Slalom"
+  ],
+  "source": {
+    "note": "Preliminärt datum och ort enligt USA Slalom Skateboardings provisoriska tävlingskalender för 2027 (publicerad nov 2026). Datum kan ändras och ISSA-sanktion är inte fastställd; exakt plats ej publicerad.",
+    "url": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+    "retrievedAt": "2027-01-01T20:45:00+01:00"
+  }
+}

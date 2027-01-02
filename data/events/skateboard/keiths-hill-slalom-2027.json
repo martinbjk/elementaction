@@ -1,0 +1,33 @@
+{
+  "slug": "keiths-hill-slalom-2027",
+  "name": "Keith's Hill",
+  "category": [
+    "slalom"
+  ],
+  "level": "open",
+  "startDate": "2027-01-23T09:00:00-05:00",
+  "endDate": "2027-01-24T18:00:00-05:00",
+  "timezone": "America/New_York",
+  "location": {
+    "venue": "TBD",
+    "city": "Gainesville",
+    "country": "USA",
+    "countryCode": "US",
+    "continent": "north-america",
+    "lat": 29.6516,
+    "lng": -82.3248
+  },
+  "description": {
+    "sv": "Slalomtävling i skateboard i Gainesville, Florida. Preliminärt datum enligt USA Slalom Skateboardings kalender för 2027 – kontrollera med arrangören före resa.",
+    "en": "Slalom skateboard race in Gainesville, Florida. Provisional date from USA Slalom Skateboarding's 2027 calendar – confirm with the organizer before travelling."
+  },
+  "officialUrl": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+  "disciplines": [
+    "Slalom"
+  ],
+  "source": {
+    "note": "Preliminärt datum och ort enligt USA Slalom Skateboardings provisoriska tävlingskalender för 2027 (publicerad nov 2026). Datum kan ändras och ISSA-sanktion är inte fastställd; exakt plats ej publicerad.",
+    "url": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+    "retrievedAt": "2027-01-01T20:45:00+01:00"
+  }
+}

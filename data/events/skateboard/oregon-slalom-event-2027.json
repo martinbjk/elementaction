@@ -1,0 +1,33 @@
+{
+  "slug": "oregon-slalom-event-2027",
+  "name": "Oregon Slalom Event",
+  "category": [
+    "slalom"
+  ],
+  "level": "open",
+  "startDate": "2027-06-26T09:00:00-07:00",
+  "endDate": "2027-06-27T18:00:00-07:00",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "venue": "TBD",
+    "city": "Salem",
+    "country": "USA",
+    "countryCode": "US",
+    "continent": "north-america",
+    "lat": 44.9429,
+    "lng": -123.0351
+  },
+  "description": {
+    "sv": "Slalomtävling i skateboard i Salem, Oregon. Preliminärt datum enligt USA Slalom Skateboardings kalender för 2027 – kontrollera med arrangören före resa.",
+    "en": "Slalom skateboard race in Salem, Oregon. Provisional date from USA Slalom Skateboarding's 2027 calendar – confirm with the organizer before travelling."
+  },
+  "officialUrl": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+  "disciplines": [
+    "Slalom"
+  ],
+  "source": {
+    "note": "Preliminärt datum och ort enligt USA Slalom Skateboardings provisoriska tävlingskalender för 2027 (publicerad nov 2026). Datum kan ändras och ISSA-sanktion är inte fastställd; exakt plats ej publicerad.",
+    "url": "https://usaslalomskateboarding.com/2027-usa-provisional-race-calendar/",
+    "retrievedAt": "2027-01-01T20:45:00+01:00"
+  }
+}
